@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this software and the associated manuscript."
+title: "Elastic Quantum Ring"
+type: software
+authors:
+  - family-names: "Vitória"
+    given-names: "R. L. L."
+  - family-names: "Moucherek"
+    given-names: "F. M. O."
+version: 1.0.0
+repository-code: "https://github.com/fernando-moucherek/Elastic-Quantum-Ring"
+keywords:
+  - quantum rings
+  - Tan-Inkson potential
+  - confluent Heun equation
+  - finite-element method
+  - self-adjoint extensions
+  - geometrical defects
+  - quantum confinement

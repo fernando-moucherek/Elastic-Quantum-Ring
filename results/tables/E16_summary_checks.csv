@@ -1,0 +1,1869 @@
+test,status
+A delta=0.0 ell=0 nr=0 normalization,PASS
+A delta=0.0 ell=0 nr=0 exact radial moment,PASS
+A delta=0.0 ell=0 nr=0 angular degeneracy,PASS
+A delta=0.0 ell=0 nr=0 positive energy,PASS
+A delta=0.0 ell=0 nr=1 normalization,PASS
+A delta=0.0 ell=0 nr=1 exact radial moment,PASS
+A delta=0.0 ell=0 nr=1 angular degeneracy,PASS
+A delta=0.0 ell=0 nr=1 positive energy,PASS
+A delta=0.0 ell=0 nr=2 normalization,PASS
+A delta=0.0 ell=0 nr=2 exact radial moment,PASS
+A delta=0.0 ell=0 nr=2 angular degeneracy,PASS
+A delta=0.0 ell=0 nr=2 positive energy,PASS
+A orthogonality 0.0 0 0 1,PASS
+A orthogonality 0.0 0 0 2,PASS
+A orthogonality 0.0 0 1 2,PASS
+A delta=0.0 ell=1 nr=0 normalization,PASS
+A delta=0.0 ell=1 nr=0 exact radial moment,PASS
+A delta=0.0 ell=1 nr=0 angular degeneracy,PASS
+A delta=0.0 ell=1 nr=0 positive energy,PASS
+A delta=0.0 ell=1 nr=1 normalization,PASS
+A delta=0.0 ell=1 nr=1 exact radial moment,PASS
+A delta=0.0 ell=1 nr=1 angular degeneracy,PASS
+A delta=0.0 ell=1 nr=1 positive energy,PASS
+A delta=0.0 ell=1 nr=2 normalization,PASS
+A delta=0.0 ell=1 nr=2 exact radial moment,PASS
+A delta=0.0 ell=1 nr=2 angular degeneracy,PASS
+A delta=0.0 ell=1 nr=2 positive energy,PASS
+A orthogonality 0.0 1 0 1,PASS
+A orthogonality 0.0 1 0 2,PASS
+A orthogonality 0.0 1 1 2,PASS
+A delta=0.0 ell=2 nr=0 normalization,PASS
+A delta=0.0 ell=2 nr=0 exact radial moment,PASS
+A delta=0.0 ell=2 nr=0 angular degeneracy,PASS
+A delta=0.0 ell=2 nr=0 positive energy,PASS
+A delta=0.0 ell=2 nr=1 normalization,PASS
+A delta=0.0 ell=2 nr=1 exact radial moment,PASS
+A delta=0.0 ell=2 nr=1 angular degeneracy,PASS
+A delta=0.0 ell=2 nr=1 positive energy,PASS
+A delta=0.0 ell=2 nr=2 normalization,PASS
+A delta=0.0 ell=2 nr=2 exact radial moment,PASS
+A delta=0.0 ell=2 nr=2 angular degeneracy,PASS
+A delta=0.0 ell=2 nr=2 positive energy,PASS
+A orthogonality 0.0 2 0 1,PASS
+A orthogonality 0.0 2 0 2,PASS
+A orthogonality 0.0 2 1 2,PASS
+A delta=0.25 ell=0 nr=0 normalization,PASS
+A delta=0.25 ell=0 nr=0 exact radial moment,PASS
+A delta=0.25 ell=0 nr=0 angular degeneracy,PASS
+A delta=0.25 ell=0 nr=0 positive energy,PASS
+A delta=0.25 ell=0 nr=1 normalization,PASS
+A delta=0.25 ell=0 nr=1 exact radial moment,PASS
+A delta=0.25 ell=0 nr=1 angular degeneracy,PASS
+A delta=0.25 ell=0 nr=1 positive energy,PASS
+A delta=0.25 ell=0 nr=2 normalization,PASS
+A delta=0.25 ell=0 nr=2 exact radial moment,PASS
+A delta=0.25 ell=0 nr=2 angular degeneracy,PASS
+A delta=0.25 ell=0 nr=2 positive energy,PASS
+A orthogonality 0.25 0 0 1,PASS
+A orthogonality 0.25 0 0 2,PASS
+A orthogonality 0.25 0 1 2,PASS
+A delta=0.25 ell=1 nr=0 normalization,PASS
+A delta=0.25 ell=1 nr=0 exact radial moment,PASS
+A delta=0.25 ell=1 nr=0 angular degeneracy,PASS
+A delta=0.25 ell=1 nr=0 positive energy,PASS
+A delta=0.25 ell=1 nr=1 normalization,PASS
+A delta=0.25 ell=1 nr=1 exact radial moment,PASS
+A delta=0.25 ell=1 nr=1 angular degeneracy,PASS
+A delta=0.25 ell=1 nr=1 positive energy,PASS
+A delta=0.25 ell=1 nr=2 normalization,PASS
+A delta=0.25 ell=1 nr=2 exact radial moment,PASS
+A delta=0.25 ell=1 nr=2 angular degeneracy,PASS
+A delta=0.25 ell=1 nr=2 positive energy,PASS
+A orthogonality 0.25 1 0 1,PASS
+A orthogonality 0.25 1 0 2,PASS
+A orthogonality 0.25 1 1 2,PASS
+A delta=0.25 ell=2 nr=0 normalization,PASS
+A delta=0.25 ell=2 nr=0 exact radial moment,PASS
+A delta=0.25 ell=2 nr=0 angular degeneracy,PASS
+A delta=0.25 ell=2 nr=0 positive energy,PASS
+A delta=0.25 ell=2 nr=1 normalization,PASS
+A delta=0.25 ell=2 nr=1 exact radial moment,PASS
+A delta=0.25 ell=2 nr=1 angular degeneracy,PASS
+A delta=0.25 ell=2 nr=1 positive energy,PASS
+A delta=0.25 ell=2 nr=2 normalization,PASS
+A delta=0.25 ell=2 nr=2 exact radial moment,PASS
+A delta=0.25 ell=2 nr=2 angular degeneracy,PASS
+A delta=0.25 ell=2 nr=2 positive energy,PASS
+A orthogonality 0.25 2 0 1,PASS
+A orthogonality 0.25 2 0 2,PASS
+A orthogonality 0.25 2 1 2,PASS
+A delta=4.0 ell=0 nr=0 normalization,PASS
+A delta=4.0 ell=0 nr=0 exact radial moment,PASS
+A delta=4.0 ell=0 nr=0 angular degeneracy,PASS
+A delta=4.0 ell=0 nr=0 positive energy,PASS
+A delta=4.0 ell=0 nr=1 normalization,PASS
+A delta=4.0 ell=0 nr=1 exact radial moment,PASS
+A delta=4.0 ell=0 nr=1 angular degeneracy,PASS
+A delta=4.0 ell=0 nr=1 positive energy,PASS
+A delta=4.0 ell=0 nr=2 normalization,PASS
+A delta=4.0 ell=0 nr=2 exact radial moment,PASS
+A delta=4.0 ell=0 nr=2 angular degeneracy,PASS
+A delta=4.0 ell=0 nr=2 positive energy,PASS
+A orthogonality 4.0 0 0 1,PASS
+A orthogonality 4.0 0 0 2,PASS
+A orthogonality 4.0 0 1 2,PASS
+A delta=4.0 ell=1 nr=0 normalization,PASS
+A delta=4.0 ell=1 nr=0 exact radial moment,PASS
+A delta=4.0 ell=1 nr=0 angular degeneracy,PASS
+A delta=4.0 ell=1 nr=0 positive energy,PASS
+A delta=4.0 ell=1 nr=1 normalization,PASS
+A delta=4.0 ell=1 nr=1 exact radial moment,PASS
+A delta=4.0 ell=1 nr=1 angular degeneracy,PASS
+A delta=4.0 ell=1 nr=1 positive energy,PASS
+A delta=4.0 ell=1 nr=2 normalization,PASS
+A delta=4.0 ell=1 nr=2 exact radial moment,PASS
+A delta=4.0 ell=1 nr=2 angular degeneracy,PASS
+A delta=4.0 ell=1 nr=2 positive energy,PASS
+A orthogonality 4.0 1 0 1,PASS
+A orthogonality 4.0 1 0 2,PASS
+A orthogonality 4.0 1 1 2,PASS
+A delta=4.0 ell=2 nr=0 normalization,PASS
+A delta=4.0 ell=2 nr=0 exact radial moment,PASS
+A delta=4.0 ell=2 nr=0 angular degeneracy,PASS
+A delta=4.0 ell=2 nr=0 positive energy,PASS
+A delta=4.0 ell=2 nr=1 normalization,PASS
+A delta=4.0 ell=2 nr=1 exact radial moment,PASS
+A delta=4.0 ell=2 nr=1 angular degeneracy,PASS
+A delta=4.0 ell=2 nr=1 positive energy,PASS
+A delta=4.0 ell=2 nr=2 normalization,PASS
+A delta=4.0 ell=2 nr=2 exact radial moment,PASS
+A delta=4.0 ell=2 nr=2 angular degeneracy,PASS
+A delta=4.0 ell=2 nr=2 positive energy,PASS
+A orthogonality 4.0 2 0 1,PASS
+A orthogonality 4.0 2 0 2,PASS
+A orthogonality 4.0 2 1 2,PASS
+A delta=9.0 ell=0 nr=0 normalization,PASS
+A delta=9.0 ell=0 nr=0 exact radial moment,PASS
+A delta=9.0 ell=0 nr=0 angular degeneracy,PASS
+A delta=9.0 ell=0 nr=0 positive energy,PASS
+A delta=9.0 ell=0 nr=1 normalization,PASS
+A delta=9.0 ell=0 nr=1 exact radial moment,PASS
+A delta=9.0 ell=0 nr=1 angular degeneracy,PASS
+A delta=9.0 ell=0 nr=1 positive energy,PASS
+A delta=9.0 ell=0 nr=2 normalization,PASS
+A delta=9.0 ell=0 nr=2 exact radial moment,PASS
+A delta=9.0 ell=0 nr=2 angular degeneracy,PASS
+A delta=9.0 ell=0 nr=2 positive energy,PASS
+A orthogonality 9.0 0 0 1,PASS
+A orthogonality 9.0 0 0 2,PASS
+A orthogonality 9.0 0 1 2,PASS
+A delta=9.0 ell=1 nr=0 normalization,PASS
+A delta=9.0 ell=1 nr=0 exact radial moment,PASS
+A delta=9.0 ell=1 nr=0 angular degeneracy,PASS
+A delta=9.0 ell=1 nr=0 positive energy,PASS
+A delta=9.0 ell=1 nr=1 normalization,PASS
+A delta=9.0 ell=1 nr=1 exact radial moment,PASS
+A delta=9.0 ell=1 nr=1 angular degeneracy,PASS
+A delta=9.0 ell=1 nr=1 positive energy,PASS
+A delta=9.0 ell=1 nr=2 normalization,PASS
+A delta=9.0 ell=1 nr=2 exact radial moment,PASS
+A delta=9.0 ell=1 nr=2 angular degeneracy,PASS
+A delta=9.0 ell=1 nr=2 positive energy,PASS
+A orthogonality 9.0 1 0 1,PASS
+A orthogonality 9.0 1 0 2,PASS
+A orthogonality 9.0 1 1 2,PASS
+A delta=9.0 ell=2 nr=0 normalization,PASS
+A delta=9.0 ell=2 nr=0 exact radial moment,PASS
+A delta=9.0 ell=2 nr=0 angular degeneracy,PASS
+A delta=9.0 ell=2 nr=0 positive energy,PASS
+A delta=9.0 ell=2 nr=1 normalization,PASS
+A delta=9.0 ell=2 nr=1 exact radial moment,PASS
+A delta=9.0 ell=2 nr=1 angular degeneracy,PASS
+A delta=9.0 ell=2 nr=1 positive energy,PASS
+A delta=9.0 ell=2 nr=2 normalization,PASS
+A delta=9.0 ell=2 nr=2 exact radial moment,PASS
+A delta=9.0 ell=2 nr=2 angular degeneracy,PASS
+A delta=9.0 ell=2 nr=2 positive energy,PASS
+A orthogonality 9.0 2 0 1,PASS
+A orthogonality 9.0 2 0 2,PASS
+A orthogonality 9.0 2 1 2,PASS
+BCD 0.0 0 0.0 0.3 ordering,PASS
+BCD 0.0 0 0.0 0.3 residual,PASS
+BCD 0.0 0 0.0 0.3 orthogonality,PASS
+BCD 0.0 0 0.0 0.3 nodes 0,PASS
+BCD 0.0 0 0.0 0.3 normalization 0,PASS
+BCD 0.0 0 0.0 0.3 fidelity range 0,PASS
+BCD 0.0 0 0.0 0.3 nodes 1,PASS
+BCD 0.0 0 0.0 0.3 normalization 1,PASS
+BCD 0.0 0 0.0 0.3 fidelity range 1,PASS
+BCD 0.0 0 0.0 0.3 nodes 2,PASS
+BCD 0.0 0 0.0 0.3 normalization 2,PASS
+BCD 0.0 0 0.0 0.3 fidelity range 2,PASS
+BCD 0.0 0 0.0 0.1 ordering,PASS
+BCD 0.0 0 0.0 0.1 residual,PASS
+BCD 0.0 0 0.0 0.1 orthogonality,PASS
+BCD 0.0 0 0.0 0.1 nodes 0,PASS
+BCD 0.0 0 0.0 0.1 normalization 0,PASS
+BCD 0.0 0 0.0 0.1 fidelity range 0,PASS
+BCD 0.0 0 0.0 0.1 nodes 1,PASS
+BCD 0.0 0 0.0 0.1 normalization 1,PASS
+BCD 0.0 0 0.0 0.1 fidelity range 1,PASS
+BCD 0.0 0 0.0 0.1 nodes 2,PASS
+BCD 0.0 0 0.0 0.1 normalization 2,PASS
+BCD 0.0 0 0.0 0.1 fidelity range 2,PASS
+BCD 0.0 0 0.0 0.05 ordering,PASS
+BCD 0.0 0 0.0 0.05 residual,PASS
+BCD 0.0 0 0.0 0.05 orthogonality,PASS
+BCD 0.0 0 0.0 0.05 nodes 0,PASS
+BCD 0.0 0 0.0 0.05 normalization 0,PASS
+BCD 0.0 0 0.0 0.05 fidelity range 0,PASS
+BCD 0.0 0 0.0 0.05 nodes 1,PASS
+BCD 0.0 0 0.0 0.05 normalization 1,PASS
+BCD 0.0 0 0.0 0.05 fidelity range 1,PASS
+BCD 0.0 0 0.0 0.05 nodes 2,PASS
+BCD 0.0 0 0.0 0.05 normalization 2,PASS
+BCD 0.0 0 0.0 0.05 fidelity range 2,PASS
+BCD 0.0 0 0.0 0.02 ordering,PASS
+BCD 0.0 0 0.0 0.02 residual,PASS
+BCD 0.0 0 0.0 0.02 orthogonality,PASS
+BCD 0.0 0 0.0 0.02 nodes 0,PASS
+BCD 0.0 0 0.0 0.02 normalization 0,PASS
+BCD 0.0 0 0.0 0.02 fidelity range 0,PASS
+BCD 0.0 0 0.0 0.02 nodes 1,PASS
+BCD 0.0 0 0.0 0.02 normalization 1,PASS
+BCD 0.0 0 0.0 0.02 fidelity range 1,PASS
+BCD 0.0 0 0.0 0.02 nodes 2,PASS
+BCD 0.0 0 0.0 0.02 normalization 2,PASS
+BCD 0.0 0 0.0 0.02 fidelity range 2,PASS
+BCD 0.0 0 0.0 0.01 ordering,PASS
+BCD 0.0 0 0.0 0.01 residual,PASS
+BCD 0.0 0 0.0 0.01 orthogonality,PASS
+BCD 0.0 0 0.0 0.01 nodes 0,PASS
+BCD 0.0 0 0.0 0.01 normalization 0,PASS
+BCD 0.0 0 0.0 0.01 fidelity range 0,PASS
+BCD 0.0 0 0.0 0.01 nodes 1,PASS
+BCD 0.0 0 0.0 0.01 normalization 1,PASS
+BCD 0.0 0 0.0 0.01 fidelity range 1,PASS
+BCD 0.0 0 0.0 0.01 nodes 2,PASS
+BCD 0.0 0 0.0 0.01 normalization 2,PASS
+BCD 0.0 0 0.0 0.01 fidelity range 2,PASS
+BCD 0.0 0 0.0 0.005 ordering,PASS
+BCD 0.0 0 0.0 0.005 residual,PASS
+BCD 0.0 0 0.0 0.005 orthogonality,PASS
+BCD 0.0 0 0.0 0.005 nodes 0,PASS
+BCD 0.0 0 0.0 0.005 normalization 0,PASS
+BCD 0.0 0 0.0 0.005 fidelity range 0,PASS
+BCD 0.0 0 0.0 0.005 nodes 1,PASS
+BCD 0.0 0 0.0 0.005 normalization 1,PASS
+BCD 0.0 0 0.0 0.005 fidelity range 1,PASS
+BCD 0.0 0 0.0 0.005 nodes 2,PASS
+BCD 0.0 0 0.0 0.005 normalization 2,PASS
+BCD 0.0 0 0.0 0.005 fidelity range 2,PASS
+BCD 0.0 0 0.0 0.001 ordering,PASS
+BCD 0.0 0 0.0 0.001 residual,PASS
+BCD 0.0 0 0.0 0.001 orthogonality,PASS
+BCD 0.0 0 0.0 0.001 nodes 0,PASS
+BCD 0.0 0 0.0 0.001 normalization 0,PASS
+BCD 0.0 0 0.0 0.001 fidelity range 0,PASS
+BCD 0.0 0 0.0 0.001 Euclidean energy 0,PASS
+BCD 0.0 0 0.0 0.001 Euclidean fidelity 0,PASS
+BCD 0.0 0 0.0 0.001 Euclidean moment 0,PASS
+BCD 0.0 0 0.0 0.001 Euclidean spacing 0,PASS
+BCD 0.0 0 0.0 0.001 nodes 1,PASS
+BCD 0.0 0 0.0 0.001 normalization 1,PASS
+BCD 0.0 0 0.0 0.001 fidelity range 1,PASS
+BCD 0.0 0 0.0 0.001 Euclidean energy 1,PASS
+BCD 0.0 0 0.0 0.001 Euclidean fidelity 1,PASS
+BCD 0.0 0 0.0 0.001 Euclidean moment 1,PASS
+BCD 0.0 0 0.0 0.001 Euclidean spacing 1,PASS
+BCD 0.0 0 0.0 0.001 nodes 2,PASS
+BCD 0.0 0 0.0 0.001 normalization 2,PASS
+BCD 0.0 0 0.0 0.001 fidelity range 2,PASS
+BCD 0.0 0 0.0 0.001 Euclidean energy 2,PASS
+BCD 0.0 0 0.0 0.001 Euclidean fidelity 2,PASS
+BCD 0.0 0 0.0 0.001 Euclidean moment 2,PASS
+BCD 0.0 1 0.0 0.3 ordering,PASS
+BCD 0.0 1 0.0 0.3 residual,PASS
+BCD 0.0 1 0.0 0.3 orthogonality,PASS
+BCD 0.0 1 0.0 0.3 nodes 0,PASS
+BCD 0.0 1 0.0 0.3 normalization 0,PASS
+BCD 0.0 1 0.0 0.3 fidelity range 0,PASS
+BCD 0.0 1 0.0 0.3 nodes 1,PASS
+BCD 0.0 1 0.0 0.3 normalization 1,PASS
+BCD 0.0 1 0.0 0.3 fidelity range 1,PASS
+BCD 0.0 1 0.0 0.3 nodes 2,PASS
+BCD 0.0 1 0.0 0.3 normalization 2,PASS
+BCD 0.0 1 0.0 0.3 fidelity range 2,PASS
+BCD 0.0 1 0.0 0.1 ordering,PASS
+BCD 0.0 1 0.0 0.1 residual,PASS
+BCD 0.0 1 0.0 0.1 orthogonality,PASS
+BCD 0.0 1 0.0 0.1 nodes 0,PASS
+BCD 0.0 1 0.0 0.1 normalization 0,PASS
+BCD 0.0 1 0.0 0.1 fidelity range 0,PASS
+BCD 0.0 1 0.0 0.1 nodes 1,PASS
+BCD 0.0 1 0.0 0.1 normalization 1,PASS
+BCD 0.0 1 0.0 0.1 fidelity range 1,PASS
+BCD 0.0 1 0.0 0.1 nodes 2,PASS
+BCD 0.0 1 0.0 0.1 normalization 2,PASS
+BCD 0.0 1 0.0 0.1 fidelity range 2,PASS
+BCD 0.0 1 0.0 0.05 ordering,PASS
+BCD 0.0 1 0.0 0.05 residual,PASS
+BCD 0.0 1 0.0 0.05 orthogonality,PASS
+BCD 0.0 1 0.0 0.05 nodes 0,PASS
+BCD 0.0 1 0.0 0.05 normalization 0,PASS
+BCD 0.0 1 0.0 0.05 fidelity range 0,PASS
+BCD 0.0 1 0.0 0.05 nodes 1,PASS
+BCD 0.0 1 0.0 0.05 normalization 1,PASS
+BCD 0.0 1 0.0 0.05 fidelity range 1,PASS
+BCD 0.0 1 0.0 0.05 nodes 2,PASS
+BCD 0.0 1 0.0 0.05 normalization 2,PASS
+BCD 0.0 1 0.0 0.05 fidelity range 2,PASS
+BCD 0.0 1 0.0 0.02 ordering,PASS
+BCD 0.0 1 0.0 0.02 residual,PASS
+BCD 0.0 1 0.0 0.02 orthogonality,PASS
+BCD 0.0 1 0.0 0.02 nodes 0,PASS
+BCD 0.0 1 0.0 0.02 normalization 0,PASS
+BCD 0.0 1 0.0 0.02 fidelity range 0,PASS
+BCD 0.0 1 0.0 0.02 nodes 1,PASS
+BCD 0.0 1 0.0 0.02 normalization 1,PASS
+BCD 0.0 1 0.0 0.02 fidelity range 1,PASS
+BCD 0.0 1 0.0 0.02 nodes 2,PASS
+BCD 0.0 1 0.0 0.02 normalization 2,PASS
+BCD 0.0 1 0.0 0.02 fidelity range 2,PASS
+BCD 0.0 1 0.0 0.01 ordering,PASS
+BCD 0.0 1 0.0 0.01 residual,PASS
+BCD 0.0 1 0.0 0.01 orthogonality,PASS
+BCD 0.0 1 0.0 0.01 nodes 0,PASS
+BCD 0.0 1 0.0 0.01 normalization 0,PASS
+BCD 0.0 1 0.0 0.01 fidelity range 0,PASS
+BCD 0.0 1 0.0 0.01 nodes 1,PASS
+BCD 0.0 1 0.0 0.01 normalization 1,PASS
+BCD 0.0 1 0.0 0.01 fidelity range 1,PASS
+BCD 0.0 1 0.0 0.01 nodes 2,PASS
+BCD 0.0 1 0.0 0.01 normalization 2,PASS
+BCD 0.0 1 0.0 0.01 fidelity range 2,PASS
+BCD 0.0 1 0.0 0.005 ordering,PASS
+BCD 0.0 1 0.0 0.005 residual,PASS
+BCD 0.0 1 0.0 0.005 orthogonality,PASS
+BCD 0.0 1 0.0 0.005 nodes 0,PASS
+BCD 0.0 1 0.0 0.005 normalization 0,PASS
+BCD 0.0 1 0.0 0.005 fidelity range 0,PASS
+BCD 0.0 1 0.0 0.005 nodes 1,PASS
+BCD 0.0 1 0.0 0.005 normalization 1,PASS
+BCD 0.0 1 0.0 0.005 fidelity range 1,PASS
+BCD 0.0 1 0.0 0.005 nodes 2,PASS
+BCD 0.0 1 0.0 0.005 normalization 2,PASS
+BCD 0.0 1 0.0 0.005 fidelity range 2,PASS
+BCD 0.0 1 0.0 0.001 ordering,PASS
+BCD 0.0 1 0.0 0.001 residual,PASS
+BCD 0.0 1 0.0 0.001 orthogonality,PASS
+BCD 0.0 1 0.0 0.001 nodes 0,PASS
+BCD 0.0 1 0.0 0.001 normalization 0,PASS
+BCD 0.0 1 0.0 0.001 fidelity range 0,PASS
+BCD 0.0 1 0.0 0.001 Euclidean energy 0,PASS
+BCD 0.0 1 0.0 0.001 Euclidean fidelity 0,PASS
+BCD 0.0 1 0.0 0.001 Euclidean moment 0,PASS
+BCD 0.0 1 0.0 0.001 Euclidean spacing 0,PASS
+BCD 0.0 1 0.0 0.001 nodes 1,PASS
+BCD 0.0 1 0.0 0.001 normalization 1,PASS
+BCD 0.0 1 0.0 0.001 fidelity range 1,PASS
+BCD 0.0 1 0.0 0.001 Euclidean energy 1,PASS
+BCD 0.0 1 0.0 0.001 Euclidean fidelity 1,PASS
+BCD 0.0 1 0.0 0.001 Euclidean moment 1,PASS
+BCD 0.0 1 0.0 0.001 Euclidean spacing 1,PASS
+BCD 0.0 1 0.0 0.001 nodes 2,PASS
+BCD 0.0 1 0.0 0.001 normalization 2,PASS
+BCD 0.0 1 0.0 0.001 fidelity range 2,PASS
+BCD 0.0 1 0.0 0.001 Euclidean energy 2,PASS
+BCD 0.0 1 0.0 0.001 Euclidean fidelity 2,PASS
+BCD 0.0 1 0.0 0.001 Euclidean moment 2,PASS
+BCD 0.0 2 0.0 0.3 ordering,PASS
+BCD 0.0 2 0.0 0.3 residual,PASS
+BCD 0.0 2 0.0 0.3 orthogonality,PASS
+BCD 0.0 2 0.0 0.3 nodes 0,PASS
+BCD 0.0 2 0.0 0.3 normalization 0,PASS
+BCD 0.0 2 0.0 0.3 fidelity range 0,PASS
+BCD 0.0 2 0.0 0.3 nodes 1,PASS
+BCD 0.0 2 0.0 0.3 normalization 1,PASS
+BCD 0.0 2 0.0 0.3 fidelity range 1,PASS
+BCD 0.0 2 0.0 0.3 nodes 2,PASS
+BCD 0.0 2 0.0 0.3 normalization 2,PASS
+BCD 0.0 2 0.0 0.3 fidelity range 2,PASS
+BCD 0.0 2 0.0 0.1 ordering,PASS
+BCD 0.0 2 0.0 0.1 residual,PASS
+BCD 0.0 2 0.0 0.1 orthogonality,PASS
+BCD 0.0 2 0.0 0.1 nodes 0,PASS
+BCD 0.0 2 0.0 0.1 normalization 0,PASS
+BCD 0.0 2 0.0 0.1 fidelity range 0,PASS
+BCD 0.0 2 0.0 0.1 nodes 1,PASS
+BCD 0.0 2 0.0 0.1 normalization 1,PASS
+BCD 0.0 2 0.0 0.1 fidelity range 1,PASS
+BCD 0.0 2 0.0 0.1 nodes 2,PASS
+BCD 0.0 2 0.0 0.1 normalization 2,PASS
+BCD 0.0 2 0.0 0.1 fidelity range 2,PASS
+BCD 0.0 2 0.0 0.05 ordering,PASS
+BCD 0.0 2 0.0 0.05 residual,PASS
+BCD 0.0 2 0.0 0.05 orthogonality,PASS
+BCD 0.0 2 0.0 0.05 nodes 0,PASS
+BCD 0.0 2 0.0 0.05 normalization 0,PASS
+BCD 0.0 2 0.0 0.05 fidelity range 0,PASS
+BCD 0.0 2 0.0 0.05 nodes 1,PASS
+BCD 0.0 2 0.0 0.05 normalization 1,PASS
+BCD 0.0 2 0.0 0.05 fidelity range 1,PASS
+BCD 0.0 2 0.0 0.05 nodes 2,PASS
+BCD 0.0 2 0.0 0.05 normalization 2,PASS
+BCD 0.0 2 0.0 0.05 fidelity range 2,PASS
+BCD 0.0 2 0.0 0.02 ordering,PASS
+BCD 0.0 2 0.0 0.02 residual,PASS
+BCD 0.0 2 0.0 0.02 orthogonality,PASS
+BCD 0.0 2 0.0 0.02 nodes 0,PASS
+BCD 0.0 2 0.0 0.02 normalization 0,PASS
+BCD 0.0 2 0.0 0.02 fidelity range 0,PASS
+BCD 0.0 2 0.0 0.02 nodes 1,PASS
+BCD 0.0 2 0.0 0.02 normalization 1,PASS
+BCD 0.0 2 0.0 0.02 fidelity range 1,PASS
+BCD 0.0 2 0.0 0.02 nodes 2,PASS
+BCD 0.0 2 0.0 0.02 normalization 2,PASS
+BCD 0.0 2 0.0 0.02 fidelity range 2,PASS
+BCD 0.0 2 0.0 0.01 ordering,PASS
+BCD 0.0 2 0.0 0.01 residual,PASS
+BCD 0.0 2 0.0 0.01 orthogonality,PASS
+BCD 0.0 2 0.0 0.01 nodes 0,PASS
+BCD 0.0 2 0.0 0.01 normalization 0,PASS
+BCD 0.0 2 0.0 0.01 fidelity range 0,PASS
+BCD 0.0 2 0.0 0.01 nodes 1,PASS
+BCD 0.0 2 0.0 0.01 normalization 1,PASS
+BCD 0.0 2 0.0 0.01 fidelity range 1,PASS
+BCD 0.0 2 0.0 0.01 nodes 2,PASS
+BCD 0.0 2 0.0 0.01 normalization 2,PASS
+BCD 0.0 2 0.0 0.01 fidelity range 2,PASS
+BCD 0.0 2 0.0 0.005 ordering,PASS
+BCD 0.0 2 0.0 0.005 residual,PASS
+BCD 0.0 2 0.0 0.005 orthogonality,PASS
+BCD 0.0 2 0.0 0.005 nodes 0,PASS
+BCD 0.0 2 0.0 0.005 normalization 0,PASS
+BCD 0.0 2 0.0 0.005 fidelity range 0,PASS
+BCD 0.0 2 0.0 0.005 nodes 1,PASS
+BCD 0.0 2 0.0 0.005 normalization 1,PASS
+BCD 0.0 2 0.0 0.005 fidelity range 1,PASS
+BCD 0.0 2 0.0 0.005 nodes 2,PASS
+BCD 0.0 2 0.0 0.005 normalization 2,PASS
+BCD 0.0 2 0.0 0.005 fidelity range 2,PASS
+BCD 0.0 2 0.0 0.001 ordering,PASS
+BCD 0.0 2 0.0 0.001 residual,PASS
+BCD 0.0 2 0.0 0.001 orthogonality,PASS
+BCD 0.0 2 0.0 0.001 nodes 0,PASS
+BCD 0.0 2 0.0 0.001 normalization 0,PASS
+BCD 0.0 2 0.0 0.001 fidelity range 0,PASS
+BCD 0.0 2 0.0 0.001 Euclidean energy 0,PASS
+BCD 0.0 2 0.0 0.001 Euclidean fidelity 0,PASS
+BCD 0.0 2 0.0 0.001 Euclidean moment 0,PASS
+BCD 0.0 2 0.0 0.001 Euclidean spacing 0,PASS
+BCD 0.0 2 0.0 0.001 nodes 1,PASS
+BCD 0.0 2 0.0 0.001 normalization 1,PASS
+BCD 0.0 2 0.0 0.001 fidelity range 1,PASS
+BCD 0.0 2 0.0 0.001 Euclidean energy 1,PASS
+BCD 0.0 2 0.0 0.001 Euclidean fidelity 1,PASS
+BCD 0.0 2 0.0 0.001 Euclidean moment 1,PASS
+BCD 0.0 2 0.0 0.001 Euclidean spacing 1,PASS
+BCD 0.0 2 0.0 0.001 nodes 2,PASS
+BCD 0.0 2 0.0 0.001 normalization 2,PASS
+BCD 0.0 2 0.0 0.001 fidelity range 2,PASS
+BCD 0.0 2 0.0 0.001 Euclidean energy 2,PASS
+BCD 0.0 2 0.0 0.001 Euclidean fidelity 2,PASS
+BCD 0.0 2 0.0 0.001 Euclidean moment 2,PASS
+BCD 0.0 1 0.7 0.3 ordering,PASS
+BCD 0.0 1 0.7 0.3 residual,PASS
+BCD 0.0 1 0.7 0.3 orthogonality,PASS
+BCD 0.0 1 0.7 0.3 nodes 0,PASS
+BCD 0.0 1 0.7 0.3 normalization 0,PASS
+BCD 0.0 1 0.7 0.3 fidelity range 0,PASS
+BCD 0.0 1 0.7 0.3 nodes 1,PASS
+BCD 0.0 1 0.7 0.3 normalization 1,PASS
+BCD 0.0 1 0.7 0.3 fidelity range 1,PASS
+BCD 0.0 1 0.7 0.3 nodes 2,PASS
+BCD 0.0 1 0.7 0.3 normalization 2,PASS
+BCD 0.0 1 0.7 0.3 fidelity range 2,PASS
+BCD 0.0 1 0.7 0.1 ordering,PASS
+BCD 0.0 1 0.7 0.1 residual,PASS
+BCD 0.0 1 0.7 0.1 orthogonality,PASS
+BCD 0.0 1 0.7 0.1 nodes 0,PASS
+BCD 0.0 1 0.7 0.1 normalization 0,PASS
+BCD 0.0 1 0.7 0.1 fidelity range 0,PASS
+BCD 0.0 1 0.7 0.1 nodes 1,PASS
+BCD 0.0 1 0.7 0.1 normalization 1,PASS
+BCD 0.0 1 0.7 0.1 fidelity range 1,PASS
+BCD 0.0 1 0.7 0.1 nodes 2,PASS
+BCD 0.0 1 0.7 0.1 normalization 2,PASS
+BCD 0.0 1 0.7 0.1 fidelity range 2,PASS
+BCD 0.0 1 0.7 0.05 ordering,PASS
+BCD 0.0 1 0.7 0.05 residual,PASS
+BCD 0.0 1 0.7 0.05 orthogonality,PASS
+BCD 0.0 1 0.7 0.05 nodes 0,PASS
+BCD 0.0 1 0.7 0.05 normalization 0,PASS
+BCD 0.0 1 0.7 0.05 fidelity range 0,PASS
+BCD 0.0 1 0.7 0.05 nodes 1,PASS
+BCD 0.0 1 0.7 0.05 normalization 1,PASS
+BCD 0.0 1 0.7 0.05 fidelity range 1,PASS
+BCD 0.0 1 0.7 0.05 nodes 2,PASS
+BCD 0.0 1 0.7 0.05 normalization 2,PASS
+BCD 0.0 1 0.7 0.05 fidelity range 2,PASS
+BCD 0.0 1 0.7 0.02 ordering,PASS
+BCD 0.0 1 0.7 0.02 residual,PASS
+BCD 0.0 1 0.7 0.02 orthogonality,PASS
+BCD 0.0 1 0.7 0.02 nodes 0,PASS
+BCD 0.0 1 0.7 0.02 normalization 0,PASS
+BCD 0.0 1 0.7 0.02 fidelity range 0,PASS
+BCD 0.0 1 0.7 0.02 nodes 1,PASS
+BCD 0.0 1 0.7 0.02 normalization 1,PASS
+BCD 0.0 1 0.7 0.02 fidelity range 1,PASS
+BCD 0.0 1 0.7 0.02 nodes 2,PASS
+BCD 0.0 1 0.7 0.02 normalization 2,PASS
+BCD 0.0 1 0.7 0.02 fidelity range 2,PASS
+BCD 0.0 1 0.7 0.01 ordering,PASS
+BCD 0.0 1 0.7 0.01 residual,PASS
+BCD 0.0 1 0.7 0.01 orthogonality,PASS
+BCD 0.0 1 0.7 0.01 nodes 0,PASS
+BCD 0.0 1 0.7 0.01 normalization 0,PASS
+BCD 0.0 1 0.7 0.01 fidelity range 0,PASS
+BCD 0.0 1 0.7 0.01 nodes 1,PASS
+BCD 0.0 1 0.7 0.01 normalization 1,PASS
+BCD 0.0 1 0.7 0.01 fidelity range 1,PASS
+BCD 0.0 1 0.7 0.01 nodes 2,PASS
+BCD 0.0 1 0.7 0.01 normalization 2,PASS
+BCD 0.0 1 0.7 0.01 fidelity range 2,PASS
+BCD 0.0 1 0.7 0.005 ordering,PASS
+BCD 0.0 1 0.7 0.005 residual,PASS
+BCD 0.0 1 0.7 0.005 orthogonality,PASS
+BCD 0.0 1 0.7 0.005 nodes 0,PASS
+BCD 0.0 1 0.7 0.005 normalization 0,PASS
+BCD 0.0 1 0.7 0.005 fidelity range 0,PASS
+BCD 0.0 1 0.7 0.005 nodes 1,PASS
+BCD 0.0 1 0.7 0.005 normalization 1,PASS
+BCD 0.0 1 0.7 0.005 fidelity range 1,PASS
+BCD 0.0 1 0.7 0.005 nodes 2,PASS
+BCD 0.0 1 0.7 0.005 normalization 2,PASS
+BCD 0.0 1 0.7 0.005 fidelity range 2,PASS
+BCD 0.0 1 0.7 0.001 ordering,PASS
+BCD 0.0 1 0.7 0.001 residual,PASS
+BCD 0.0 1 0.7 0.001 orthogonality,PASS
+BCD 0.0 1 0.7 0.001 nodes 0,PASS
+BCD 0.0 1 0.7 0.001 normalization 0,PASS
+BCD 0.0 1 0.7 0.001 fidelity range 0,PASS
+BCD 0.0 1 0.7 0.001 Euclidean energy 0,PASS
+BCD 0.0 1 0.7 0.001 Euclidean fidelity 0,PASS
+BCD 0.0 1 0.7 0.001 Euclidean moment 0,PASS
+BCD 0.0 1 0.7 0.001 Euclidean spacing 0,PASS
+BCD 0.0 1 0.7 0.001 nodes 1,PASS
+BCD 0.0 1 0.7 0.001 normalization 1,PASS
+BCD 0.0 1 0.7 0.001 fidelity range 1,PASS
+BCD 0.0 1 0.7 0.001 Euclidean energy 1,PASS
+BCD 0.0 1 0.7 0.001 Euclidean fidelity 1,PASS
+BCD 0.0 1 0.7 0.001 Euclidean moment 1,PASS
+BCD 0.0 1 0.7 0.001 Euclidean spacing 1,PASS
+BCD 0.0 1 0.7 0.001 nodes 2,PASS
+BCD 0.0 1 0.7 0.001 normalization 2,PASS
+BCD 0.0 1 0.7 0.001 fidelity range 2,PASS
+BCD 0.0 1 0.7 0.001 Euclidean energy 2,PASS
+BCD 0.0 1 0.7 0.001 Euclidean fidelity 2,PASS
+BCD 0.0 1 0.7 0.001 Euclidean moment 2,PASS
+BCD 0.25 0 0.0 0.3 ordering,PASS
+BCD 0.25 0 0.0 0.3 residual,PASS
+BCD 0.25 0 0.0 0.3 orthogonality,PASS
+BCD 0.25 0 0.0 0.3 nodes 0,PASS
+BCD 0.25 0 0.0 0.3 normalization 0,PASS
+BCD 0.25 0 0.0 0.3 fidelity range 0,PASS
+BCD 0.25 0 0.0 0.3 nodes 1,PASS
+BCD 0.25 0 0.0 0.3 normalization 1,PASS
+BCD 0.25 0 0.0 0.3 fidelity range 1,PASS
+BCD 0.25 0 0.0 0.3 nodes 2,PASS
+BCD 0.25 0 0.0 0.3 normalization 2,PASS
+BCD 0.25 0 0.0 0.3 fidelity range 2,PASS
+BCD 0.25 0 0.0 0.1 ordering,PASS
+BCD 0.25 0 0.0 0.1 residual,PASS
+BCD 0.25 0 0.0 0.1 orthogonality,PASS
+BCD 0.25 0 0.0 0.1 nodes 0,PASS
+BCD 0.25 0 0.0 0.1 normalization 0,PASS
+BCD 0.25 0 0.0 0.1 fidelity range 0,PASS
+BCD 0.25 0 0.0 0.1 nodes 1,PASS
+BCD 0.25 0 0.0 0.1 normalization 1,PASS
+BCD 0.25 0 0.0 0.1 fidelity range 1,PASS
+BCD 0.25 0 0.0 0.1 nodes 2,PASS
+BCD 0.25 0 0.0 0.1 normalization 2,PASS
+BCD 0.25 0 0.0 0.1 fidelity range 2,PASS
+BCD 0.25 0 0.0 0.05 ordering,PASS
+BCD 0.25 0 0.0 0.05 residual,PASS
+BCD 0.25 0 0.0 0.05 orthogonality,PASS
+BCD 0.25 0 0.0 0.05 nodes 0,PASS
+BCD 0.25 0 0.0 0.05 normalization 0,PASS
+BCD 0.25 0 0.0 0.05 fidelity range 0,PASS
+BCD 0.25 0 0.0 0.05 nodes 1,PASS
+BCD 0.25 0 0.0 0.05 normalization 1,PASS
+BCD 0.25 0 0.0 0.05 fidelity range 1,PASS
+BCD 0.25 0 0.0 0.05 nodes 2,PASS
+BCD 0.25 0 0.0 0.05 normalization 2,PASS
+BCD 0.25 0 0.0 0.05 fidelity range 2,PASS
+BCD 0.25 0 0.0 0.02 ordering,PASS
+BCD 0.25 0 0.0 0.02 residual,PASS
+BCD 0.25 0 0.0 0.02 orthogonality,PASS
+BCD 0.25 0 0.0 0.02 nodes 0,PASS
+BCD 0.25 0 0.0 0.02 normalization 0,PASS
+BCD 0.25 0 0.0 0.02 fidelity range 0,PASS
+BCD 0.25 0 0.0 0.02 nodes 1,PASS
+BCD 0.25 0 0.0 0.02 normalization 1,PASS
+BCD 0.25 0 0.0 0.02 fidelity range 1,PASS
+BCD 0.25 0 0.0 0.02 nodes 2,PASS
+BCD 0.25 0 0.0 0.02 normalization 2,PASS
+BCD 0.25 0 0.0 0.02 fidelity range 2,PASS
+BCD 0.25 0 0.0 0.01 ordering,PASS
+BCD 0.25 0 0.0 0.01 residual,PASS
+BCD 0.25 0 0.0 0.01 orthogonality,PASS
+BCD 0.25 0 0.0 0.01 nodes 0,PASS
+BCD 0.25 0 0.0 0.01 normalization 0,PASS
+BCD 0.25 0 0.0 0.01 fidelity range 0,PASS
+BCD 0.25 0 0.0 0.01 nodes 1,PASS
+BCD 0.25 0 0.0 0.01 normalization 1,PASS
+BCD 0.25 0 0.0 0.01 fidelity range 1,PASS
+BCD 0.25 0 0.0 0.01 nodes 2,PASS
+BCD 0.25 0 0.0 0.01 normalization 2,PASS
+BCD 0.25 0 0.0 0.01 fidelity range 2,PASS
+BCD 0.25 0 0.0 0.005 ordering,PASS
+BCD 0.25 0 0.0 0.005 residual,PASS
+BCD 0.25 0 0.0 0.005 orthogonality,PASS
+BCD 0.25 0 0.0 0.005 nodes 0,PASS
+BCD 0.25 0 0.0 0.005 normalization 0,PASS
+BCD 0.25 0 0.0 0.005 fidelity range 0,PASS
+BCD 0.25 0 0.0 0.005 nodes 1,PASS
+BCD 0.25 0 0.0 0.005 normalization 1,PASS
+BCD 0.25 0 0.0 0.005 fidelity range 1,PASS
+BCD 0.25 0 0.0 0.005 nodes 2,PASS
+BCD 0.25 0 0.0 0.005 normalization 2,PASS
+BCD 0.25 0 0.0 0.005 fidelity range 2,PASS
+BCD 0.25 0 0.0 0.001 ordering,PASS
+BCD 0.25 0 0.0 0.001 residual,PASS
+BCD 0.25 0 0.0 0.001 orthogonality,PASS
+BCD 0.25 0 0.0 0.001 nodes 0,PASS
+BCD 0.25 0 0.0 0.001 normalization 0,PASS
+BCD 0.25 0 0.0 0.001 fidelity range 0,PASS
+BCD 0.25 0 0.0 0.001 Euclidean energy 0,PASS
+BCD 0.25 0 0.0 0.001 Euclidean fidelity 0,PASS
+BCD 0.25 0 0.0 0.001 Euclidean moment 0,PASS
+BCD 0.25 0 0.0 0.001 Euclidean spacing 0,PASS
+BCD 0.25 0 0.0 0.001 nodes 1,PASS
+BCD 0.25 0 0.0 0.001 normalization 1,PASS
+BCD 0.25 0 0.0 0.001 fidelity range 1,PASS
+BCD 0.25 0 0.0 0.001 Euclidean energy 1,PASS
+BCD 0.25 0 0.0 0.001 Euclidean fidelity 1,PASS
+BCD 0.25 0 0.0 0.001 Euclidean moment 1,PASS
+BCD 0.25 0 0.0 0.001 Euclidean spacing 1,PASS
+BCD 0.25 0 0.0 0.001 nodes 2,PASS
+BCD 0.25 0 0.0 0.001 normalization 2,PASS
+BCD 0.25 0 0.0 0.001 fidelity range 2,PASS
+BCD 0.25 0 0.0 0.001 Euclidean energy 2,PASS
+BCD 0.25 0 0.0 0.001 Euclidean fidelity 2,PASS
+BCD 0.25 0 0.0 0.001 Euclidean moment 2,PASS
+BCD 0.25 1 0.0 0.3 ordering,PASS
+BCD 0.25 1 0.0 0.3 residual,PASS
+BCD 0.25 1 0.0 0.3 orthogonality,PASS
+BCD 0.25 1 0.0 0.3 nodes 0,PASS
+BCD 0.25 1 0.0 0.3 normalization 0,PASS
+BCD 0.25 1 0.0 0.3 fidelity range 0,PASS
+BCD 0.25 1 0.0 0.3 nodes 1,PASS
+BCD 0.25 1 0.0 0.3 normalization 1,PASS
+BCD 0.25 1 0.0 0.3 fidelity range 1,PASS
+BCD 0.25 1 0.0 0.3 nodes 2,PASS
+BCD 0.25 1 0.0 0.3 normalization 2,PASS
+BCD 0.25 1 0.0 0.3 fidelity range 2,PASS
+BCD 0.25 1 0.0 0.1 ordering,PASS
+BCD 0.25 1 0.0 0.1 residual,PASS
+BCD 0.25 1 0.0 0.1 orthogonality,PASS
+BCD 0.25 1 0.0 0.1 nodes 0,PASS
+BCD 0.25 1 0.0 0.1 normalization 0,PASS
+BCD 0.25 1 0.0 0.1 fidelity range 0,PASS
+BCD 0.25 1 0.0 0.1 nodes 1,PASS
+BCD 0.25 1 0.0 0.1 normalization 1,PASS
+BCD 0.25 1 0.0 0.1 fidelity range 1,PASS
+BCD 0.25 1 0.0 0.1 nodes 2,PASS
+BCD 0.25 1 0.0 0.1 normalization 2,PASS
+BCD 0.25 1 0.0 0.1 fidelity range 2,PASS
+BCD 0.25 1 0.0 0.05 ordering,PASS
+BCD 0.25 1 0.0 0.05 residual,PASS
+BCD 0.25 1 0.0 0.05 orthogonality,PASS
+BCD 0.25 1 0.0 0.05 nodes 0,PASS
+BCD 0.25 1 0.0 0.05 normalization 0,PASS
+BCD 0.25 1 0.0 0.05 fidelity range 0,PASS
+BCD 0.25 1 0.0 0.05 nodes 1,PASS
+BCD 0.25 1 0.0 0.05 normalization 1,PASS
+BCD 0.25 1 0.0 0.05 fidelity range 1,PASS
+BCD 0.25 1 0.0 0.05 nodes 2,PASS
+BCD 0.25 1 0.0 0.05 normalization 2,PASS
+BCD 0.25 1 0.0 0.05 fidelity range 2,PASS
+BCD 0.25 1 0.0 0.02 ordering,PASS
+BCD 0.25 1 0.0 0.02 residual,PASS
+BCD 0.25 1 0.0 0.02 orthogonality,PASS
+BCD 0.25 1 0.0 0.02 nodes 0,PASS
+BCD 0.25 1 0.0 0.02 normalization 0,PASS
+BCD 0.25 1 0.0 0.02 fidelity range 0,PASS
+BCD 0.25 1 0.0 0.02 nodes 1,PASS
+BCD 0.25 1 0.0 0.02 normalization 1,PASS
+BCD 0.25 1 0.0 0.02 fidelity range 1,PASS
+BCD 0.25 1 0.0 0.02 nodes 2,PASS
+BCD 0.25 1 0.0 0.02 normalization 2,PASS
+BCD 0.25 1 0.0 0.02 fidelity range 2,PASS
+BCD 0.25 1 0.0 0.01 ordering,PASS
+BCD 0.25 1 0.0 0.01 residual,PASS
+BCD 0.25 1 0.0 0.01 orthogonality,PASS
+BCD 0.25 1 0.0 0.01 nodes 0,PASS
+BCD 0.25 1 0.0 0.01 normalization 0,PASS
+BCD 0.25 1 0.0 0.01 fidelity range 0,PASS
+BCD 0.25 1 0.0 0.01 nodes 1,PASS
+BCD 0.25 1 0.0 0.01 normalization 1,PASS
+BCD 0.25 1 0.0 0.01 fidelity range 1,PASS
+BCD 0.25 1 0.0 0.01 nodes 2,PASS
+BCD 0.25 1 0.0 0.01 normalization 2,PASS
+BCD 0.25 1 0.0 0.01 fidelity range 2,PASS
+BCD 0.25 1 0.0 0.005 ordering,PASS
+BCD 0.25 1 0.0 0.005 residual,PASS
+BCD 0.25 1 0.0 0.005 orthogonality,PASS
+BCD 0.25 1 0.0 0.005 nodes 0,PASS
+BCD 0.25 1 0.0 0.005 normalization 0,PASS
+BCD 0.25 1 0.0 0.005 fidelity range 0,PASS
+BCD 0.25 1 0.0 0.005 nodes 1,PASS
+BCD 0.25 1 0.0 0.005 normalization 1,PASS
+BCD 0.25 1 0.0 0.005 fidelity range 1,PASS
+BCD 0.25 1 0.0 0.005 nodes 2,PASS
+BCD 0.25 1 0.0 0.005 normalization 2,PASS
+BCD 0.25 1 0.0 0.005 fidelity range 2,PASS
+BCD 0.25 1 0.0 0.001 ordering,PASS
+BCD 0.25 1 0.0 0.001 residual,PASS
+BCD 0.25 1 0.0 0.001 orthogonality,PASS
+BCD 0.25 1 0.0 0.001 nodes 0,PASS
+BCD 0.25 1 0.0 0.001 normalization 0,PASS
+BCD 0.25 1 0.0 0.001 fidelity range 0,PASS
+BCD 0.25 1 0.0 0.001 Euclidean energy 0,PASS
+BCD 0.25 1 0.0 0.001 Euclidean fidelity 0,PASS
+BCD 0.25 1 0.0 0.001 Euclidean moment 0,PASS
+BCD 0.25 1 0.0 0.001 Euclidean spacing 0,PASS
+BCD 0.25 1 0.0 0.001 nodes 1,PASS
+BCD 0.25 1 0.0 0.001 normalization 1,PASS
+BCD 0.25 1 0.0 0.001 fidelity range 1,PASS
+BCD 0.25 1 0.0 0.001 Euclidean energy 1,PASS
+BCD 0.25 1 0.0 0.001 Euclidean fidelity 1,PASS
+BCD 0.25 1 0.0 0.001 Euclidean moment 1,PASS
+BCD 0.25 1 0.0 0.001 Euclidean spacing 1,PASS
+BCD 0.25 1 0.0 0.001 nodes 2,PASS
+BCD 0.25 1 0.0 0.001 normalization 2,PASS
+BCD 0.25 1 0.0 0.001 fidelity range 2,PASS
+BCD 0.25 1 0.0 0.001 Euclidean energy 2,PASS
+BCD 0.25 1 0.0 0.001 Euclidean fidelity 2,PASS
+BCD 0.25 1 0.0 0.001 Euclidean moment 2,PASS
+BCD 0.25 2 0.0 0.3 ordering,PASS
+BCD 0.25 2 0.0 0.3 residual,PASS
+BCD 0.25 2 0.0 0.3 orthogonality,PASS
+BCD 0.25 2 0.0 0.3 nodes 0,PASS
+BCD 0.25 2 0.0 0.3 normalization 0,PASS
+BCD 0.25 2 0.0 0.3 fidelity range 0,PASS
+BCD 0.25 2 0.0 0.3 nodes 1,PASS
+BCD 0.25 2 0.0 0.3 normalization 1,PASS
+BCD 0.25 2 0.0 0.3 fidelity range 1,PASS
+BCD 0.25 2 0.0 0.3 nodes 2,PASS
+BCD 0.25 2 0.0 0.3 normalization 2,PASS
+BCD 0.25 2 0.0 0.3 fidelity range 2,PASS
+BCD 0.25 2 0.0 0.1 ordering,PASS
+BCD 0.25 2 0.0 0.1 residual,PASS
+BCD 0.25 2 0.0 0.1 orthogonality,PASS
+BCD 0.25 2 0.0 0.1 nodes 0,PASS
+BCD 0.25 2 0.0 0.1 normalization 0,PASS
+BCD 0.25 2 0.0 0.1 fidelity range 0,PASS
+BCD 0.25 2 0.0 0.1 nodes 1,PASS
+BCD 0.25 2 0.0 0.1 normalization 1,PASS
+BCD 0.25 2 0.0 0.1 fidelity range 1,PASS
+BCD 0.25 2 0.0 0.1 nodes 2,PASS
+BCD 0.25 2 0.0 0.1 normalization 2,PASS
+BCD 0.25 2 0.0 0.1 fidelity range 2,PASS
+BCD 0.25 2 0.0 0.05 ordering,PASS
+BCD 0.25 2 0.0 0.05 residual,PASS
+BCD 0.25 2 0.0 0.05 orthogonality,PASS
+BCD 0.25 2 0.0 0.05 nodes 0,PASS
+BCD 0.25 2 0.0 0.05 normalization 0,PASS
+BCD 0.25 2 0.0 0.05 fidelity range 0,PASS
+BCD 0.25 2 0.0 0.05 nodes 1,PASS
+BCD 0.25 2 0.0 0.05 normalization 1,PASS
+BCD 0.25 2 0.0 0.05 fidelity range 1,PASS
+BCD 0.25 2 0.0 0.05 nodes 2,PASS
+BCD 0.25 2 0.0 0.05 normalization 2,PASS
+BCD 0.25 2 0.0 0.05 fidelity range 2,PASS
+BCD 0.25 2 0.0 0.02 ordering,PASS
+BCD 0.25 2 0.0 0.02 residual,PASS
+BCD 0.25 2 0.0 0.02 orthogonality,PASS
+BCD 0.25 2 0.0 0.02 nodes 0,PASS
+BCD 0.25 2 0.0 0.02 normalization 0,PASS
+BCD 0.25 2 0.0 0.02 fidelity range 0,PASS
+BCD 0.25 2 0.0 0.02 nodes 1,PASS
+BCD 0.25 2 0.0 0.02 normalization 1,PASS
+BCD 0.25 2 0.0 0.02 fidelity range 1,PASS
+BCD 0.25 2 0.0 0.02 nodes 2,PASS
+BCD 0.25 2 0.0 0.02 normalization 2,PASS
+BCD 0.25 2 0.0 0.02 fidelity range 2,PASS
+BCD 0.25 2 0.0 0.01 ordering,PASS
+BCD 0.25 2 0.0 0.01 residual,PASS
+BCD 0.25 2 0.0 0.01 orthogonality,PASS
+BCD 0.25 2 0.0 0.01 nodes 0,PASS
+BCD 0.25 2 0.0 0.01 normalization 0,PASS
+BCD 0.25 2 0.0 0.01 fidelity range 0,PASS
+BCD 0.25 2 0.0 0.01 nodes 1,PASS
+BCD 0.25 2 0.0 0.01 normalization 1,PASS
+BCD 0.25 2 0.0 0.01 fidelity range 1,PASS
+BCD 0.25 2 0.0 0.01 nodes 2,PASS
+BCD 0.25 2 0.0 0.01 normalization 2,PASS
+BCD 0.25 2 0.0 0.01 fidelity range 2,PASS
+BCD 0.25 2 0.0 0.005 ordering,PASS
+BCD 0.25 2 0.0 0.005 residual,PASS
+BCD 0.25 2 0.0 0.005 orthogonality,PASS
+BCD 0.25 2 0.0 0.005 nodes 0,PASS
+BCD 0.25 2 0.0 0.005 normalization 0,PASS
+BCD 0.25 2 0.0 0.005 fidelity range 0,PASS
+BCD 0.25 2 0.0 0.005 nodes 1,PASS
+BCD 0.25 2 0.0 0.005 normalization 1,PASS
+BCD 0.25 2 0.0 0.005 fidelity range 1,PASS
+BCD 0.25 2 0.0 0.005 nodes 2,PASS
+BCD 0.25 2 0.0 0.005 normalization 2,PASS
+BCD 0.25 2 0.0 0.005 fidelity range 2,PASS
+BCD 0.25 2 0.0 0.001 ordering,PASS
+BCD 0.25 2 0.0 0.001 residual,PASS
+BCD 0.25 2 0.0 0.001 orthogonality,PASS
+BCD 0.25 2 0.0 0.001 nodes 0,PASS
+BCD 0.25 2 0.0 0.001 normalization 0,PASS
+BCD 0.25 2 0.0 0.001 fidelity range 0,PASS
+BCD 0.25 2 0.0 0.001 Euclidean energy 0,PASS
+BCD 0.25 2 0.0 0.001 Euclidean fidelity 0,PASS
+BCD 0.25 2 0.0 0.001 Euclidean moment 0,PASS
+BCD 0.25 2 0.0 0.001 Euclidean spacing 0,PASS
+BCD 0.25 2 0.0 0.001 nodes 1,PASS
+BCD 0.25 2 0.0 0.001 normalization 1,PASS
+BCD 0.25 2 0.0 0.001 fidelity range 1,PASS
+BCD 0.25 2 0.0 0.001 Euclidean energy 1,PASS
+BCD 0.25 2 0.0 0.001 Euclidean fidelity 1,PASS
+BCD 0.25 2 0.0 0.001 Euclidean moment 1,PASS
+BCD 0.25 2 0.0 0.001 Euclidean spacing 1,PASS
+BCD 0.25 2 0.0 0.001 nodes 2,PASS
+BCD 0.25 2 0.0 0.001 normalization 2,PASS
+BCD 0.25 2 0.0 0.001 fidelity range 2,PASS
+BCD 0.25 2 0.0 0.001 Euclidean energy 2,PASS
+BCD 0.25 2 0.0 0.001 Euclidean fidelity 2,PASS
+BCD 0.25 2 0.0 0.001 Euclidean moment 2,PASS
+BCD 0.25 1 0.7 0.3 ordering,PASS
+BCD 0.25 1 0.7 0.3 residual,PASS
+BCD 0.25 1 0.7 0.3 orthogonality,PASS
+BCD 0.25 1 0.7 0.3 nodes 0,PASS
+BCD 0.25 1 0.7 0.3 normalization 0,PASS
+BCD 0.25 1 0.7 0.3 fidelity range 0,PASS
+BCD 0.25 1 0.7 0.3 nodes 1,PASS
+BCD 0.25 1 0.7 0.3 normalization 1,PASS
+BCD 0.25 1 0.7 0.3 fidelity range 1,PASS
+BCD 0.25 1 0.7 0.3 nodes 2,PASS
+BCD 0.25 1 0.7 0.3 normalization 2,PASS
+BCD 0.25 1 0.7 0.3 fidelity range 2,PASS
+BCD 0.25 1 0.7 0.1 ordering,PASS
+BCD 0.25 1 0.7 0.1 residual,PASS
+BCD 0.25 1 0.7 0.1 orthogonality,PASS
+BCD 0.25 1 0.7 0.1 nodes 0,PASS
+BCD 0.25 1 0.7 0.1 normalization 0,PASS
+BCD 0.25 1 0.7 0.1 fidelity range 0,PASS
+BCD 0.25 1 0.7 0.1 nodes 1,PASS
+BCD 0.25 1 0.7 0.1 normalization 1,PASS
+BCD 0.25 1 0.7 0.1 fidelity range 1,PASS
+BCD 0.25 1 0.7 0.1 nodes 2,PASS
+BCD 0.25 1 0.7 0.1 normalization 2,PASS
+BCD 0.25 1 0.7 0.1 fidelity range 2,PASS
+BCD 0.25 1 0.7 0.05 ordering,PASS
+BCD 0.25 1 0.7 0.05 residual,PASS
+BCD 0.25 1 0.7 0.05 orthogonality,PASS
+BCD 0.25 1 0.7 0.05 nodes 0,PASS
+BCD 0.25 1 0.7 0.05 normalization 0,PASS
+BCD 0.25 1 0.7 0.05 fidelity range 0,PASS
+BCD 0.25 1 0.7 0.05 nodes 1,PASS
+BCD 0.25 1 0.7 0.05 normalization 1,PASS
+BCD 0.25 1 0.7 0.05 fidelity range 1,PASS
+BCD 0.25 1 0.7 0.05 nodes 2,PASS
+BCD 0.25 1 0.7 0.05 normalization 2,PASS
+BCD 0.25 1 0.7 0.05 fidelity range 2,PASS
+BCD 0.25 1 0.7 0.02 ordering,PASS
+BCD 0.25 1 0.7 0.02 residual,PASS
+BCD 0.25 1 0.7 0.02 orthogonality,PASS
+BCD 0.25 1 0.7 0.02 nodes 0,PASS
+BCD 0.25 1 0.7 0.02 normalization 0,PASS
+BCD 0.25 1 0.7 0.02 fidelity range 0,PASS
+BCD 0.25 1 0.7 0.02 nodes 1,PASS
+BCD 0.25 1 0.7 0.02 normalization 1,PASS
+BCD 0.25 1 0.7 0.02 fidelity range 1,PASS
+BCD 0.25 1 0.7 0.02 nodes 2,PASS
+BCD 0.25 1 0.7 0.02 normalization 2,PASS
+BCD 0.25 1 0.7 0.02 fidelity range 2,PASS
+BCD 0.25 1 0.7 0.01 ordering,PASS
+BCD 0.25 1 0.7 0.01 residual,PASS
+BCD 0.25 1 0.7 0.01 orthogonality,PASS
+BCD 0.25 1 0.7 0.01 nodes 0,PASS
+BCD 0.25 1 0.7 0.01 normalization 0,PASS
+BCD 0.25 1 0.7 0.01 fidelity range 0,PASS
+BCD 0.25 1 0.7 0.01 nodes 1,PASS
+BCD 0.25 1 0.7 0.01 normalization 1,PASS
+BCD 0.25 1 0.7 0.01 fidelity range 1,PASS
+BCD 0.25 1 0.7 0.01 nodes 2,PASS
+BCD 0.25 1 0.7 0.01 normalization 2,PASS
+BCD 0.25 1 0.7 0.01 fidelity range 2,PASS
+BCD 0.25 1 0.7 0.005 ordering,PASS
+BCD 0.25 1 0.7 0.005 residual,PASS
+BCD 0.25 1 0.7 0.005 orthogonality,PASS
+BCD 0.25 1 0.7 0.005 nodes 0,PASS
+BCD 0.25 1 0.7 0.005 normalization 0,PASS
+BCD 0.25 1 0.7 0.005 fidelity range 0,PASS
+BCD 0.25 1 0.7 0.005 nodes 1,PASS
+BCD 0.25 1 0.7 0.005 normalization 1,PASS
+BCD 0.25 1 0.7 0.005 fidelity range 1,PASS
+BCD 0.25 1 0.7 0.005 nodes 2,PASS
+BCD 0.25 1 0.7 0.005 normalization 2,PASS
+BCD 0.25 1 0.7 0.005 fidelity range 2,PASS
+BCD 0.25 1 0.7 0.001 ordering,PASS
+BCD 0.25 1 0.7 0.001 residual,PASS
+BCD 0.25 1 0.7 0.001 orthogonality,PASS
+BCD 0.25 1 0.7 0.001 nodes 0,PASS
+BCD 0.25 1 0.7 0.001 normalization 0,PASS
+BCD 0.25 1 0.7 0.001 fidelity range 0,PASS
+BCD 0.25 1 0.7 0.001 Euclidean energy 0,PASS
+BCD 0.25 1 0.7 0.001 Euclidean fidelity 0,PASS
+BCD 0.25 1 0.7 0.001 Euclidean moment 0,PASS
+BCD 0.25 1 0.7 0.001 Euclidean spacing 0,PASS
+BCD 0.25 1 0.7 0.001 nodes 1,PASS
+BCD 0.25 1 0.7 0.001 normalization 1,PASS
+BCD 0.25 1 0.7 0.001 fidelity range 1,PASS
+BCD 0.25 1 0.7 0.001 Euclidean energy 1,PASS
+BCD 0.25 1 0.7 0.001 Euclidean fidelity 1,PASS
+BCD 0.25 1 0.7 0.001 Euclidean moment 1,PASS
+BCD 0.25 1 0.7 0.001 Euclidean spacing 1,PASS
+BCD 0.25 1 0.7 0.001 nodes 2,PASS
+BCD 0.25 1 0.7 0.001 normalization 2,PASS
+BCD 0.25 1 0.7 0.001 fidelity range 2,PASS
+BCD 0.25 1 0.7 0.001 Euclidean energy 2,PASS
+BCD 0.25 1 0.7 0.001 Euclidean fidelity 2,PASS
+BCD 0.25 1 0.7 0.001 Euclidean moment 2,PASS
+BCD 4.0 0 0.0 0.3 ordering,PASS
+BCD 4.0 0 0.0 0.3 residual,PASS
+BCD 4.0 0 0.0 0.3 orthogonality,PASS
+BCD 4.0 0 0.0 0.3 nodes 0,PASS
+BCD 4.0 0 0.0 0.3 normalization 0,PASS
+BCD 4.0 0 0.0 0.3 fidelity range 0,PASS
+BCD 4.0 0 0.0 0.3 nodes 1,PASS
+BCD 4.0 0 0.0 0.3 normalization 1,PASS
+BCD 4.0 0 0.0 0.3 fidelity range 1,PASS
+BCD 4.0 0 0.0 0.3 nodes 2,PASS
+BCD 4.0 0 0.0 0.3 normalization 2,PASS
+BCD 4.0 0 0.0 0.3 fidelity range 2,PASS
+BCD 4.0 0 0.0 0.1 ordering,PASS
+BCD 4.0 0 0.0 0.1 residual,PASS
+BCD 4.0 0 0.0 0.1 orthogonality,PASS
+BCD 4.0 0 0.0 0.1 nodes 0,PASS
+BCD 4.0 0 0.0 0.1 normalization 0,PASS
+BCD 4.0 0 0.0 0.1 fidelity range 0,PASS
+BCD 4.0 0 0.0 0.1 nodes 1,PASS
+BCD 4.0 0 0.0 0.1 normalization 1,PASS
+BCD 4.0 0 0.0 0.1 fidelity range 1,PASS
+BCD 4.0 0 0.0 0.1 nodes 2,PASS
+BCD 4.0 0 0.0 0.1 normalization 2,PASS
+BCD 4.0 0 0.0 0.1 fidelity range 2,PASS
+BCD 4.0 0 0.0 0.05 ordering,PASS
+BCD 4.0 0 0.0 0.05 residual,PASS
+BCD 4.0 0 0.0 0.05 orthogonality,PASS
+BCD 4.0 0 0.0 0.05 nodes 0,PASS
+BCD 4.0 0 0.0 0.05 normalization 0,PASS
+BCD 4.0 0 0.0 0.05 fidelity range 0,PASS
+BCD 4.0 0 0.0 0.05 nodes 1,PASS
+BCD 4.0 0 0.0 0.05 normalization 1,PASS
+BCD 4.0 0 0.0 0.05 fidelity range 1,PASS
+BCD 4.0 0 0.0 0.05 nodes 2,PASS
+BCD 4.0 0 0.0 0.05 normalization 2,PASS
+BCD 4.0 0 0.0 0.05 fidelity range 2,PASS
+BCD 4.0 0 0.0 0.02 ordering,PASS
+BCD 4.0 0 0.0 0.02 residual,PASS
+BCD 4.0 0 0.0 0.02 orthogonality,PASS
+BCD 4.0 0 0.0 0.02 nodes 0,PASS
+BCD 4.0 0 0.0 0.02 normalization 0,PASS
+BCD 4.0 0 0.0 0.02 fidelity range 0,PASS
+BCD 4.0 0 0.0 0.02 nodes 1,PASS
+BCD 4.0 0 0.0 0.02 normalization 1,PASS
+BCD 4.0 0 0.0 0.02 fidelity range 1,PASS
+BCD 4.0 0 0.0 0.02 nodes 2,PASS
+BCD 4.0 0 0.0 0.02 normalization 2,PASS
+BCD 4.0 0 0.0 0.02 fidelity range 2,PASS
+BCD 4.0 0 0.0 0.01 ordering,PASS
+BCD 4.0 0 0.0 0.01 residual,PASS
+BCD 4.0 0 0.0 0.01 orthogonality,PASS
+BCD 4.0 0 0.0 0.01 nodes 0,PASS
+BCD 4.0 0 0.0 0.01 normalization 0,PASS
+BCD 4.0 0 0.0 0.01 fidelity range 0,PASS
+BCD 4.0 0 0.0 0.01 nodes 1,PASS
+BCD 4.0 0 0.0 0.01 normalization 1,PASS
+BCD 4.0 0 0.0 0.01 fidelity range 1,PASS
+BCD 4.0 0 0.0 0.01 nodes 2,PASS
+BCD 4.0 0 0.0 0.01 normalization 2,PASS
+BCD 4.0 0 0.0 0.01 fidelity range 2,PASS
+BCD 4.0 0 0.0 0.005 ordering,PASS
+BCD 4.0 0 0.0 0.005 residual,PASS
+BCD 4.0 0 0.0 0.005 orthogonality,PASS
+BCD 4.0 0 0.0 0.005 nodes 0,PASS
+BCD 4.0 0 0.0 0.005 normalization 0,PASS
+BCD 4.0 0 0.0 0.005 fidelity range 0,PASS
+BCD 4.0 0 0.0 0.005 nodes 1,PASS
+BCD 4.0 0 0.0 0.005 normalization 1,PASS
+BCD 4.0 0 0.0 0.005 fidelity range 1,PASS
+BCD 4.0 0 0.0 0.005 nodes 2,PASS
+BCD 4.0 0 0.0 0.005 normalization 2,PASS
+BCD 4.0 0 0.0 0.005 fidelity range 2,PASS
+BCD 4.0 0 0.0 0.001 ordering,PASS
+BCD 4.0 0 0.0 0.001 residual,PASS
+BCD 4.0 0 0.0 0.001 orthogonality,PASS
+BCD 4.0 0 0.0 0.001 nodes 0,PASS
+BCD 4.0 0 0.0 0.001 normalization 0,PASS
+BCD 4.0 0 0.0 0.001 fidelity range 0,PASS
+BCD 4.0 0 0.0 0.001 Euclidean energy 0,PASS
+BCD 4.0 0 0.0 0.001 Euclidean fidelity 0,PASS
+BCD 4.0 0 0.0 0.001 Euclidean moment 0,PASS
+BCD 4.0 0 0.0 0.001 Euclidean spacing 0,PASS
+BCD 4.0 0 0.0 0.001 nodes 1,PASS
+BCD 4.0 0 0.0 0.001 normalization 1,PASS
+BCD 4.0 0 0.0 0.001 fidelity range 1,PASS
+BCD 4.0 0 0.0 0.001 Euclidean energy 1,PASS
+BCD 4.0 0 0.0 0.001 Euclidean fidelity 1,PASS
+BCD 4.0 0 0.0 0.001 Euclidean moment 1,PASS
+BCD 4.0 0 0.0 0.001 Euclidean spacing 1,PASS
+BCD 4.0 0 0.0 0.001 nodes 2,PASS
+BCD 4.0 0 0.0 0.001 normalization 2,PASS
+BCD 4.0 0 0.0 0.001 fidelity range 2,PASS
+BCD 4.0 0 0.0 0.001 Euclidean energy 2,PASS
+BCD 4.0 0 0.0 0.001 Euclidean fidelity 2,PASS
+BCD 4.0 0 0.0 0.001 Euclidean moment 2,PASS
+BCD 4.0 1 0.0 0.3 ordering,PASS
+BCD 4.0 1 0.0 0.3 residual,PASS
+BCD 4.0 1 0.0 0.3 orthogonality,PASS
+BCD 4.0 1 0.0 0.3 nodes 0,PASS
+BCD 4.0 1 0.0 0.3 normalization 0,PASS
+BCD 4.0 1 0.0 0.3 fidelity range 0,PASS
+BCD 4.0 1 0.0 0.3 nodes 1,PASS
+BCD 4.0 1 0.0 0.3 normalization 1,PASS
+BCD 4.0 1 0.0 0.3 fidelity range 1,PASS
+BCD 4.0 1 0.0 0.3 nodes 2,PASS
+BCD 4.0 1 0.0 0.3 normalization 2,PASS
+BCD 4.0 1 0.0 0.3 fidelity range 2,PASS
+BCD 4.0 1 0.0 0.1 ordering,PASS
+BCD 4.0 1 0.0 0.1 residual,PASS
+BCD 4.0 1 0.0 0.1 orthogonality,PASS
+BCD 4.0 1 0.0 0.1 nodes 0,PASS
+BCD 4.0 1 0.0 0.1 normalization 0,PASS
+BCD 4.0 1 0.0 0.1 fidelity range 0,PASS
+BCD 4.0 1 0.0 0.1 nodes 1,PASS
+BCD 4.0 1 0.0 0.1 normalization 1,PASS
+BCD 4.0 1 0.0 0.1 fidelity range 1,PASS
+BCD 4.0 1 0.0 0.1 nodes 2,PASS
+BCD 4.0 1 0.0 0.1 normalization 2,PASS
+BCD 4.0 1 0.0 0.1 fidelity range 2,PASS
+BCD 4.0 1 0.0 0.05 ordering,PASS
+BCD 4.0 1 0.0 0.05 residual,PASS
+BCD 4.0 1 0.0 0.05 orthogonality,PASS
+BCD 4.0 1 0.0 0.05 nodes 0,PASS
+BCD 4.0 1 0.0 0.05 normalization 0,PASS
+BCD 4.0 1 0.0 0.05 fidelity range 0,PASS
+BCD 4.0 1 0.0 0.05 nodes 1,PASS
+BCD 4.0 1 0.0 0.05 normalization 1,PASS
+BCD 4.0 1 0.0 0.05 fidelity range 1,PASS
+BCD 4.0 1 0.0 0.05 nodes 2,PASS
+BCD 4.0 1 0.0 0.05 normalization 2,PASS
+BCD 4.0 1 0.0 0.05 fidelity range 2,PASS
+BCD 4.0 1 0.0 0.02 ordering,PASS
+BCD 4.0 1 0.0 0.02 residual,PASS
+BCD 4.0 1 0.0 0.02 orthogonality,PASS
+BCD 4.0 1 0.0 0.02 nodes 0,PASS
+BCD 4.0 1 0.0 0.02 normalization 0,PASS
+BCD 4.0 1 0.0 0.02 fidelity range 0,PASS
+BCD 4.0 1 0.0 0.02 nodes 1,PASS
+BCD 4.0 1 0.0 0.02 normalization 1,PASS
+BCD 4.0 1 0.0 0.02 fidelity range 1,PASS
+BCD 4.0 1 0.0 0.02 nodes 2,PASS
+BCD 4.0 1 0.0 0.02 normalization 2,PASS
+BCD 4.0 1 0.0 0.02 fidelity range 2,PASS
+BCD 4.0 1 0.0 0.01 ordering,PASS
+BCD 4.0 1 0.0 0.01 residual,PASS
+BCD 4.0 1 0.0 0.01 orthogonality,PASS
+BCD 4.0 1 0.0 0.01 nodes 0,PASS
+BCD 4.0 1 0.0 0.01 normalization 0,PASS
+BCD 4.0 1 0.0 0.01 fidelity range 0,PASS
+BCD 4.0 1 0.0 0.01 nodes 1,PASS
+BCD 4.0 1 0.0 0.01 normalization 1,PASS
+BCD 4.0 1 0.0 0.01 fidelity range 1,PASS
+BCD 4.0 1 0.0 0.01 nodes 2,PASS
+BCD 4.0 1 0.0 0.01 normalization 2,PASS
+BCD 4.0 1 0.0 0.01 fidelity range 2,PASS
+BCD 4.0 1 0.0 0.005 ordering,PASS
+BCD 4.0 1 0.0 0.005 residual,PASS
+BCD 4.0 1 0.0 0.005 orthogonality,PASS
+BCD 4.0 1 0.0 0.005 nodes 0,PASS
+BCD 4.0 1 0.0 0.005 normalization 0,PASS
+BCD 4.0 1 0.0 0.005 fidelity range 0,PASS
+BCD 4.0 1 0.0 0.005 nodes 1,PASS
+BCD 4.0 1 0.0 0.005 normalization 1,PASS
+BCD 4.0 1 0.0 0.005 fidelity range 1,PASS
+BCD 4.0 1 0.0 0.005 nodes 2,PASS
+BCD 4.0 1 0.0 0.005 normalization 2,PASS
+BCD 4.0 1 0.0 0.005 fidelity range 2,PASS
+BCD 4.0 1 0.0 0.001 ordering,PASS
+BCD 4.0 1 0.0 0.001 residual,PASS
+BCD 4.0 1 0.0 0.001 orthogonality,PASS
+BCD 4.0 1 0.0 0.001 nodes 0,PASS
+BCD 4.0 1 0.0 0.001 normalization 0,PASS
+BCD 4.0 1 0.0 0.001 fidelity range 0,PASS
+BCD 4.0 1 0.0 0.001 Euclidean energy 0,PASS
+BCD 4.0 1 0.0 0.001 Euclidean fidelity 0,PASS
+BCD 4.0 1 0.0 0.001 Euclidean moment 0,PASS
+BCD 4.0 1 0.0 0.001 Euclidean spacing 0,PASS
+BCD 4.0 1 0.0 0.001 nodes 1,PASS
+BCD 4.0 1 0.0 0.001 normalization 1,PASS
+BCD 4.0 1 0.0 0.001 fidelity range 1,PASS
+BCD 4.0 1 0.0 0.001 Euclidean energy 1,PASS
+BCD 4.0 1 0.0 0.001 Euclidean fidelity 1,PASS
+BCD 4.0 1 0.0 0.001 Euclidean moment 1,PASS
+BCD 4.0 1 0.0 0.001 Euclidean spacing 1,PASS
+BCD 4.0 1 0.0 0.001 nodes 2,PASS
+BCD 4.0 1 0.0 0.001 normalization 2,PASS
+BCD 4.0 1 0.0 0.001 fidelity range 2,PASS
+BCD 4.0 1 0.0 0.001 Euclidean energy 2,PASS
+BCD 4.0 1 0.0 0.001 Euclidean fidelity 2,PASS
+BCD 4.0 1 0.0 0.001 Euclidean moment 2,PASS
+BCD 4.0 2 0.0 0.3 ordering,PASS
+BCD 4.0 2 0.0 0.3 residual,PASS
+BCD 4.0 2 0.0 0.3 orthogonality,PASS
+BCD 4.0 2 0.0 0.3 nodes 0,PASS
+BCD 4.0 2 0.0 0.3 normalization 0,PASS
+BCD 4.0 2 0.0 0.3 fidelity range 0,PASS
+BCD 4.0 2 0.0 0.3 nodes 1,PASS
+BCD 4.0 2 0.0 0.3 normalization 1,PASS
+BCD 4.0 2 0.0 0.3 fidelity range 1,PASS
+BCD 4.0 2 0.0 0.3 nodes 2,PASS
+BCD 4.0 2 0.0 0.3 normalization 2,PASS
+BCD 4.0 2 0.0 0.3 fidelity range 2,PASS
+BCD 4.0 2 0.0 0.1 ordering,PASS
+BCD 4.0 2 0.0 0.1 residual,PASS
+BCD 4.0 2 0.0 0.1 orthogonality,PASS
+BCD 4.0 2 0.0 0.1 nodes 0,PASS
+BCD 4.0 2 0.0 0.1 normalization 0,PASS
+BCD 4.0 2 0.0 0.1 fidelity range 0,PASS
+BCD 4.0 2 0.0 0.1 nodes 1,PASS
+BCD 4.0 2 0.0 0.1 normalization 1,PASS
+BCD 4.0 2 0.0 0.1 fidelity range 1,PASS
+BCD 4.0 2 0.0 0.1 nodes 2,PASS
+BCD 4.0 2 0.0 0.1 normalization 2,PASS
+BCD 4.0 2 0.0 0.1 fidelity range 2,PASS
+BCD 4.0 2 0.0 0.05 ordering,PASS
+BCD 4.0 2 0.0 0.05 residual,PASS
+BCD 4.0 2 0.0 0.05 orthogonality,PASS
+BCD 4.0 2 0.0 0.05 nodes 0,PASS
+BCD 4.0 2 0.0 0.05 normalization 0,PASS
+BCD 4.0 2 0.0 0.05 fidelity range 0,PASS
+BCD 4.0 2 0.0 0.05 nodes 1,PASS
+BCD 4.0 2 0.0 0.05 normalization 1,PASS
+BCD 4.0 2 0.0 0.05 fidelity range 1,PASS
+BCD 4.0 2 0.0 0.05 nodes 2,PASS
+BCD 4.0 2 0.0 0.05 normalization 2,PASS
+BCD 4.0 2 0.0 0.05 fidelity range 2,PASS
+BCD 4.0 2 0.0 0.02 ordering,PASS
+BCD 4.0 2 0.0 0.02 residual,PASS
+BCD 4.0 2 0.0 0.02 orthogonality,PASS
+BCD 4.0 2 0.0 0.02 nodes 0,PASS
+BCD 4.0 2 0.0 0.02 normalization 0,PASS
+BCD 4.0 2 0.0 0.02 fidelity range 0,PASS
+BCD 4.0 2 0.0 0.02 nodes 1,PASS
+BCD 4.0 2 0.0 0.02 normalization 1,PASS
+BCD 4.0 2 0.0 0.02 fidelity range 1,PASS
+BCD 4.0 2 0.0 0.02 nodes 2,PASS
+BCD 4.0 2 0.0 0.02 normalization 2,PASS
+BCD 4.0 2 0.0 0.02 fidelity range 2,PASS
+BCD 4.0 2 0.0 0.01 ordering,PASS
+BCD 4.0 2 0.0 0.01 residual,PASS
+BCD 4.0 2 0.0 0.01 orthogonality,PASS
+BCD 4.0 2 0.0 0.01 nodes 0,PASS
+BCD 4.0 2 0.0 0.01 normalization 0,PASS
+BCD 4.0 2 0.0 0.01 fidelity range 0,PASS
+BCD 4.0 2 0.0 0.01 nodes 1,PASS
+BCD 4.0 2 0.0 0.01 normalization 1,PASS
+BCD 4.0 2 0.0 0.01 fidelity range 1,PASS
+BCD 4.0 2 0.0 0.01 nodes 2,PASS
+BCD 4.0 2 0.0 0.01 normalization 2,PASS
+BCD 4.0 2 0.0 0.01 fidelity range 2,PASS
+BCD 4.0 2 0.0 0.005 ordering,PASS
+BCD 4.0 2 0.0 0.005 residual,PASS
+BCD 4.0 2 0.0 0.005 orthogonality,PASS
+BCD 4.0 2 0.0 0.005 nodes 0,PASS
+BCD 4.0 2 0.0 0.005 normalization 0,PASS
+BCD 4.0 2 0.0 0.005 fidelity range 0,PASS
+BCD 4.0 2 0.0 0.005 nodes 1,PASS
+BCD 4.0 2 0.0 0.005 normalization 1,PASS
+BCD 4.0 2 0.0 0.005 fidelity range 1,PASS
+BCD 4.0 2 0.0 0.005 nodes 2,PASS
+BCD 4.0 2 0.0 0.005 normalization 2,PASS
+BCD 4.0 2 0.0 0.005 fidelity range 2,PASS
+BCD 4.0 2 0.0 0.001 ordering,PASS
+BCD 4.0 2 0.0 0.001 residual,PASS
+BCD 4.0 2 0.0 0.001 orthogonality,PASS
+BCD 4.0 2 0.0 0.001 nodes 0,PASS
+BCD 4.0 2 0.0 0.001 normalization 0,PASS
+BCD 4.0 2 0.0 0.001 fidelity range 0,PASS
+BCD 4.0 2 0.0 0.001 Euclidean energy 0,PASS
+BCD 4.0 2 0.0 0.001 Euclidean fidelity 0,PASS
+BCD 4.0 2 0.0 0.001 Euclidean moment 0,PASS
+BCD 4.0 2 0.0 0.001 Euclidean spacing 0,PASS
+BCD 4.0 2 0.0 0.001 nodes 1,PASS
+BCD 4.0 2 0.0 0.001 normalization 1,PASS
+BCD 4.0 2 0.0 0.001 fidelity range 1,PASS
+BCD 4.0 2 0.0 0.001 Euclidean energy 1,PASS
+BCD 4.0 2 0.0 0.001 Euclidean fidelity 1,PASS
+BCD 4.0 2 0.0 0.001 Euclidean moment 1,PASS
+BCD 4.0 2 0.0 0.001 Euclidean spacing 1,PASS
+BCD 4.0 2 0.0 0.001 nodes 2,PASS
+BCD 4.0 2 0.0 0.001 normalization 2,PASS
+BCD 4.0 2 0.0 0.001 fidelity range 2,PASS
+BCD 4.0 2 0.0 0.001 Euclidean energy 2,PASS
+BCD 4.0 2 0.0 0.001 Euclidean fidelity 2,PASS
+BCD 4.0 2 0.0 0.001 Euclidean moment 2,PASS
+BCD 4.0 1 0.7 0.3 ordering,PASS
+BCD 4.0 1 0.7 0.3 residual,PASS
+BCD 4.0 1 0.7 0.3 orthogonality,PASS
+BCD 4.0 1 0.7 0.3 nodes 0,PASS
+BCD 4.0 1 0.7 0.3 normalization 0,PASS
+BCD 4.0 1 0.7 0.3 fidelity range 0,PASS
+BCD 4.0 1 0.7 0.3 nodes 1,PASS
+BCD 4.0 1 0.7 0.3 normalization 1,PASS
+BCD 4.0 1 0.7 0.3 fidelity range 1,PASS
+BCD 4.0 1 0.7 0.3 nodes 2,PASS
+BCD 4.0 1 0.7 0.3 normalization 2,PASS
+BCD 4.0 1 0.7 0.3 fidelity range 2,PASS
+BCD 4.0 1 0.7 0.1 ordering,PASS
+BCD 4.0 1 0.7 0.1 residual,PASS
+BCD 4.0 1 0.7 0.1 orthogonality,PASS
+BCD 4.0 1 0.7 0.1 nodes 0,PASS
+BCD 4.0 1 0.7 0.1 normalization 0,PASS
+BCD 4.0 1 0.7 0.1 fidelity range 0,PASS
+BCD 4.0 1 0.7 0.1 nodes 1,PASS
+BCD 4.0 1 0.7 0.1 normalization 1,PASS
+BCD 4.0 1 0.7 0.1 fidelity range 1,PASS
+BCD 4.0 1 0.7 0.1 nodes 2,PASS
+BCD 4.0 1 0.7 0.1 normalization 2,PASS
+BCD 4.0 1 0.7 0.1 fidelity range 2,PASS
+BCD 4.0 1 0.7 0.05 ordering,PASS
+BCD 4.0 1 0.7 0.05 residual,PASS
+BCD 4.0 1 0.7 0.05 orthogonality,PASS
+BCD 4.0 1 0.7 0.05 nodes 0,PASS
+BCD 4.0 1 0.7 0.05 normalization 0,PASS
+BCD 4.0 1 0.7 0.05 fidelity range 0,PASS
+BCD 4.0 1 0.7 0.05 nodes 1,PASS
+BCD 4.0 1 0.7 0.05 normalization 1,PASS
+BCD 4.0 1 0.7 0.05 fidelity range 1,PASS
+BCD 4.0 1 0.7 0.05 nodes 2,PASS
+BCD 4.0 1 0.7 0.05 normalization 2,PASS
+BCD 4.0 1 0.7 0.05 fidelity range 2,PASS
+BCD 4.0 1 0.7 0.02 ordering,PASS
+BCD 4.0 1 0.7 0.02 residual,PASS
+BCD 4.0 1 0.7 0.02 orthogonality,PASS
+BCD 4.0 1 0.7 0.02 nodes 0,PASS
+BCD 4.0 1 0.7 0.02 normalization 0,PASS
+BCD 4.0 1 0.7 0.02 fidelity range 0,PASS
+BCD 4.0 1 0.7 0.02 nodes 1,PASS
+BCD 4.0 1 0.7 0.02 normalization 1,PASS
+BCD 4.0 1 0.7 0.02 fidelity range 1,PASS
+BCD 4.0 1 0.7 0.02 nodes 2,PASS
+BCD 4.0 1 0.7 0.02 normalization 2,PASS
+BCD 4.0 1 0.7 0.02 fidelity range 2,PASS
+BCD 4.0 1 0.7 0.01 ordering,PASS
+BCD 4.0 1 0.7 0.01 residual,PASS
+BCD 4.0 1 0.7 0.01 orthogonality,PASS
+BCD 4.0 1 0.7 0.01 nodes 0,PASS
+BCD 4.0 1 0.7 0.01 normalization 0,PASS
+BCD 4.0 1 0.7 0.01 fidelity range 0,PASS
+BCD 4.0 1 0.7 0.01 nodes 1,PASS
+BCD 4.0 1 0.7 0.01 normalization 1,PASS
+BCD 4.0 1 0.7 0.01 fidelity range 1,PASS
+BCD 4.0 1 0.7 0.01 nodes 2,PASS
+BCD 4.0 1 0.7 0.01 normalization 2,PASS
+BCD 4.0 1 0.7 0.01 fidelity range 2,PASS
+BCD 4.0 1 0.7 0.005 ordering,PASS
+BCD 4.0 1 0.7 0.005 residual,PASS
+BCD 4.0 1 0.7 0.005 orthogonality,PASS
+BCD 4.0 1 0.7 0.005 nodes 0,PASS
+BCD 4.0 1 0.7 0.005 normalization 0,PASS
+BCD 4.0 1 0.7 0.005 fidelity range 0,PASS
+BCD 4.0 1 0.7 0.005 nodes 1,PASS
+BCD 4.0 1 0.7 0.005 normalization 1,PASS
+BCD 4.0 1 0.7 0.005 fidelity range 1,PASS
+BCD 4.0 1 0.7 0.005 nodes 2,PASS
+BCD 4.0 1 0.7 0.005 normalization 2,PASS
+BCD 4.0 1 0.7 0.005 fidelity range 2,PASS
+BCD 4.0 1 0.7 0.001 ordering,PASS
+BCD 4.0 1 0.7 0.001 residual,PASS
+BCD 4.0 1 0.7 0.001 orthogonality,PASS
+BCD 4.0 1 0.7 0.001 nodes 0,PASS
+BCD 4.0 1 0.7 0.001 normalization 0,PASS
+BCD 4.0 1 0.7 0.001 fidelity range 0,PASS
+BCD 4.0 1 0.7 0.001 Euclidean energy 0,PASS
+BCD 4.0 1 0.7 0.001 Euclidean fidelity 0,PASS
+BCD 4.0 1 0.7 0.001 Euclidean moment 0,PASS
+BCD 4.0 1 0.7 0.001 Euclidean spacing 0,PASS
+BCD 4.0 1 0.7 0.001 nodes 1,PASS
+BCD 4.0 1 0.7 0.001 normalization 1,PASS
+BCD 4.0 1 0.7 0.001 fidelity range 1,PASS
+BCD 4.0 1 0.7 0.001 Euclidean energy 1,PASS
+BCD 4.0 1 0.7 0.001 Euclidean fidelity 1,PASS
+BCD 4.0 1 0.7 0.001 Euclidean moment 1,PASS
+BCD 4.0 1 0.7 0.001 Euclidean spacing 1,PASS
+BCD 4.0 1 0.7 0.001 nodes 2,PASS
+BCD 4.0 1 0.7 0.001 normalization 2,PASS
+BCD 4.0 1 0.7 0.001 fidelity range 2,PASS
+BCD 4.0 1 0.7 0.001 Euclidean energy 2,PASS
+BCD 4.0 1 0.7 0.001 Euclidean fidelity 2,PASS
+BCD 4.0 1 0.7 0.001 Euclidean moment 2,PASS
+BCD 9.0 0 0.0 0.3 ordering,PASS
+BCD 9.0 0 0.0 0.3 residual,PASS
+BCD 9.0 0 0.0 0.3 orthogonality,PASS
+BCD 9.0 0 0.0 0.3 nodes 0,PASS
+BCD 9.0 0 0.0 0.3 normalization 0,PASS
+BCD 9.0 0 0.0 0.3 fidelity range 0,PASS
+BCD 9.0 0 0.0 0.3 nodes 1,PASS
+BCD 9.0 0 0.0 0.3 normalization 1,PASS
+BCD 9.0 0 0.0 0.3 fidelity range 1,PASS
+BCD 9.0 0 0.0 0.3 nodes 2,PASS
+BCD 9.0 0 0.0 0.3 normalization 2,PASS
+BCD 9.0 0 0.0 0.3 fidelity range 2,PASS
+BCD 9.0 0 0.0 0.1 ordering,PASS
+BCD 9.0 0 0.0 0.1 residual,PASS
+BCD 9.0 0 0.0 0.1 orthogonality,PASS
+BCD 9.0 0 0.0 0.1 nodes 0,PASS
+BCD 9.0 0 0.0 0.1 normalization 0,PASS
+BCD 9.0 0 0.0 0.1 fidelity range 0,PASS
+BCD 9.0 0 0.0 0.1 nodes 1,PASS
+BCD 9.0 0 0.0 0.1 normalization 1,PASS
+BCD 9.0 0 0.0 0.1 fidelity range 1,PASS
+BCD 9.0 0 0.0 0.1 nodes 2,PASS
+BCD 9.0 0 0.0 0.1 normalization 2,PASS
+BCD 9.0 0 0.0 0.1 fidelity range 2,PASS
+BCD 9.0 0 0.0 0.05 ordering,PASS
+BCD 9.0 0 0.0 0.05 residual,PASS
+BCD 9.0 0 0.0 0.05 orthogonality,PASS
+BCD 9.0 0 0.0 0.05 nodes 0,PASS
+BCD 9.0 0 0.0 0.05 normalization 0,PASS
+BCD 9.0 0 0.0 0.05 fidelity range 0,PASS
+BCD 9.0 0 0.0 0.05 nodes 1,PASS
+BCD 9.0 0 0.0 0.05 normalization 1,PASS
+BCD 9.0 0 0.0 0.05 fidelity range 1,PASS
+BCD 9.0 0 0.0 0.05 nodes 2,PASS
+BCD 9.0 0 0.0 0.05 normalization 2,PASS
+BCD 9.0 0 0.0 0.05 fidelity range 2,PASS
+BCD 9.0 0 0.0 0.02 ordering,PASS
+BCD 9.0 0 0.0 0.02 residual,PASS
+BCD 9.0 0 0.0 0.02 orthogonality,PASS
+BCD 9.0 0 0.0 0.02 nodes 0,PASS
+BCD 9.0 0 0.0 0.02 normalization 0,PASS
+BCD 9.0 0 0.0 0.02 fidelity range 0,PASS
+BCD 9.0 0 0.0 0.02 nodes 1,PASS
+BCD 9.0 0 0.0 0.02 normalization 1,PASS
+BCD 9.0 0 0.0 0.02 fidelity range 1,PASS
+BCD 9.0 0 0.0 0.02 nodes 2,PASS
+BCD 9.0 0 0.0 0.02 normalization 2,PASS
+BCD 9.0 0 0.0 0.02 fidelity range 2,PASS
+BCD 9.0 0 0.0 0.01 ordering,PASS
+BCD 9.0 0 0.0 0.01 residual,PASS
+BCD 9.0 0 0.0 0.01 orthogonality,PASS
+BCD 9.0 0 0.0 0.01 nodes 0,PASS
+BCD 9.0 0 0.0 0.01 normalization 0,PASS
+BCD 9.0 0 0.0 0.01 fidelity range 0,PASS
+BCD 9.0 0 0.0 0.01 nodes 1,PASS
+BCD 9.0 0 0.0 0.01 normalization 1,PASS
+BCD 9.0 0 0.0 0.01 fidelity range 1,PASS
+BCD 9.0 0 0.0 0.01 nodes 2,PASS
+BCD 9.0 0 0.0 0.01 normalization 2,PASS
+BCD 9.0 0 0.0 0.01 fidelity range 2,PASS
+BCD 9.0 0 0.0 0.005 ordering,PASS
+BCD 9.0 0 0.0 0.005 residual,PASS
+BCD 9.0 0 0.0 0.005 orthogonality,PASS
+BCD 9.0 0 0.0 0.005 nodes 0,PASS
+BCD 9.0 0 0.0 0.005 normalization 0,PASS
+BCD 9.0 0 0.0 0.005 fidelity range 0,PASS
+BCD 9.0 0 0.0 0.005 nodes 1,PASS
+BCD 9.0 0 0.0 0.005 normalization 1,PASS
+BCD 9.0 0 0.0 0.005 fidelity range 1,PASS
+BCD 9.0 0 0.0 0.005 nodes 2,PASS
+BCD 9.0 0 0.0 0.005 normalization 2,PASS
+BCD 9.0 0 0.0 0.005 fidelity range 2,PASS
+BCD 9.0 0 0.0 0.001 ordering,PASS
+BCD 9.0 0 0.0 0.001 residual,PASS
+BCD 9.0 0 0.0 0.001 orthogonality,PASS
+BCD 9.0 0 0.0 0.001 nodes 0,PASS
+BCD 9.0 0 0.0 0.001 normalization 0,PASS
+BCD 9.0 0 0.0 0.001 fidelity range 0,PASS
+BCD 9.0 0 0.0 0.001 Euclidean energy 0,PASS
+BCD 9.0 0 0.0 0.001 Euclidean fidelity 0,PASS
+BCD 9.0 0 0.0 0.001 Euclidean moment 0,PASS
+BCD 9.0 0 0.0 0.001 Euclidean spacing 0,PASS
+BCD 9.0 0 0.0 0.001 nodes 1,PASS
+BCD 9.0 0 0.0 0.001 normalization 1,PASS
+BCD 9.0 0 0.0 0.001 fidelity range 1,PASS
+BCD 9.0 0 0.0 0.001 Euclidean energy 1,PASS
+BCD 9.0 0 0.0 0.001 Euclidean fidelity 1,PASS
+BCD 9.0 0 0.0 0.001 Euclidean moment 1,PASS
+BCD 9.0 0 0.0 0.001 Euclidean spacing 1,PASS
+BCD 9.0 0 0.0 0.001 nodes 2,PASS
+BCD 9.0 0 0.0 0.001 normalization 2,PASS
+BCD 9.0 0 0.0 0.001 fidelity range 2,PASS
+BCD 9.0 0 0.0 0.001 Euclidean energy 2,PASS
+BCD 9.0 0 0.0 0.001 Euclidean fidelity 2,PASS
+BCD 9.0 0 0.0 0.001 Euclidean moment 2,PASS
+BCD 9.0 1 0.0 0.3 ordering,PASS
+BCD 9.0 1 0.0 0.3 residual,PASS
+BCD 9.0 1 0.0 0.3 orthogonality,PASS
+BCD 9.0 1 0.0 0.3 nodes 0,PASS
+BCD 9.0 1 0.0 0.3 normalization 0,PASS
+BCD 9.0 1 0.0 0.3 fidelity range 0,PASS
+BCD 9.0 1 0.0 0.3 nodes 1,PASS
+BCD 9.0 1 0.0 0.3 normalization 1,PASS
+BCD 9.0 1 0.0 0.3 fidelity range 1,PASS
+BCD 9.0 1 0.0 0.3 nodes 2,PASS
+BCD 9.0 1 0.0 0.3 normalization 2,PASS
+BCD 9.0 1 0.0 0.3 fidelity range 2,PASS
+BCD 9.0 1 0.0 0.1 ordering,PASS
+BCD 9.0 1 0.0 0.1 residual,PASS
+BCD 9.0 1 0.0 0.1 orthogonality,PASS
+BCD 9.0 1 0.0 0.1 nodes 0,PASS
+BCD 9.0 1 0.0 0.1 normalization 0,PASS
+BCD 9.0 1 0.0 0.1 fidelity range 0,PASS
+BCD 9.0 1 0.0 0.1 nodes 1,PASS
+BCD 9.0 1 0.0 0.1 normalization 1,PASS
+BCD 9.0 1 0.0 0.1 fidelity range 1,PASS
+BCD 9.0 1 0.0 0.1 nodes 2,PASS
+BCD 9.0 1 0.0 0.1 normalization 2,PASS
+BCD 9.0 1 0.0 0.1 fidelity range 2,PASS
+BCD 9.0 1 0.0 0.05 ordering,PASS
+BCD 9.0 1 0.0 0.05 residual,PASS
+BCD 9.0 1 0.0 0.05 orthogonality,PASS
+BCD 9.0 1 0.0 0.05 nodes 0,PASS
+BCD 9.0 1 0.0 0.05 normalization 0,PASS
+BCD 9.0 1 0.0 0.05 fidelity range 0,PASS
+BCD 9.0 1 0.0 0.05 nodes 1,PASS
+BCD 9.0 1 0.0 0.05 normalization 1,PASS
+BCD 9.0 1 0.0 0.05 fidelity range 1,PASS
+BCD 9.0 1 0.0 0.05 nodes 2,PASS
+BCD 9.0 1 0.0 0.05 normalization 2,PASS
+BCD 9.0 1 0.0 0.05 fidelity range 2,PASS
+BCD 9.0 1 0.0 0.02 ordering,PASS
+BCD 9.0 1 0.0 0.02 residual,PASS
+BCD 9.0 1 0.0 0.02 orthogonality,PASS
+BCD 9.0 1 0.0 0.02 nodes 0,PASS
+BCD 9.0 1 0.0 0.02 normalization 0,PASS
+BCD 9.0 1 0.0 0.02 fidelity range 0,PASS
+BCD 9.0 1 0.0 0.02 nodes 1,PASS
+BCD 9.0 1 0.0 0.02 normalization 1,PASS
+BCD 9.0 1 0.0 0.02 fidelity range 1,PASS
+BCD 9.0 1 0.0 0.02 nodes 2,PASS
+BCD 9.0 1 0.0 0.02 normalization 2,PASS
+BCD 9.0 1 0.0 0.02 fidelity range 2,PASS
+BCD 9.0 1 0.0 0.01 ordering,PASS
+BCD 9.0 1 0.0 0.01 residual,PASS
+BCD 9.0 1 0.0 0.01 orthogonality,PASS
+BCD 9.0 1 0.0 0.01 nodes 0,PASS
+BCD 9.0 1 0.0 0.01 normalization 0,PASS
+BCD 9.0 1 0.0 0.01 fidelity range 0,PASS
+BCD 9.0 1 0.0 0.01 nodes 1,PASS
+BCD 9.0 1 0.0 0.01 normalization 1,PASS
+BCD 9.0 1 0.0 0.01 fidelity range 1,PASS
+BCD 9.0 1 0.0 0.01 nodes 2,PASS
+BCD 9.0 1 0.0 0.01 normalization 2,PASS
+BCD 9.0 1 0.0 0.01 fidelity range 2,PASS
+BCD 9.0 1 0.0 0.005 ordering,PASS
+BCD 9.0 1 0.0 0.005 residual,PASS
+BCD 9.0 1 0.0 0.005 orthogonality,PASS
+BCD 9.0 1 0.0 0.005 nodes 0,PASS
+BCD 9.0 1 0.0 0.005 normalization 0,PASS
+BCD 9.0 1 0.0 0.005 fidelity range 0,PASS
+BCD 9.0 1 0.0 0.005 nodes 1,PASS
+BCD 9.0 1 0.0 0.005 normalization 1,PASS
+BCD 9.0 1 0.0 0.005 fidelity range 1,PASS
+BCD 9.0 1 0.0 0.005 nodes 2,PASS
+BCD 9.0 1 0.0 0.005 normalization 2,PASS
+BCD 9.0 1 0.0 0.005 fidelity range 2,PASS
+BCD 9.0 1 0.0 0.001 ordering,PASS
+BCD 9.0 1 0.0 0.001 residual,PASS
+BCD 9.0 1 0.0 0.001 orthogonality,PASS
+BCD 9.0 1 0.0 0.001 nodes 0,PASS
+BCD 9.0 1 0.0 0.001 normalization 0,PASS
+BCD 9.0 1 0.0 0.001 fidelity range 0,PASS
+BCD 9.0 1 0.0 0.001 Euclidean energy 0,PASS
+BCD 9.0 1 0.0 0.001 Euclidean fidelity 0,PASS
+BCD 9.0 1 0.0 0.001 Euclidean moment 0,PASS
+BCD 9.0 1 0.0 0.001 Euclidean spacing 0,PASS
+BCD 9.0 1 0.0 0.001 nodes 1,PASS
+BCD 9.0 1 0.0 0.001 normalization 1,PASS
+BCD 9.0 1 0.0 0.001 fidelity range 1,PASS
+BCD 9.0 1 0.0 0.001 Euclidean energy 1,PASS
+BCD 9.0 1 0.0 0.001 Euclidean fidelity 1,PASS
+BCD 9.0 1 0.0 0.001 Euclidean moment 1,PASS
+BCD 9.0 1 0.0 0.001 Euclidean spacing 1,PASS
+BCD 9.0 1 0.0 0.001 nodes 2,PASS
+BCD 9.0 1 0.0 0.001 normalization 2,PASS
+BCD 9.0 1 0.0 0.001 fidelity range 2,PASS
+BCD 9.0 1 0.0 0.001 Euclidean energy 2,PASS
+BCD 9.0 1 0.0 0.001 Euclidean fidelity 2,PASS
+BCD 9.0 1 0.0 0.001 Euclidean moment 2,PASS
+BCD 9.0 2 0.0 0.3 ordering,PASS
+BCD 9.0 2 0.0 0.3 residual,PASS
+BCD 9.0 2 0.0 0.3 orthogonality,PASS
+BCD 9.0 2 0.0 0.3 nodes 0,PASS
+BCD 9.0 2 0.0 0.3 normalization 0,PASS
+BCD 9.0 2 0.0 0.3 fidelity range 0,PASS
+BCD 9.0 2 0.0 0.3 nodes 1,PASS
+BCD 9.0 2 0.0 0.3 normalization 1,PASS
+BCD 9.0 2 0.0 0.3 fidelity range 1,PASS
+BCD 9.0 2 0.0 0.3 nodes 2,PASS
+BCD 9.0 2 0.0 0.3 normalization 2,PASS
+BCD 9.0 2 0.0 0.3 fidelity range 2,PASS
+BCD 9.0 2 0.0 0.1 ordering,PASS
+BCD 9.0 2 0.0 0.1 residual,PASS
+BCD 9.0 2 0.0 0.1 orthogonality,PASS
+BCD 9.0 2 0.0 0.1 nodes 0,PASS
+BCD 9.0 2 0.0 0.1 normalization 0,PASS
+BCD 9.0 2 0.0 0.1 fidelity range 0,PASS
+BCD 9.0 2 0.0 0.1 nodes 1,PASS
+BCD 9.0 2 0.0 0.1 normalization 1,PASS
+BCD 9.0 2 0.0 0.1 fidelity range 1,PASS
+BCD 9.0 2 0.0 0.1 nodes 2,PASS
+BCD 9.0 2 0.0 0.1 normalization 2,PASS
+BCD 9.0 2 0.0 0.1 fidelity range 2,PASS
+BCD 9.0 2 0.0 0.05 ordering,PASS
+BCD 9.0 2 0.0 0.05 residual,PASS
+BCD 9.0 2 0.0 0.05 orthogonality,PASS
+BCD 9.0 2 0.0 0.05 nodes 0,PASS
+BCD 9.0 2 0.0 0.05 normalization 0,PASS
+BCD 9.0 2 0.0 0.05 fidelity range 0,PASS
+BCD 9.0 2 0.0 0.05 nodes 1,PASS
+BCD 9.0 2 0.0 0.05 normalization 1,PASS
+BCD 9.0 2 0.0 0.05 fidelity range 1,PASS
+BCD 9.0 2 0.0 0.05 nodes 2,PASS
+BCD 9.0 2 0.0 0.05 normalization 2,PASS
+BCD 9.0 2 0.0 0.05 fidelity range 2,PASS
+BCD 9.0 2 0.0 0.02 ordering,PASS
+BCD 9.0 2 0.0 0.02 residual,PASS
+BCD 9.0 2 0.0 0.02 orthogonality,PASS
+BCD 9.0 2 0.0 0.02 nodes 0,PASS
+BCD 9.0 2 0.0 0.02 normalization 0,PASS
+BCD 9.0 2 0.0 0.02 fidelity range 0,PASS
+BCD 9.0 2 0.0 0.02 nodes 1,PASS
+BCD 9.0 2 0.0 0.02 normalization 1,PASS
+BCD 9.0 2 0.0 0.02 fidelity range 1,PASS
+BCD 9.0 2 0.0 0.02 nodes 2,PASS
+BCD 9.0 2 0.0 0.02 normalization 2,PASS
+BCD 9.0 2 0.0 0.02 fidelity range 2,PASS
+BCD 9.0 2 0.0 0.01 ordering,PASS
+BCD 9.0 2 0.0 0.01 residual,PASS
+BCD 9.0 2 0.0 0.01 orthogonality,PASS
+BCD 9.0 2 0.0 0.01 nodes 0,PASS
+BCD 9.0 2 0.0 0.01 normalization 0,PASS
+BCD 9.0 2 0.0 0.01 fidelity range 0,PASS
+BCD 9.0 2 0.0 0.01 nodes 1,PASS
+BCD 9.0 2 0.0 0.01 normalization 1,PASS
+BCD 9.0 2 0.0 0.01 fidelity range 1,PASS
+BCD 9.0 2 0.0 0.01 nodes 2,PASS
+BCD 9.0 2 0.0 0.01 normalization 2,PASS
+BCD 9.0 2 0.0 0.01 fidelity range 2,PASS
+BCD 9.0 2 0.0 0.005 ordering,PASS
+BCD 9.0 2 0.0 0.005 residual,PASS
+BCD 9.0 2 0.0 0.005 orthogonality,PASS
+BCD 9.0 2 0.0 0.005 nodes 0,PASS
+BCD 9.0 2 0.0 0.005 normalization 0,PASS
+BCD 9.0 2 0.0 0.005 fidelity range 0,PASS
+BCD 9.0 2 0.0 0.005 nodes 1,PASS
+BCD 9.0 2 0.0 0.005 normalization 1,PASS
+BCD 9.0 2 0.0 0.005 fidelity range 1,PASS
+BCD 9.0 2 0.0 0.005 nodes 2,PASS
+BCD 9.0 2 0.0 0.005 normalization 2,PASS
+BCD 9.0 2 0.0 0.005 fidelity range 2,PASS
+BCD 9.0 2 0.0 0.001 ordering,PASS
+BCD 9.0 2 0.0 0.001 residual,PASS
+BCD 9.0 2 0.0 0.001 orthogonality,PASS
+BCD 9.0 2 0.0 0.001 nodes 0,PASS
+BCD 9.0 2 0.0 0.001 normalization 0,PASS
+BCD 9.0 2 0.0 0.001 fidelity range 0,PASS
+BCD 9.0 2 0.0 0.001 Euclidean energy 0,PASS
+BCD 9.0 2 0.0 0.001 Euclidean fidelity 0,PASS
+BCD 9.0 2 0.0 0.001 Euclidean moment 0,PASS
+BCD 9.0 2 0.0 0.001 Euclidean spacing 0,PASS
+BCD 9.0 2 0.0 0.001 nodes 1,PASS
+BCD 9.0 2 0.0 0.001 normalization 1,PASS
+BCD 9.0 2 0.0 0.001 fidelity range 1,PASS
+BCD 9.0 2 0.0 0.001 Euclidean energy 1,PASS
+BCD 9.0 2 0.0 0.001 Euclidean fidelity 1,PASS
+BCD 9.0 2 0.0 0.001 Euclidean moment 1,PASS
+BCD 9.0 2 0.0 0.001 Euclidean spacing 1,PASS
+BCD 9.0 2 0.0 0.001 nodes 2,PASS
+BCD 9.0 2 0.0 0.001 normalization 2,PASS
+BCD 9.0 2 0.0 0.001 fidelity range 2,PASS
+BCD 9.0 2 0.0 0.001 Euclidean energy 2,PASS
+BCD 9.0 2 0.0 0.001 Euclidean fidelity 2,PASS
+BCD 9.0 2 0.0 0.001 Euclidean moment 2,PASS
+BCD 9.0 1 0.7 0.3 ordering,PASS
+BCD 9.0 1 0.7 0.3 residual,PASS
+BCD 9.0 1 0.7 0.3 orthogonality,PASS
+BCD 9.0 1 0.7 0.3 nodes 0,PASS
+BCD 9.0 1 0.7 0.3 normalization 0,PASS
+BCD 9.0 1 0.7 0.3 fidelity range 0,PASS
+BCD 9.0 1 0.7 0.3 nodes 1,PASS
+BCD 9.0 1 0.7 0.3 normalization 1,PASS
+BCD 9.0 1 0.7 0.3 fidelity range 1,PASS
+BCD 9.0 1 0.7 0.3 nodes 2,PASS
+BCD 9.0 1 0.7 0.3 normalization 2,PASS
+BCD 9.0 1 0.7 0.3 fidelity range 2,PASS
+BCD 9.0 1 0.7 0.1 ordering,PASS
+BCD 9.0 1 0.7 0.1 residual,PASS
+BCD 9.0 1 0.7 0.1 orthogonality,PASS
+BCD 9.0 1 0.7 0.1 nodes 0,PASS
+BCD 9.0 1 0.7 0.1 normalization 0,PASS
+BCD 9.0 1 0.7 0.1 fidelity range 0,PASS
+BCD 9.0 1 0.7 0.1 nodes 1,PASS
+BCD 9.0 1 0.7 0.1 normalization 1,PASS
+BCD 9.0 1 0.7 0.1 fidelity range 1,PASS
+BCD 9.0 1 0.7 0.1 nodes 2,PASS
+BCD 9.0 1 0.7 0.1 normalization 2,PASS
+BCD 9.0 1 0.7 0.1 fidelity range 2,PASS
+BCD 9.0 1 0.7 0.05 ordering,PASS
+BCD 9.0 1 0.7 0.05 residual,PASS
+BCD 9.0 1 0.7 0.05 orthogonality,PASS
+BCD 9.0 1 0.7 0.05 nodes 0,PASS
+BCD 9.0 1 0.7 0.05 normalization 0,PASS
+BCD 9.0 1 0.7 0.05 fidelity range 0,PASS
+BCD 9.0 1 0.7 0.05 nodes 1,PASS
+BCD 9.0 1 0.7 0.05 normalization 1,PASS
+BCD 9.0 1 0.7 0.05 fidelity range 1,PASS
+BCD 9.0 1 0.7 0.05 nodes 2,PASS
+BCD 9.0 1 0.7 0.05 normalization 2,PASS
+BCD 9.0 1 0.7 0.05 fidelity range 2,PASS
+BCD 9.0 1 0.7 0.02 ordering,PASS
+BCD 9.0 1 0.7 0.02 residual,PASS
+BCD 9.0 1 0.7 0.02 orthogonality,PASS
+BCD 9.0 1 0.7 0.02 nodes 0,PASS
+BCD 9.0 1 0.7 0.02 normalization 0,PASS
+BCD 9.0 1 0.7 0.02 fidelity range 0,PASS
+BCD 9.0 1 0.7 0.02 nodes 1,PASS
+BCD 9.0 1 0.7 0.02 normalization 1,PASS
+BCD 9.0 1 0.7 0.02 fidelity range 1,PASS
+BCD 9.0 1 0.7 0.02 nodes 2,PASS
+BCD 9.0 1 0.7 0.02 normalization 2,PASS
+BCD 9.0 1 0.7 0.02 fidelity range 2,PASS
+BCD 9.0 1 0.7 0.01 ordering,PASS
+BCD 9.0 1 0.7 0.01 residual,PASS
+BCD 9.0 1 0.7 0.01 orthogonality,PASS
+BCD 9.0 1 0.7 0.01 nodes 0,PASS
+BCD 9.0 1 0.7 0.01 normalization 0,PASS
+BCD 9.0 1 0.7 0.01 fidelity range 0,PASS
+BCD 9.0 1 0.7 0.01 nodes 1,PASS
+BCD 9.0 1 0.7 0.01 normalization 1,PASS
+BCD 9.0 1 0.7 0.01 fidelity range 1,PASS
+BCD 9.0 1 0.7 0.01 nodes 2,PASS
+BCD 9.0 1 0.7 0.01 normalization 2,PASS
+BCD 9.0 1 0.7 0.01 fidelity range 2,PASS
+BCD 9.0 1 0.7 0.005 ordering,PASS
+BCD 9.0 1 0.7 0.005 residual,PASS
+BCD 9.0 1 0.7 0.005 orthogonality,PASS
+BCD 9.0 1 0.7 0.005 nodes 0,PASS
+BCD 9.0 1 0.7 0.005 normalization 0,PASS
+BCD 9.0 1 0.7 0.005 fidelity range 0,PASS
+BCD 9.0 1 0.7 0.005 nodes 1,PASS
+BCD 9.0 1 0.7 0.005 normalization 1,PASS
+BCD 9.0 1 0.7 0.005 fidelity range 1,PASS
+BCD 9.0 1 0.7 0.005 nodes 2,PASS
+BCD 9.0 1 0.7 0.005 normalization 2,PASS
+BCD 9.0 1 0.7 0.005 fidelity range 2,PASS
+BCD 9.0 1 0.7 0.001 ordering,PASS
+BCD 9.0 1 0.7 0.001 residual,PASS
+BCD 9.0 1 0.7 0.001 orthogonality,PASS
+BCD 9.0 1 0.7 0.001 nodes 0,PASS
+BCD 9.0 1 0.7 0.001 normalization 0,PASS
+BCD 9.0 1 0.7 0.001 fidelity range 0,PASS
+BCD 9.0 1 0.7 0.001 Euclidean energy 0,PASS
+BCD 9.0 1 0.7 0.001 Euclidean fidelity 0,PASS
+BCD 9.0 1 0.7 0.001 Euclidean moment 0,PASS
+BCD 9.0 1 0.7 0.001 Euclidean spacing 0,PASS
+BCD 9.0 1 0.7 0.001 nodes 1,PASS
+BCD 9.0 1 0.7 0.001 normalization 1,PASS
+BCD 9.0 1 0.7 0.001 fidelity range 1,PASS
+BCD 9.0 1 0.7 0.001 Euclidean energy 1,PASS
+BCD 9.0 1 0.7 0.001 Euclidean fidelity 1,PASS
+BCD 9.0 1 0.7 0.001 Euclidean moment 1,PASS
+BCD 9.0 1 0.7 0.001 Euclidean spacing 1,PASS
+BCD 9.0 1 0.7 0.001 nodes 2,PASS
+BCD 9.0 1 0.7 0.001 normalization 2,PASS
+BCD 9.0 1 0.7 0.001 fidelity range 2,PASS
+BCD 9.0 1 0.7 0.001 Euclidean energy 2,PASS
+BCD 9.0 1 0.7 0.001 Euclidean fidelity 2,PASS
+BCD 9.0 1 0.7 0.001 Euclidean moment 2,PASS
+E reversal 0.25 1 0.3,PASS
+E reversal 0.25 1 0.1,PASS
+E reversal 0.25 1 0.05,PASS
+E reversal 0.25 1 0.02,PASS
+E reversal 0.25 1 0.01,PASS
+E reversal 0.25 1 0.005,PASS
+E reversal 0.25 1 0.001,PASS
+E degeneracy 0.25 1 0,PASS
+E degeneracy 0.25 1 1,PASS
+E degeneracy 0.25 1 2,PASS
+E reversal 0.25 2 0.3,PASS
+E reversal 0.25 2 0.1,PASS
+E reversal 0.25 2 0.05,PASS
+E reversal 0.25 2 0.02,PASS
+E reversal 0.25 2 0.01,PASS
+E reversal 0.25 2 0.005,PASS
+E reversal 0.25 2 0.001,PASS
+E degeneracy 0.25 2 0,PASS
+E degeneracy 0.25 2 1,PASS
+E degeneracy 0.25 2 2,PASS
+E reversal 4.0 1 0.3,PASS
+E reversal 4.0 1 0.1,PASS
+E reversal 4.0 1 0.05,PASS
+E reversal 4.0 1 0.02,PASS
+E reversal 4.0 1 0.01,PASS
+E reversal 4.0 1 0.005,PASS
+E reversal 4.0 1 0.001,PASS
+E degeneracy 4.0 1 0,PASS
+E degeneracy 4.0 1 1,PASS
+E degeneracy 4.0 1 2,PASS
+E reversal 4.0 2 0.3,PASS
+E reversal 4.0 2 0.1,PASS
+E reversal 4.0 2 0.05,PASS
+E reversal 4.0 2 0.02,PASS
+E reversal 4.0 2 0.01,PASS
+E reversal 4.0 2 0.005,PASS
+E reversal 4.0 2 0.001,PASS
+E degeneracy 4.0 2 0,PASS
+E degeneracy 4.0 2 1,PASS
+E degeneracy 4.0 2 2,PASS
+E reversal 9.0 1 0.3,PASS
+E reversal 9.0 1 0.1,PASS
+E reversal 9.0 1 0.05,PASS
+E reversal 9.0 1 0.02,PASS
+E reversal 9.0 1 0.01,PASS
+E reversal 9.0 1 0.005,PASS
+E reversal 9.0 1 0.001,PASS
+E degeneracy 9.0 1 0,PASS
+E degeneracy 9.0 1 1,PASS
+E degeneracy 9.0 1 2,PASS
+E reversal 9.0 2 0.3,PASS
+E reversal 9.0 2 0.1,PASS
+E reversal 9.0 2 0.05,PASS
+E reversal 9.0 2 0.02,PASS
+E reversal 9.0 2 0.01,PASS
+E reversal 9.0 2 0.005,PASS
+E reversal 9.0 2 0.001,PASS
+E degeneracy 9.0 2 0,PASS
+E degeneracy 9.0 2 1,PASS
+E degeneracy 9.0 2 2,PASS
+F1 nr=0 mesh accuracy,PASS
+F1 nr=0 domain stability,PASS
+F1 nr=0 convergence order,PASS
+F1 nr=0 nodes,PASS
+F1 nr=1 mesh accuracy,PASS
+F1 nr=1 domain stability,PASS
+F1 nr=1 convergence order,PASS
+F1 nr=1 nodes,PASS
+F1 nr=2 mesh accuracy,PASS
+F1 nr=2 domain stability,PASS
+F1 nr=2 convergence order,PASS
+F1 nr=2 nodes,PASS
+F2 nr=0 mesh accuracy,PASS
+F2 nr=0 domain stability,PASS
+F2 nr=0 convergence order,PASS
+F2 nr=0 nodes,PASS
+F2 nr=1 mesh accuracy,PASS
+F2 nr=1 domain stability,PASS
+F2 nr=1 convergence order,PASS
+F2 nr=1 nodes,PASS
+F2 nr=2 mesh accuracy,PASS
+F2 nr=2 domain stability,PASS
+F2 nr=2 convergence order,PASS
+F2 nr=2 nodes,PASS
+F3 nr=0 mesh accuracy,PASS
+F3 nr=0 domain stability,PASS
+F3 nr=0 convergence order,PASS
+F3 nr=0 nodes,PASS
+F3 nr=1 mesh accuracy,PASS
+F3 nr=1 domain stability,PASS
+F3 nr=1 convergence order,PASS
+F3 nr=1 nodes,PASS
+F3 nr=2 mesh accuracy,PASS
+F3 nr=2 domain stability,PASS
+F3 nr=2 convergence order,PASS
+F3 nr=2 nodes,PASS
+F4 nr=0 mesh accuracy,PASS
+F4 nr=0 domain stability,PASS
+F4 nr=0 convergence order,PASS
+F4 nr=0 nodes,PASS
+F4 nr=1 mesh accuracy,PASS
+F4 nr=1 domain stability,PASS
+F4 nr=1 convergence order,PASS
+F4 nr=1 nodes,PASS
+F4 nr=2 mesh accuracy,PASS
+F4 nr=2 domain stability,PASS
+F4 nr=2 convergence order,PASS
+F4 nr=2 nodes,PASS
+F5 nr=0 mesh accuracy,PASS
+F5 nr=0 domain stability,PASS
+F5 nr=0 convergence order,PASS
+F5 nr=0 nodes,PASS
+F5 nr=1 mesh accuracy,PASS
+F5 nr=1 domain stability,PASS
+F5 nr=1 convergence order,PASS
+F5 nr=1 nodes,PASS
+F5 nr=2 mesh accuracy,PASS
+F5 nr=2 domain stability,PASS
+F5 nr=2 convergence order,PASS
+F5 nr=2 nodes,PASS
+F6 nr=0 mesh accuracy,PASS
+F6 nr=0 domain stability,PASS
+F6 nr=0 convergence order,PASS
+F6 nr=0 nodes,PASS
+F6 nr=1 mesh accuracy,PASS
+F6 nr=1 domain stability,PASS
+F6 nr=1 convergence order,PASS
+F6 nr=1 nodes,PASS
+F6 nr=2 mesh accuracy,PASS
+F6 nr=2 domain stability,PASS
+F6 nr=2 convergence order,PASS
+F6 nr=2 nodes,PASS
+F7 nr=0 mesh accuracy,PASS
+F7 nr=0 domain stability,PASS
+F7 nr=0 convergence order,PASS
+F7 nr=0 nodes,PASS
+F7 nr=1 mesh accuracy,PASS
+F7 nr=1 domain stability,PASS
+F7 nr=1 convergence order,PASS
+F7 nr=1 nodes,PASS
+F7 nr=2 mesh accuracy,PASS
+F7 nr=2 domain stability,PASS
+F7 nr=2 convergence order,PASS
+F7 nr=2 nodes,PASS
+F8 nr=0 mesh accuracy,PASS
+F8 nr=0 domain stability,PASS
+F8 nr=0 convergence order,PASS
+F8 nr=0 nodes,PASS
+F8 nr=1 mesh accuracy,PASS
+F8 nr=1 domain stability,PASS
+F8 nr=1 convergence order,PASS
+F8 nr=1 nodes,PASS
+F8 nr=2 mesh accuracy,PASS
+F8 nr=2 domain stability,PASS
+F8 nr=2 convergence order,PASS
+F8 nr=2 nodes,PASS
+G optimizer delta=0.25,PASS
+G local minimum delta=0.25,PASS
+G minimum position delta=0.25,PASS
+G minimum energy delta=0.25,PASS
+G optimizer delta=4.0,PASS
+G local minimum delta=4.0,PASS
+G minimum position delta=4.0,PASS
+G minimum energy delta=4.0,PASS
+G optimizer delta=9.0,PASS
+G local minimum delta=9.0,PASS
+G minimum position delta=9.0,PASS
+G minimum energy delta=9.0,PASS

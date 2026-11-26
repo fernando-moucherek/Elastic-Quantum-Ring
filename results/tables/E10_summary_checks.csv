@@ -1,0 +1,444 @@
+test,status
+A1 N=300: node count,PASS
+A1 N=600: node count,PASS
+A1 N=1200: node count,PASS
+A1 N=2400: node count,PASS
+A1 N=4800: node count,PASS
+A1: errors decrease,PASS
+A1: variational upper bounds,PASS
+A1: asymptotic order near two,PASS
+A1: final relative error below 1e-6,PASS
+A2 N=300: node count,PASS
+A2 N=600: node count,PASS
+A2 N=1200: node count,PASS
+A2 N=2400: node count,PASS
+A2 N=4800: node count,PASS
+A2: errors decrease,PASS
+A2: variational upper bounds,PASS
+A2: asymptotic order near two,PASS
+A2: final relative error below 1e-6,PASS
+A3 N=300: node count,PASS
+A3 N=600: node count,PASS
+A3 N=1200: node count,PASS
+A3 N=2400: node count,PASS
+A3 N=4800: node count,PASS
+A3: errors decrease,PASS
+A3: variational upper bounds,PASS
+A3: asymptotic order near two,PASS
+A3: final relative error below 1e-6,PASS
+A4 N=300: node count,PASS
+A4 N=600: node count,PASS
+A4 N=1200: node count,PASS
+A4 N=2400: node count,PASS
+A4 N=4800: node count,PASS
+A4: errors decrease,PASS
+A4: variational upper bounds,PASS
+A4: asymptotic order near two,PASS
+A4: final relative error below 1e-6,PASS
+A5 N=300: node count,PASS
+A5 N=600: node count,PASS
+A5 N=1200: node count,PASS
+A5 N=2400: node count,PASS
+A5 N=4800: node count,PASS
+A5: errors decrease,PASS
+A5: variational upper bounds,PASS
+A5: asymptotic order near two,PASS
+A5: final relative error below 1e-6,PASS
+A6 N=300: node count,PASS
+A6 N=600: node count,PASS
+A6 N=1200: node count,PASS
+A6 N=2400: node count,PASS
+A6 N=4800: node count,PASS
+A6: errors decrease,PASS
+A6: variational upper bounds,PASS
+A6: asymptotic order near two,PASS
+A6: final relative error below 1e-6,PASS
+B1 N=300: node sequence,PASS
+B1 N=300: matrix residual,PASS
+B1 N=300: orthogonality,PASS
+B1 N=600: node sequence,PASS
+B1 N=600: matrix residual,PASS
+B1 N=600: orthogonality,PASS
+B1 N=1200: node sequence,PASS
+B1 N=1200: matrix residual,PASS
+B1 N=1200: orthogonality,PASS
+B1 N=2400: node sequence,PASS
+B1 N=2400: matrix residual,PASS
+B1 N=2400: orthogonality,PASS
+B1 N=4800: node sequence,PASS
+B1 N=4800: matrix residual,PASS
+B1 N=4800: orthogonality,PASS
+B1 nr=0: mesh ordering,PASS
+B1 nr=0: observed order,PASS
+B1 nr=0: estimated error,PASS
+B1 nr=1: mesh ordering,PASS
+B1 nr=1: observed order,PASS
+B1 nr=1: estimated error,PASS
+B1 nr=2: mesh ordering,PASS
+B1 nr=2: observed order,PASS
+B1 nr=2: estimated error,PASS
+B1 nr=3: mesh ordering,PASS
+B1 nr=3: observed order,PASS
+B1 nr=3: estimated error,PASS
+B1 nr=4: mesh ordering,PASS
+B1 nr=4: observed order,PASS
+B1 nr=4: estimated error,PASS
+B2 N=300: node sequence,PASS
+B2 N=300: matrix residual,PASS
+B2 N=300: orthogonality,PASS
+B2 N=600: node sequence,PASS
+B2 N=600: matrix residual,PASS
+B2 N=600: orthogonality,PASS
+B2 N=1200: node sequence,PASS
+B2 N=1200: matrix residual,PASS
+B2 N=1200: orthogonality,PASS
+B2 N=2400: node sequence,PASS
+B2 N=2400: matrix residual,PASS
+B2 N=2400: orthogonality,PASS
+B2 N=4800: node sequence,PASS
+B2 N=4800: matrix residual,PASS
+B2 N=4800: orthogonality,PASS
+B2 nr=0: mesh ordering,PASS
+B2 nr=0: observed order,PASS
+B2 nr=0: estimated error,PASS
+B2 nr=1: mesh ordering,PASS
+B2 nr=1: observed order,PASS
+B2 nr=1: estimated error,PASS
+B2 nr=2: mesh ordering,PASS
+B2 nr=2: observed order,PASS
+B2 nr=2: estimated error,PASS
+B2 nr=3: mesh ordering,PASS
+B2 nr=3: observed order,PASS
+B2 nr=3: estimated error,PASS
+B2 nr=4: mesh ordering,PASS
+B2 nr=4: observed order,PASS
+B2 nr=4: estimated error,PASS
+B3 N=300: node sequence,PASS
+B3 N=300: matrix residual,PASS
+B3 N=300: orthogonality,PASS
+B3 N=600: node sequence,PASS
+B3 N=600: matrix residual,PASS
+B3 N=600: orthogonality,PASS
+B3 N=1200: node sequence,PASS
+B3 N=1200: matrix residual,PASS
+B3 N=1200: orthogonality,PASS
+B3 N=2400: node sequence,PASS
+B3 N=2400: matrix residual,PASS
+B3 N=2400: orthogonality,PASS
+B3 N=4800: node sequence,PASS
+B3 N=4800: matrix residual,PASS
+B3 N=4800: orthogonality,PASS
+B3 nr=0: mesh ordering,PASS
+B3 nr=0: observed order,PASS
+B3 nr=0: estimated error,PASS
+B3 nr=1: mesh ordering,PASS
+B3 nr=1: observed order,PASS
+B3 nr=1: estimated error,PASS
+B3 nr=2: mesh ordering,PASS
+B3 nr=2: observed order,PASS
+B3 nr=2: estimated error,PASS
+B3 nr=3: mesh ordering,PASS
+B3 nr=3: observed order,PASS
+B3 nr=3: estimated error,PASS
+B3 nr=4: mesh ordering,PASS
+B3 nr=4: observed order,PASS
+B3 nr=4: estimated error,PASS
+B4 N=300: node sequence,PASS
+B4 N=300: matrix residual,PASS
+B4 N=300: orthogonality,PASS
+B4 N=600: node sequence,PASS
+B4 N=600: matrix residual,PASS
+B4 N=600: orthogonality,PASS
+B4 N=1200: node sequence,PASS
+B4 N=1200: matrix residual,PASS
+B4 N=1200: orthogonality,PASS
+B4 N=2400: node sequence,PASS
+B4 N=2400: matrix residual,PASS
+B4 N=2400: orthogonality,PASS
+B4 N=4800: node sequence,PASS
+B4 N=4800: matrix residual,PASS
+B4 N=4800: orthogonality,PASS
+B4 nr=0: mesh ordering,PASS
+B4 nr=0: observed order,PASS
+B4 nr=0: estimated error,PASS
+B4 nr=1: mesh ordering,PASS
+B4 nr=1: observed order,PASS
+B4 nr=1: estimated error,PASS
+B4 nr=2: mesh ordering,PASS
+B4 nr=2: observed order,PASS
+B4 nr=2: estimated error,PASS
+B4 nr=3: mesh ordering,PASS
+B4 nr=3: observed order,PASS
+B4 nr=3: estimated error,PASS
+B4 nr=4: mesh ordering,PASS
+B4 nr=4: observed order,PASS
+B4 nr=4: estimated error,PASS
+B5 N=300: node sequence,PASS
+B5 N=300: matrix residual,PASS
+B5 N=300: orthogonality,PASS
+B5 N=600: node sequence,PASS
+B5 N=600: matrix residual,PASS
+B5 N=600: orthogonality,PASS
+B5 N=1200: node sequence,PASS
+B5 N=1200: matrix residual,PASS
+B5 N=1200: orthogonality,PASS
+B5 N=2400: node sequence,PASS
+B5 N=2400: matrix residual,PASS
+B5 N=2400: orthogonality,PASS
+B5 N=4800: node sequence,PASS
+B5 N=4800: matrix residual,PASS
+B5 N=4800: orthogonality,PASS
+B5 nr=0: mesh ordering,PASS
+B5 nr=0: observed order,PASS
+B5 nr=0: estimated error,PASS
+B5 nr=1: mesh ordering,PASS
+B5 nr=1: observed order,PASS
+B5 nr=1: estimated error,PASS
+B5 nr=2: mesh ordering,PASS
+B5 nr=2: observed order,PASS
+B5 nr=2: estimated error,PASS
+B5 nr=3: mesh ordering,PASS
+B5 nr=3: observed order,PASS
+B5 nr=3: estimated error,PASS
+B5 nr=4: mesh ordering,PASS
+B5 nr=4: observed order,PASS
+B5 nr=4: estimated error,PASS
+C1: outer-domain stability,PASS
+C2: outer-domain stability,PASS
+C3: outer-domain stability,PASS
+C4: outer-domain stability,PASS
+C5: outer-domain stability,PASS
+D1: quadrature order 4,PASS
+D1: quadrature order 6,PASS
+D1: quadrature order 8,PASS
+D2: quadrature order 4,PASS
+D2: quadrature order 6,PASS
+D2: quadrature order 8,PASS
+D3: quadrature order 4,PASS
+D3: quadrature order 6,PASS
+D3: quadrature order 8,PASS
+E01: energy error,PASS
+E01: node count,PASS
+E01: fidelity,PASS
+E01: wavefunction L2,PASS
+E01: exact domain norm,PASS
+E02: energy error,PASS
+E02: node count,PASS
+E02: fidelity,PASS
+E02: wavefunction L2,PASS
+E02: exact domain norm,PASS
+E03: energy error,PASS
+E03: node count,PASS
+E03: fidelity,PASS
+E03: wavefunction L2,PASS
+E03: exact domain norm,PASS
+E04: energy error,PASS
+E04: node count,PASS
+E04: fidelity,PASS
+E04: wavefunction L2,PASS
+E04: exact domain norm,PASS
+E05: energy error,PASS
+E05: node count,PASS
+E05: fidelity,PASS
+E05: wavefunction L2,PASS
+E05: exact domain norm,PASS
+E06: energy error,PASS
+E06: node count,PASS
+E06: fidelity,PASS
+E06: wavefunction L2,PASS
+E06: exact domain norm,PASS
+E07: energy error,PASS
+E07: node count,PASS
+E07: fidelity,PASS
+E07: wavefunction L2,PASS
+E07: exact domain norm,PASS
+E08: energy error,PASS
+E08: node count,PASS
+E08: fidelity,PASS
+E08: wavefunction L2,PASS
+E08: exact domain norm,PASS
+E09: energy error,PASS
+E09: node count,PASS
+E09: fidelity,PASS
+E09: wavefunction L2,PASS
+E09: exact domain norm,PASS
+E10: energy error,PASS
+E10: node count,PASS
+E10: fidelity,PASS
+E10: wavefunction L2,PASS
+E10: exact domain norm,PASS
+E11: energy error,PASS
+E11: node count,PASS
+E11: fidelity,PASS
+E11: wavefunction L2,PASS
+E11: exact domain norm,PASS
+E12: energy error,PASS
+E12: node count,PASS
+E12: fidelity,PASS
+E12: wavefunction L2,PASS
+E12: exact domain norm,PASS
+E13: energy error,PASS
+E13: node count,PASS
+E13: fidelity,PASS
+E13: wavefunction L2,PASS
+E13: exact domain norm,PASS
+E14: energy error,PASS
+E14: node count,PASS
+E14: fidelity,PASS
+E14: wavefunction L2,PASS
+E14: exact domain norm,PASS
+E15: energy error,PASS
+E15: node count,PASS
+E15: fidelity,PASS
+E15: wavefunction L2,PASS
+E15: exact domain norm,PASS
+E16: energy error,PASS
+E16: node count,PASS
+E16: fidelity,PASS
+E16: wavefunction L2,PASS
+E16: exact domain norm,PASS
+E17: energy error,PASS
+E17: node count,PASS
+E17: fidelity,PASS
+E17: wavefunction L2,PASS
+E17: exact domain norm,PASS
+E18: energy error,PASS
+E18: node count,PASS
+E18: fidelity,PASS
+E18: wavefunction L2,PASS
+E18: exact domain norm,PASS
+E19: energy error,PASS
+E19: node count,PASS
+E19: fidelity,PASS
+E19: wavefunction L2,PASS
+E19: exact domain norm,PASS
+E20: energy error,PASS
+E20: node count,PASS
+E20: fidelity,PASS
+E20: wavefunction L2,PASS
+E20: exact domain norm,PASS
+E21: energy error,PASS
+E21: node count,PASS
+E21: fidelity,PASS
+E21: wavefunction L2,PASS
+E21: exact domain norm,PASS
+E22: energy error,PASS
+E22: node count,PASS
+E22: fidelity,PASS
+E22: wavefunction L2,PASS
+E22: exact domain norm,PASS
+E23: energy error,PASS
+E23: node count,PASS
+E23: fidelity,PASS
+E23: wavefunction L2,PASS
+E23: exact domain norm,PASS
+E24: energy error,PASS
+E24: node count,PASS
+E24: fidelity,PASS
+E24: wavefunction L2,PASS
+E24: exact domain norm,PASS
+E25: energy error,PASS
+E25: node count,PASS
+E25: fidelity,PASS
+E25: wavefunction L2,PASS
+E25: exact domain norm,PASS
+E26: energy error,PASS
+E26: node count,PASS
+E26: fidelity,PASS
+E26: wavefunction L2,PASS
+E26: exact domain norm,PASS
+E27: energy error,PASS
+E27: node count,PASS
+E27: fidelity,PASS
+E27: wavefunction L2,PASS
+E27: exact domain norm,PASS
+E28: energy error,PASS
+E28: node count,PASS
+E28: fidelity,PASS
+E28: wavefunction L2,PASS
+E28: exact domain norm,PASS
+E29: energy error,PASS
+E29: node count,PASS
+E29: fidelity,PASS
+E29: wavefunction L2,PASS
+E29: exact domain norm,PASS
+E30: energy error,PASS
+E30: node count,PASS
+E30: fidelity,PASS
+E30: wavefunction L2,PASS
+E30: exact domain norm,PASS
+E31: energy error,PASS
+E31: node count,PASS
+E31: fidelity,PASS
+E31: wavefunction L2,PASS
+E31: exact domain norm,PASS
+E32: energy error,PASS
+E32: node count,PASS
+E32: fidelity,PASS
+E32: wavefunction L2,PASS
+E32: exact domain norm,PASS
+E33: energy error,PASS
+E33: node count,PASS
+E33: fidelity,PASS
+E33: wavefunction L2,PASS
+E33: exact domain norm,PASS
+E34: energy error,PASS
+E34: node count,PASS
+E34: fidelity,PASS
+E34: wavefunction L2,PASS
+E34: exact domain norm,PASS
+E35: energy error,PASS
+E35: node count,PASS
+E35: fidelity,PASS
+E35: wavefunction L2,PASS
+E35: exact domain norm,PASS
+E36: energy error,PASS
+E36: node count,PASS
+E36: fidelity,PASS
+E36: wavefunction L2,PASS
+E36: exact domain norm,PASS
+E37: energy error,PASS
+E37: node count,PASS
+E37: fidelity,PASS
+E37: wavefunction L2,PASS
+E37: exact domain norm,PASS
+E38: energy error,PASS
+E38: node count,PASS
+E38: fidelity,PASS
+E38: wavefunction L2,PASS
+E38: exact domain norm,PASS
+E39: energy error,PASS
+E39: node count,PASS
+E39: fidelity,PASS
+E39: wavefunction L2,PASS
+E39: exact domain norm,PASS
+E40: energy error,PASS
+E40: node count,PASS
+E40: fidelity,PASS
+E40: wavefunction L2,PASS
+E40: exact domain norm,PASS
+E41: energy error,PASS
+E41: node count,PASS
+E41: fidelity,PASS
+E41: wavefunction L2,PASS
+E41: exact domain norm,PASS
+E42: energy error,PASS
+E42: node count,PASS
+E42: fidelity,PASS
+E42: wavefunction L2,PASS
+E42: exact domain norm,PASS
+E43: energy error,PASS
+E43: node count,PASS
+E43: fidelity,PASS
+E43: wavefunction L2,PASS
+E43: exact domain norm,PASS
+E44: energy error,PASS
+E44: node count,PASS
+E44: fidelity,PASS
+E44: wavefunction L2,PASS
+E44: exact domain norm,PASS
+E45: energy error,PASS
+E45: node count,PASS
+E45: fidelity,PASS
+E45: wavefunction L2,PASS
+E45: exact domain norm,PASS

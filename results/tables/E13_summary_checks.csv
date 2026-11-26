@@ -1,0 +1,3231 @@
+test,status
+C1 Neumann finite energies,PASS
+C1 Neumann spectral ordering,PASS
+C1 Neumann node sequence,PASS
+C1 Neumann matrix residual,PASS
+C1 Neumann orthogonality,PASS
+C1 Neumann outer boundary,PASS
+C1 Neumann negative eigenvalue count,PASS
+C1 Dirichlet finite energies,PASS
+C1 Dirichlet spectral ordering,PASS
+C1 Dirichlet node sequence,PASS
+C1 Dirichlet matrix residual,PASS
+C1 Dirichlet orthogonality,PASS
+C1 Dirichlet outer boundary,PASS
+C1 Dirichlet negative eigenvalue count,PASS
+C1 Dirichlet Dirichlet boundary,PASS
+C1 old/new solver agreement,PASS
+C1 Robin zero equals Neumann,PASS
+C1 Dirichlet above Neumann,PASS
+C1 spectral interlacing,PASS
+C2 Neumann finite energies,PASS
+C2 Neumann spectral ordering,PASS
+C2 Neumann node sequence,PASS
+C2 Neumann matrix residual,PASS
+C2 Neumann orthogonality,PASS
+C2 Neumann outer boundary,PASS
+C2 Neumann negative eigenvalue count,PASS
+C2 Dirichlet finite energies,PASS
+C2 Dirichlet spectral ordering,PASS
+C2 Dirichlet node sequence,PASS
+C2 Dirichlet matrix residual,PASS
+C2 Dirichlet orthogonality,PASS
+C2 Dirichlet outer boundary,PASS
+C2 Dirichlet negative eigenvalue count,PASS
+C2 Dirichlet Dirichlet boundary,PASS
+C2 old/new solver agreement,PASS
+C2 Robin zero equals Neumann,PASS
+C2 Dirichlet above Neumann,PASS
+C2 spectral interlacing,PASS
+C3 Neumann finite energies,PASS
+C3 Neumann spectral ordering,PASS
+C3 Neumann node sequence,PASS
+C3 Neumann matrix residual,PASS
+C3 Neumann orthogonality,PASS
+C3 Neumann outer boundary,PASS
+C3 Neumann negative eigenvalue count,PASS
+C3 Dirichlet finite energies,PASS
+C3 Dirichlet spectral ordering,PASS
+C3 Dirichlet node sequence,PASS
+C3 Dirichlet matrix residual,PASS
+C3 Dirichlet orthogonality,PASS
+C3 Dirichlet outer boundary,PASS
+C3 Dirichlet negative eigenvalue count,PASS
+C3 Dirichlet Dirichlet boundary,PASS
+C3 old/new solver agreement,PASS
+C3 Robin zero equals Neumann,PASS
+C3 Dirichlet above Neumann,PASS
+C3 spectral interlacing,PASS
+C4 Neumann finite energies,PASS
+C4 Neumann spectral ordering,PASS
+C4 Neumann node sequence,PASS
+C4 Neumann matrix residual,PASS
+C4 Neumann orthogonality,PASS
+C4 Neumann outer boundary,PASS
+C4 Neumann negative eigenvalue count,PASS
+C4 Dirichlet finite energies,PASS
+C4 Dirichlet spectral ordering,PASS
+C4 Dirichlet node sequence,PASS
+C4 Dirichlet matrix residual,PASS
+C4 Dirichlet orthogonality,PASS
+C4 Dirichlet outer boundary,PASS
+C4 Dirichlet negative eigenvalue count,PASS
+C4 Dirichlet Dirichlet boundary,PASS
+C4 old/new solver agreement,PASS
+C4 Robin zero equals Neumann,PASS
+C4 Dirichlet above Neumann,PASS
+C4 spectral interlacing,PASS
+B C1 lambda=-1.153396 finite energies,PASS
+B C1 lambda=-1.153396 spectral ordering,PASS
+B C1 lambda=-1.153396 node sequence,PASS
+B C1 lambda=-1.153396 matrix residual,PASS
+B C1 lambda=-1.153396 orthogonality,PASS
+B C1 lambda=-1.153396 outer boundary,PASS
+B C1 lambda=-1.153396 negative eigenvalue count,PASS
+B C1 lambda=-1.153396 upper bound,PASS
+B C1 lambda=-1.153396 interlacing,PASS
+B C1 lambda=-1.11495 finite energies,PASS
+B C1 lambda=-1.11495 spectral ordering,PASS
+B C1 lambda=-1.11495 node sequence,PASS
+B C1 lambda=-1.11495 matrix residual,PASS
+B C1 lambda=-1.11495 orthogonality,PASS
+B C1 lambda=-1.11495 outer boundary,PASS
+B C1 lambda=-1.11495 negative eigenvalue count,PASS
+B C1 lambda=-1.11495 upper bound,PASS
+B C1 lambda=-1.11495 interlacing,PASS
+B C1 lambda=-1.076503 finite energies,PASS
+B C1 lambda=-1.076503 spectral ordering,PASS
+B C1 lambda=-1.076503 node sequence,PASS
+B C1 lambda=-1.076503 matrix residual,PASS
+B C1 lambda=-1.076503 orthogonality,PASS
+B C1 lambda=-1.076503 outer boundary,PASS
+B C1 lambda=-1.076503 negative eigenvalue count,PASS
+B C1 lambda=-1.076503 upper bound,PASS
+B C1 lambda=-1.076503 interlacing,PASS
+B C1 lambda=-1.038057 finite energies,PASS
+B C1 lambda=-1.038057 spectral ordering,PASS
+B C1 lambda=-1.038057 node sequence,PASS
+B C1 lambda=-1.038057 matrix residual,PASS
+B C1 lambda=-1.038057 orthogonality,PASS
+B C1 lambda=-1.038057 outer boundary,PASS
+B C1 lambda=-1.038057 negative eigenvalue count,PASS
+B C1 lambda=-1.038057 upper bound,PASS
+B C1 lambda=-1.038057 interlacing,PASS
+B C1 lambda=-0.9996101 finite energies,PASS
+B C1 lambda=-0.9996101 spectral ordering,PASS
+B C1 lambda=-0.9996101 node sequence,PASS
+B C1 lambda=-0.9996101 matrix residual,PASS
+B C1 lambda=-0.9996101 orthogonality,PASS
+B C1 lambda=-0.9996101 outer boundary,PASS
+B C1 lambda=-0.9996101 negative eigenvalue count,PASS
+B C1 lambda=-0.9996101 upper bound,PASS
+B C1 lambda=-0.9996101 interlacing,PASS
+B C1 lambda=-0.9611636 finite energies,PASS
+B C1 lambda=-0.9611636 spectral ordering,PASS
+B C1 lambda=-0.9611636 node sequence,PASS
+B C1 lambda=-0.9611636 matrix residual,PASS
+B C1 lambda=-0.9611636 orthogonality,PASS
+B C1 lambda=-0.9611636 outer boundary,PASS
+B C1 lambda=-0.9611636 negative eigenvalue count,PASS
+B C1 lambda=-0.9611636 upper bound,PASS
+B C1 lambda=-0.9611636 interlacing,PASS
+B C1 lambda=-0.9227171 finite energies,PASS
+B C1 lambda=-0.9227171 spectral ordering,PASS
+B C1 lambda=-0.9227171 node sequence,PASS
+B C1 lambda=-0.9227171 matrix residual,PASS
+B C1 lambda=-0.9227171 orthogonality,PASS
+B C1 lambda=-0.9227171 outer boundary,PASS
+B C1 lambda=-0.9227171 negative eigenvalue count,PASS
+B C1 lambda=-0.9227171 upper bound,PASS
+B C1 lambda=-0.9227171 interlacing,PASS
+B C1 lambda=-0.8842705 finite energies,PASS
+B C1 lambda=-0.8842705 spectral ordering,PASS
+B C1 lambda=-0.8842705 node sequence,PASS
+B C1 lambda=-0.8842705 matrix residual,PASS
+B C1 lambda=-0.8842705 orthogonality,PASS
+B C1 lambda=-0.8842705 outer boundary,PASS
+B C1 lambda=-0.8842705 negative eigenvalue count,PASS
+B C1 lambda=-0.8842705 upper bound,PASS
+B C1 lambda=-0.8842705 interlacing,PASS
+B C1 lambda=-0.845824 finite energies,PASS
+B C1 lambda=-0.845824 spectral ordering,PASS
+B C1 lambda=-0.845824 node sequence,PASS
+B C1 lambda=-0.845824 matrix residual,PASS
+B C1 lambda=-0.845824 orthogonality,PASS
+B C1 lambda=-0.845824 outer boundary,PASS
+B C1 lambda=-0.845824 negative eigenvalue count,PASS
+B C1 lambda=-0.845824 upper bound,PASS
+B C1 lambda=-0.845824 interlacing,PASS
+B C1 lambda=-0.8073774 finite energies,PASS
+B C1 lambda=-0.8073774 spectral ordering,PASS
+B C1 lambda=-0.8073774 node sequence,PASS
+B C1 lambda=-0.8073774 matrix residual,PASS
+B C1 lambda=-0.8073774 orthogonality,PASS
+B C1 lambda=-0.8073774 outer boundary,PASS
+B C1 lambda=-0.8073774 negative eigenvalue count,PASS
+B C1 lambda=-0.8073774 upper bound,PASS
+B C1 lambda=-0.8073774 interlacing,PASS
+B C1 lambda=-0.7689309 finite energies,PASS
+B C1 lambda=-0.7689309 spectral ordering,PASS
+B C1 lambda=-0.7689309 node sequence,PASS
+B C1 lambda=-0.7689309 matrix residual,PASS
+B C1 lambda=-0.7689309 orthogonality,PASS
+B C1 lambda=-0.7689309 outer boundary,PASS
+B C1 lambda=-0.7689309 negative eigenvalue count,PASS
+B C1 lambda=-0.7689309 upper bound,PASS
+B C1 lambda=-0.7689309 interlacing,PASS
+B C1 lambda=-0.7304843 finite energies,PASS
+B C1 lambda=-0.7304843 spectral ordering,PASS
+B C1 lambda=-0.7304843 node sequence,PASS
+B C1 lambda=-0.7304843 matrix residual,PASS
+B C1 lambda=-0.7304843 orthogonality,PASS
+B C1 lambda=-0.7304843 outer boundary,PASS
+B C1 lambda=-0.7304843 negative eigenvalue count,PASS
+B C1 lambda=-0.7304843 upper bound,PASS
+B C1 lambda=-0.7304843 interlacing,PASS
+B C1 lambda=-0.6920378 finite energies,PASS
+B C1 lambda=-0.6920378 spectral ordering,PASS
+B C1 lambda=-0.6920378 node sequence,PASS
+B C1 lambda=-0.6920378 matrix residual,PASS
+B C1 lambda=-0.6920378 orthogonality,PASS
+B C1 lambda=-0.6920378 outer boundary,PASS
+B C1 lambda=-0.6920378 negative eigenvalue count,PASS
+B C1 lambda=-0.6920378 upper bound,PASS
+B C1 lambda=-0.6920378 interlacing,PASS
+B C1 lambda=-0.6535912 finite energies,PASS
+B C1 lambda=-0.6535912 spectral ordering,PASS
+B C1 lambda=-0.6535912 node sequence,PASS
+B C1 lambda=-0.6535912 matrix residual,PASS
+B C1 lambda=-0.6535912 orthogonality,PASS
+B C1 lambda=-0.6535912 outer boundary,PASS
+B C1 lambda=-0.6535912 negative eigenvalue count,PASS
+B C1 lambda=-0.6535912 upper bound,PASS
+B C1 lambda=-0.6535912 interlacing,PASS
+B C1 lambda=-0.6151447 finite energies,PASS
+B C1 lambda=-0.6151447 spectral ordering,PASS
+B C1 lambda=-0.6151447 node sequence,PASS
+B C1 lambda=-0.6151447 matrix residual,PASS
+B C1 lambda=-0.6151447 orthogonality,PASS
+B C1 lambda=-0.6151447 outer boundary,PASS
+B C1 lambda=-0.6151447 negative eigenvalue count,PASS
+B C1 lambda=-0.6151447 upper bound,PASS
+B C1 lambda=-0.6151447 interlacing,PASS
+B C1 lambda=-0.5766982 finite energies,PASS
+B C1 lambda=-0.5766982 spectral ordering,PASS
+B C1 lambda=-0.5766982 node sequence,PASS
+B C1 lambda=-0.5766982 matrix residual,PASS
+B C1 lambda=-0.5766982 orthogonality,PASS
+B C1 lambda=-0.5766982 outer boundary,PASS
+B C1 lambda=-0.5766982 negative eigenvalue count,PASS
+B C1 lambda=-0.5766982 upper bound,PASS
+B C1 lambda=-0.5766982 interlacing,PASS
+B C1 lambda=-0.5382516 finite energies,PASS
+B C1 lambda=-0.5382516 spectral ordering,PASS
+B C1 lambda=-0.5382516 node sequence,PASS
+B C1 lambda=-0.5382516 matrix residual,PASS
+B C1 lambda=-0.5382516 orthogonality,PASS
+B C1 lambda=-0.5382516 outer boundary,PASS
+B C1 lambda=-0.5382516 negative eigenvalue count,PASS
+B C1 lambda=-0.5382516 upper bound,PASS
+B C1 lambda=-0.5382516 interlacing,PASS
+B C1 lambda=-0.4998051 finite energies,PASS
+B C1 lambda=-0.4998051 spectral ordering,PASS
+B C1 lambda=-0.4998051 node sequence,PASS
+B C1 lambda=-0.4998051 matrix residual,PASS
+B C1 lambda=-0.4998051 orthogonality,PASS
+B C1 lambda=-0.4998051 outer boundary,PASS
+B C1 lambda=-0.4998051 negative eigenvalue count,PASS
+B C1 lambda=-0.4998051 upper bound,PASS
+B C1 lambda=-0.4998051 interlacing,PASS
+B C1 lambda=-0.4613585 finite energies,PASS
+B C1 lambda=-0.4613585 spectral ordering,PASS
+B C1 lambda=-0.4613585 node sequence,PASS
+B C1 lambda=-0.4613585 matrix residual,PASS
+B C1 lambda=-0.4613585 orthogonality,PASS
+B C1 lambda=-0.4613585 outer boundary,PASS
+B C1 lambda=-0.4613585 negative eigenvalue count,PASS
+B C1 lambda=-0.4613585 upper bound,PASS
+B C1 lambda=-0.4613585 interlacing,PASS
+B C1 lambda=-0.422912 finite energies,PASS
+B C1 lambda=-0.422912 spectral ordering,PASS
+B C1 lambda=-0.422912 node sequence,PASS
+B C1 lambda=-0.422912 matrix residual,PASS
+B C1 lambda=-0.422912 orthogonality,PASS
+B C1 lambda=-0.422912 outer boundary,PASS
+B C1 lambda=-0.422912 negative eigenvalue count,PASS
+B C1 lambda=-0.422912 upper bound,PASS
+B C1 lambda=-0.422912 interlacing,PASS
+B C1 lambda=-0.3844654 finite energies,PASS
+B C1 lambda=-0.3844654 spectral ordering,PASS
+B C1 lambda=-0.3844654 node sequence,PASS
+B C1 lambda=-0.3844654 matrix residual,PASS
+B C1 lambda=-0.3844654 orthogonality,PASS
+B C1 lambda=-0.3844654 outer boundary,PASS
+B C1 lambda=-0.3844654 negative eigenvalue count,PASS
+B C1 lambda=-0.3844654 upper bound,PASS
+B C1 lambda=-0.3844654 interlacing,PASS
+B C1 lambda=-0.3460189 finite energies,PASS
+B C1 lambda=-0.3460189 spectral ordering,PASS
+B C1 lambda=-0.3460189 node sequence,PASS
+B C1 lambda=-0.3460189 matrix residual,PASS
+B C1 lambda=-0.3460189 orthogonality,PASS
+B C1 lambda=-0.3460189 outer boundary,PASS
+B C1 lambda=-0.3460189 negative eigenvalue count,PASS
+B C1 lambda=-0.3460189 upper bound,PASS
+B C1 lambda=-0.3460189 interlacing,PASS
+B C1 lambda=-0.3075724 finite energies,PASS
+B C1 lambda=-0.3075724 spectral ordering,PASS
+B C1 lambda=-0.3075724 node sequence,PASS
+B C1 lambda=-0.3075724 matrix residual,PASS
+B C1 lambda=-0.3075724 orthogonality,PASS
+B C1 lambda=-0.3075724 outer boundary,PASS
+B C1 lambda=-0.3075724 negative eigenvalue count,PASS
+B C1 lambda=-0.3075724 upper bound,PASS
+B C1 lambda=-0.3075724 interlacing,PASS
+B C1 lambda=-0.2691258 finite energies,PASS
+B C1 lambda=-0.2691258 spectral ordering,PASS
+B C1 lambda=-0.2691258 node sequence,PASS
+B C1 lambda=-0.2691258 matrix residual,PASS
+B C1 lambda=-0.2691258 orthogonality,PASS
+B C1 lambda=-0.2691258 outer boundary,PASS
+B C1 lambda=-0.2691258 negative eigenvalue count,PASS
+B C1 lambda=-0.2691258 upper bound,PASS
+B C1 lambda=-0.2691258 interlacing,PASS
+B C1 lambda=-0.2306793 finite energies,PASS
+B C1 lambda=-0.2306793 spectral ordering,PASS
+B C1 lambda=-0.2306793 node sequence,PASS
+B C1 lambda=-0.2306793 matrix residual,PASS
+B C1 lambda=-0.2306793 orthogonality,PASS
+B C1 lambda=-0.2306793 outer boundary,PASS
+B C1 lambda=-0.2306793 negative eigenvalue count,PASS
+B C1 lambda=-0.2306793 upper bound,PASS
+B C1 lambda=-0.2306793 interlacing,PASS
+B C1 lambda=-0.1922327 finite energies,PASS
+B C1 lambda=-0.1922327 spectral ordering,PASS
+B C1 lambda=-0.1922327 node sequence,PASS
+B C1 lambda=-0.1922327 matrix residual,PASS
+B C1 lambda=-0.1922327 orthogonality,PASS
+B C1 lambda=-0.1922327 outer boundary,PASS
+B C1 lambda=-0.1922327 negative eigenvalue count,PASS
+B C1 lambda=-0.1922327 upper bound,PASS
+B C1 lambda=-0.1922327 interlacing,PASS
+B C1 lambda=-0.1537862 finite energies,PASS
+B C1 lambda=-0.1537862 spectral ordering,PASS
+B C1 lambda=-0.1537862 node sequence,PASS
+B C1 lambda=-0.1537862 matrix residual,PASS
+B C1 lambda=-0.1537862 orthogonality,PASS
+B C1 lambda=-0.1537862 outer boundary,PASS
+B C1 lambda=-0.1537862 negative eigenvalue count,PASS
+B C1 lambda=-0.1537862 upper bound,PASS
+B C1 lambda=-0.1537862 interlacing,PASS
+B C1 lambda=-0.1153396 finite energies,PASS
+B C1 lambda=-0.1153396 spectral ordering,PASS
+B C1 lambda=-0.1153396 node sequence,PASS
+B C1 lambda=-0.1153396 matrix residual,PASS
+B C1 lambda=-0.1153396 orthogonality,PASS
+B C1 lambda=-0.1153396 outer boundary,PASS
+B C1 lambda=-0.1153396 negative eigenvalue count,PASS
+B C1 lambda=-0.1153396 upper bound,PASS
+B C1 lambda=-0.1153396 interlacing,PASS
+B C1 lambda=-0.07689309 finite energies,PASS
+B C1 lambda=-0.07689309 spectral ordering,PASS
+B C1 lambda=-0.07689309 node sequence,PASS
+B C1 lambda=-0.07689309 matrix residual,PASS
+B C1 lambda=-0.07689309 orthogonality,PASS
+B C1 lambda=-0.07689309 outer boundary,PASS
+B C1 lambda=-0.07689309 negative eigenvalue count,PASS
+B C1 lambda=-0.07689309 upper bound,PASS
+B C1 lambda=-0.07689309 interlacing,PASS
+B C1 lambda=-0.03844654 finite energies,PASS
+B C1 lambda=-0.03844654 spectral ordering,PASS
+B C1 lambda=-0.03844654 node sequence,PASS
+B C1 lambda=-0.03844654 matrix residual,PASS
+B C1 lambda=-0.03844654 orthogonality,PASS
+B C1 lambda=-0.03844654 outer boundary,PASS
+B C1 lambda=-0.03844654 negative eigenvalue count,PASS
+B C1 lambda=-0.03844654 upper bound,PASS
+B C1 lambda=-0.03844654 interlacing,PASS
+B C1 lambda=0 finite energies,PASS
+B C1 lambda=0 spectral ordering,PASS
+B C1 lambda=0 node sequence,PASS
+B C1 lambda=0 matrix residual,PASS
+B C1 lambda=0 orthogonality,PASS
+B C1 lambda=0 outer boundary,PASS
+B C1 lambda=0 negative eigenvalue count,PASS
+B C1 lambda=0 upper bound,PASS
+B C1 lambda=0 interlacing,PASS
+B C1 lambda=0.1666667 finite energies,PASS
+B C1 lambda=0.1666667 spectral ordering,PASS
+B C1 lambda=0.1666667 node sequence,PASS
+B C1 lambda=0.1666667 matrix residual,PASS
+B C1 lambda=0.1666667 orthogonality,PASS
+B C1 lambda=0.1666667 outer boundary,PASS
+B C1 lambda=0.1666667 negative eigenvalue count,PASS
+B C1 lambda=0.1666667 upper bound,PASS
+B C1 lambda=0.1666667 interlacing,PASS
+B C1 lambda=0.3333333 finite energies,PASS
+B C1 lambda=0.3333333 spectral ordering,PASS
+B C1 lambda=0.3333333 node sequence,PASS
+B C1 lambda=0.3333333 matrix residual,PASS
+B C1 lambda=0.3333333 orthogonality,PASS
+B C1 lambda=0.3333333 outer boundary,PASS
+B C1 lambda=0.3333333 negative eigenvalue count,PASS
+B C1 lambda=0.3333333 upper bound,PASS
+B C1 lambda=0.3333333 interlacing,PASS
+B C1 lambda=0.5 finite energies,PASS
+B C1 lambda=0.5 spectral ordering,PASS
+B C1 lambda=0.5 node sequence,PASS
+B C1 lambda=0.5 matrix residual,PASS
+B C1 lambda=0.5 orthogonality,PASS
+B C1 lambda=0.5 outer boundary,PASS
+B C1 lambda=0.5 negative eigenvalue count,PASS
+B C1 lambda=0.5 upper bound,PASS
+B C1 lambda=0.5 interlacing,PASS
+B C1 lambda=0.6666667 finite energies,PASS
+B C1 lambda=0.6666667 spectral ordering,PASS
+B C1 lambda=0.6666667 node sequence,PASS
+B C1 lambda=0.6666667 matrix residual,PASS
+B C1 lambda=0.6666667 orthogonality,PASS
+B C1 lambda=0.6666667 outer boundary,PASS
+B C1 lambda=0.6666667 negative eigenvalue count,PASS
+B C1 lambda=0.6666667 upper bound,PASS
+B C1 lambda=0.6666667 interlacing,PASS
+B C1 lambda=0.8333333 finite energies,PASS
+B C1 lambda=0.8333333 spectral ordering,PASS
+B C1 lambda=0.8333333 node sequence,PASS
+B C1 lambda=0.8333333 matrix residual,PASS
+B C1 lambda=0.8333333 orthogonality,PASS
+B C1 lambda=0.8333333 outer boundary,PASS
+B C1 lambda=0.8333333 negative eigenvalue count,PASS
+B C1 lambda=0.8333333 upper bound,PASS
+B C1 lambda=0.8333333 interlacing,PASS
+B C1 lambda=1 finite energies,PASS
+B C1 lambda=1 spectral ordering,PASS
+B C1 lambda=1 node sequence,PASS
+B C1 lambda=1 matrix residual,PASS
+B C1 lambda=1 orthogonality,PASS
+B C1 lambda=1 outer boundary,PASS
+B C1 lambda=1 negative eigenvalue count,PASS
+B C1 lambda=1 upper bound,PASS
+B C1 lambda=1 interlacing,PASS
+B C1 lambda=1.166667 finite energies,PASS
+B C1 lambda=1.166667 spectral ordering,PASS
+B C1 lambda=1.166667 node sequence,PASS
+B C1 lambda=1.166667 matrix residual,PASS
+B C1 lambda=1.166667 orthogonality,PASS
+B C1 lambda=1.166667 outer boundary,PASS
+B C1 lambda=1.166667 negative eigenvalue count,PASS
+B C1 lambda=1.166667 upper bound,PASS
+B C1 lambda=1.166667 interlacing,PASS
+B C1 lambda=1.333333 finite energies,PASS
+B C1 lambda=1.333333 spectral ordering,PASS
+B C1 lambda=1.333333 node sequence,PASS
+B C1 lambda=1.333333 matrix residual,PASS
+B C1 lambda=1.333333 orthogonality,PASS
+B C1 lambda=1.333333 outer boundary,PASS
+B C1 lambda=1.333333 negative eigenvalue count,PASS
+B C1 lambda=1.333333 upper bound,PASS
+B C1 lambda=1.333333 interlacing,PASS
+B C1 lambda=1.5 finite energies,PASS
+B C1 lambda=1.5 spectral ordering,PASS
+B C1 lambda=1.5 node sequence,PASS
+B C1 lambda=1.5 matrix residual,PASS
+B C1 lambda=1.5 orthogonality,PASS
+B C1 lambda=1.5 outer boundary,PASS
+B C1 lambda=1.5 negative eigenvalue count,PASS
+B C1 lambda=1.5 upper bound,PASS
+B C1 lambda=1.5 interlacing,PASS
+B C1 lambda=1.666667 finite energies,PASS
+B C1 lambda=1.666667 spectral ordering,PASS
+B C1 lambda=1.666667 node sequence,PASS
+B C1 lambda=1.666667 matrix residual,PASS
+B C1 lambda=1.666667 orthogonality,PASS
+B C1 lambda=1.666667 outer boundary,PASS
+B C1 lambda=1.666667 negative eigenvalue count,PASS
+B C1 lambda=1.666667 upper bound,PASS
+B C1 lambda=1.666667 interlacing,PASS
+B C1 lambda=1.833333 finite energies,PASS
+B C1 lambda=1.833333 spectral ordering,PASS
+B C1 lambda=1.833333 node sequence,PASS
+B C1 lambda=1.833333 matrix residual,PASS
+B C1 lambda=1.833333 orthogonality,PASS
+B C1 lambda=1.833333 outer boundary,PASS
+B C1 lambda=1.833333 negative eigenvalue count,PASS
+B C1 lambda=1.833333 upper bound,PASS
+B C1 lambda=1.833333 interlacing,PASS
+B C1 lambda=2 finite energies,PASS
+B C1 lambda=2 spectral ordering,PASS
+B C1 lambda=2 node sequence,PASS
+B C1 lambda=2 matrix residual,PASS
+B C1 lambda=2 orthogonality,PASS
+B C1 lambda=2 outer boundary,PASS
+B C1 lambda=2 negative eigenvalue count,PASS
+B C1 lambda=2 upper bound,PASS
+B C1 lambda=2 interlacing,PASS
+B C1 lambda=2.166667 finite energies,PASS
+B C1 lambda=2.166667 spectral ordering,PASS
+B C1 lambda=2.166667 node sequence,PASS
+B C1 lambda=2.166667 matrix residual,PASS
+B C1 lambda=2.166667 orthogonality,PASS
+B C1 lambda=2.166667 outer boundary,PASS
+B C1 lambda=2.166667 negative eigenvalue count,PASS
+B C1 lambda=2.166667 upper bound,PASS
+B C1 lambda=2.166667 interlacing,PASS
+B C1 lambda=2.333333 finite energies,PASS
+B C1 lambda=2.333333 spectral ordering,PASS
+B C1 lambda=2.333333 node sequence,PASS
+B C1 lambda=2.333333 matrix residual,PASS
+B C1 lambda=2.333333 orthogonality,PASS
+B C1 lambda=2.333333 outer boundary,PASS
+B C1 lambda=2.333333 negative eigenvalue count,PASS
+B C1 lambda=2.333333 upper bound,PASS
+B C1 lambda=2.333333 interlacing,PASS
+B C1 lambda=2.5 finite energies,PASS
+B C1 lambda=2.5 spectral ordering,PASS
+B C1 lambda=2.5 node sequence,PASS
+B C1 lambda=2.5 matrix residual,PASS
+B C1 lambda=2.5 orthogonality,PASS
+B C1 lambda=2.5 outer boundary,PASS
+B C1 lambda=2.5 negative eigenvalue count,PASS
+B C1 lambda=2.5 upper bound,PASS
+B C1 lambda=2.5 interlacing,PASS
+B C1 lambda=2.666667 finite energies,PASS
+B C1 lambda=2.666667 spectral ordering,PASS
+B C1 lambda=2.666667 node sequence,PASS
+B C1 lambda=2.666667 matrix residual,PASS
+B C1 lambda=2.666667 orthogonality,PASS
+B C1 lambda=2.666667 outer boundary,PASS
+B C1 lambda=2.666667 negative eigenvalue count,PASS
+B C1 lambda=2.666667 upper bound,PASS
+B C1 lambda=2.666667 interlacing,PASS
+B C1 lambda=2.833333 finite energies,PASS
+B C1 lambda=2.833333 spectral ordering,PASS
+B C1 lambda=2.833333 node sequence,PASS
+B C1 lambda=2.833333 matrix residual,PASS
+B C1 lambda=2.833333 orthogonality,PASS
+B C1 lambda=2.833333 outer boundary,PASS
+B C1 lambda=2.833333 negative eigenvalue count,PASS
+B C1 lambda=2.833333 upper bound,PASS
+B C1 lambda=2.833333 interlacing,PASS
+B C1 lambda=3 finite energies,PASS
+B C1 lambda=3 spectral ordering,PASS
+B C1 lambda=3 node sequence,PASS
+B C1 lambda=3 matrix residual,PASS
+B C1 lambda=3 orthogonality,PASS
+B C1 lambda=3 outer boundary,PASS
+B C1 lambda=3 negative eigenvalue count,PASS
+B C1 lambda=3 upper bound,PASS
+B C1 lambda=3 interlacing,PASS
+B C1 lambda=3.166667 finite energies,PASS
+B C1 lambda=3.166667 spectral ordering,PASS
+B C1 lambda=3.166667 node sequence,PASS
+B C1 lambda=3.166667 matrix residual,PASS
+B C1 lambda=3.166667 orthogonality,PASS
+B C1 lambda=3.166667 outer boundary,PASS
+B C1 lambda=3.166667 negative eigenvalue count,PASS
+B C1 lambda=3.166667 upper bound,PASS
+B C1 lambda=3.166667 interlacing,PASS
+B C1 lambda=3.333333 finite energies,PASS
+B C1 lambda=3.333333 spectral ordering,PASS
+B C1 lambda=3.333333 node sequence,PASS
+B C1 lambda=3.333333 matrix residual,PASS
+B C1 lambda=3.333333 orthogonality,PASS
+B C1 lambda=3.333333 outer boundary,PASS
+B C1 lambda=3.333333 negative eigenvalue count,PASS
+B C1 lambda=3.333333 upper bound,PASS
+B C1 lambda=3.333333 interlacing,PASS
+B C1 lambda=3.5 finite energies,PASS
+B C1 lambda=3.5 spectral ordering,PASS
+B C1 lambda=3.5 node sequence,PASS
+B C1 lambda=3.5 matrix residual,PASS
+B C1 lambda=3.5 orthogonality,PASS
+B C1 lambda=3.5 outer boundary,PASS
+B C1 lambda=3.5 negative eigenvalue count,PASS
+B C1 lambda=3.5 upper bound,PASS
+B C1 lambda=3.5 interlacing,PASS
+B C1 lambda=3.666667 finite energies,PASS
+B C1 lambda=3.666667 spectral ordering,PASS
+B C1 lambda=3.666667 node sequence,PASS
+B C1 lambda=3.666667 matrix residual,PASS
+B C1 lambda=3.666667 orthogonality,PASS
+B C1 lambda=3.666667 outer boundary,PASS
+B C1 lambda=3.666667 negative eigenvalue count,PASS
+B C1 lambda=3.666667 upper bound,PASS
+B C1 lambda=3.666667 interlacing,PASS
+B C1 lambda=3.833333 finite energies,PASS
+B C1 lambda=3.833333 spectral ordering,PASS
+B C1 lambda=3.833333 node sequence,PASS
+B C1 lambda=3.833333 matrix residual,PASS
+B C1 lambda=3.833333 orthogonality,PASS
+B C1 lambda=3.833333 outer boundary,PASS
+B C1 lambda=3.833333 negative eigenvalue count,PASS
+B C1 lambda=3.833333 upper bound,PASS
+B C1 lambda=3.833333 interlacing,PASS
+B C1 lambda=4 finite energies,PASS
+B C1 lambda=4 spectral ordering,PASS
+B C1 lambda=4 node sequence,PASS
+B C1 lambda=4 matrix residual,PASS
+B C1 lambda=4 orthogonality,PASS
+B C1 lambda=4 outer boundary,PASS
+B C1 lambda=4 negative eigenvalue count,PASS
+B C1 lambda=4 upper bound,PASS
+B C1 lambda=4 interlacing,PASS
+B C1 lambda=4.166667 finite energies,PASS
+B C1 lambda=4.166667 spectral ordering,PASS
+B C1 lambda=4.166667 node sequence,PASS
+B C1 lambda=4.166667 matrix residual,PASS
+B C1 lambda=4.166667 orthogonality,PASS
+B C1 lambda=4.166667 outer boundary,PASS
+B C1 lambda=4.166667 negative eigenvalue count,PASS
+B C1 lambda=4.166667 upper bound,PASS
+B C1 lambda=4.166667 interlacing,PASS
+B C1 lambda=4.333333 finite energies,PASS
+B C1 lambda=4.333333 spectral ordering,PASS
+B C1 lambda=4.333333 node sequence,PASS
+B C1 lambda=4.333333 matrix residual,PASS
+B C1 lambda=4.333333 orthogonality,PASS
+B C1 lambda=4.333333 outer boundary,PASS
+B C1 lambda=4.333333 negative eigenvalue count,PASS
+B C1 lambda=4.333333 upper bound,PASS
+B C1 lambda=4.333333 interlacing,PASS
+B C1 lambda=4.5 finite energies,PASS
+B C1 lambda=4.5 spectral ordering,PASS
+B C1 lambda=4.5 node sequence,PASS
+B C1 lambda=4.5 matrix residual,PASS
+B C1 lambda=4.5 orthogonality,PASS
+B C1 lambda=4.5 outer boundary,PASS
+B C1 lambda=4.5 negative eigenvalue count,PASS
+B C1 lambda=4.5 upper bound,PASS
+B C1 lambda=4.5 interlacing,PASS
+B C1 lambda=4.666667 finite energies,PASS
+B C1 lambda=4.666667 spectral ordering,PASS
+B C1 lambda=4.666667 node sequence,PASS
+B C1 lambda=4.666667 matrix residual,PASS
+B C1 lambda=4.666667 orthogonality,PASS
+B C1 lambda=4.666667 outer boundary,PASS
+B C1 lambda=4.666667 negative eigenvalue count,PASS
+B C1 lambda=4.666667 upper bound,PASS
+B C1 lambda=4.666667 interlacing,PASS
+B C1 lambda=4.833333 finite energies,PASS
+B C1 lambda=4.833333 spectral ordering,PASS
+B C1 lambda=4.833333 node sequence,PASS
+B C1 lambda=4.833333 matrix residual,PASS
+B C1 lambda=4.833333 orthogonality,PASS
+B C1 lambda=4.833333 outer boundary,PASS
+B C1 lambda=4.833333 negative eigenvalue count,PASS
+B C1 lambda=4.833333 upper bound,PASS
+B C1 lambda=4.833333 interlacing,PASS
+B C1 lambda=5 finite energies,PASS
+B C1 lambda=5 spectral ordering,PASS
+B C1 lambda=5 node sequence,PASS
+B C1 lambda=5 matrix residual,PASS
+B C1 lambda=5 orthogonality,PASS
+B C1 lambda=5 outer boundary,PASS
+B C1 lambda=5 negative eigenvalue count,PASS
+B C1 lambda=5 upper bound,PASS
+B C1 lambda=5 interlacing,PASS
+B C1 lambda=10 finite energies,PASS
+B C1 lambda=10 spectral ordering,PASS
+B C1 lambda=10 node sequence,PASS
+B C1 lambda=10 matrix residual,PASS
+B C1 lambda=10 orthogonality,PASS
+B C1 lambda=10 outer boundary,PASS
+B C1 lambda=10 negative eigenvalue count,PASS
+B C1 lambda=10 upper bound,PASS
+B C1 lambda=10 interlacing,PASS
+B C1 lambda=20 finite energies,PASS
+B C1 lambda=20 spectral ordering,PASS
+B C1 lambda=20 node sequence,PASS
+B C1 lambda=20 matrix residual,PASS
+B C1 lambda=20 orthogonality,PASS
+B C1 lambda=20 outer boundary,PASS
+B C1 lambda=20 negative eigenvalue count,PASS
+B C1 lambda=20 upper bound,PASS
+B C1 lambda=20 interlacing,PASS
+B C1 lambda=50 finite energies,PASS
+B C1 lambda=50 spectral ordering,PASS
+B C1 lambda=50 node sequence,PASS
+B C1 lambda=50 matrix residual,PASS
+B C1 lambda=50 orthogonality,PASS
+B C1 lambda=50 outer boundary,PASS
+B C1 lambda=50 negative eigenvalue count,PASS
+B C1 lambda=50 upper bound,PASS
+B C1 lambda=50 interlacing,PASS
+B C1 lambda=100 finite energies,PASS
+B C1 lambda=100 spectral ordering,PASS
+B C1 lambda=100 node sequence,PASS
+B C1 lambda=100 matrix residual,PASS
+B C1 lambda=100 orthogonality,PASS
+B C1 lambda=100 outer boundary,PASS
+B C1 lambda=100 negative eigenvalue count,PASS
+B C1 lambda=100 upper bound,PASS
+B C1 lambda=100 interlacing,PASS
+B C1 lambda=1000 finite energies,PASS
+B C1 lambda=1000 spectral ordering,PASS
+B C1 lambda=1000 node sequence,PASS
+B C1 lambda=1000 matrix residual,PASS
+B C1 lambda=1000 orthogonality,PASS
+B C1 lambda=1000 outer boundary,PASS
+B C1 lambda=1000 negative eigenvalue count,PASS
+B C1 lambda=1000 upper bound,PASS
+B C1 lambda=1000 interlacing,PASS
+C1 Robin monotonicity,PASS
+C1 Dirichlet limit approach,PASS
+B C2 lambda=-0.9785379 finite energies,PASS
+B C2 lambda=-0.9785379 spectral ordering,PASS
+B C2 lambda=-0.9785379 node sequence,PASS
+B C2 lambda=-0.9785379 matrix residual,PASS
+B C2 lambda=-0.9785379 orthogonality,PASS
+B C2 lambda=-0.9785379 outer boundary,PASS
+B C2 lambda=-0.9785379 negative eigenvalue count,PASS
+B C2 lambda=-0.9785379 upper bound,PASS
+B C2 lambda=-0.9785379 interlacing,PASS
+B C2 lambda=-0.9459199 finite energies,PASS
+B C2 lambda=-0.9459199 spectral ordering,PASS
+B C2 lambda=-0.9459199 node sequence,PASS
+B C2 lambda=-0.9459199 matrix residual,PASS
+B C2 lambda=-0.9459199 orthogonality,PASS
+B C2 lambda=-0.9459199 outer boundary,PASS
+B C2 lambda=-0.9459199 negative eigenvalue count,PASS
+B C2 lambda=-0.9459199 upper bound,PASS
+B C2 lambda=-0.9459199 interlacing,PASS
+B C2 lambda=-0.913302 finite energies,PASS
+B C2 lambda=-0.913302 spectral ordering,PASS
+B C2 lambda=-0.913302 node sequence,PASS
+B C2 lambda=-0.913302 matrix residual,PASS
+B C2 lambda=-0.913302 orthogonality,PASS
+B C2 lambda=-0.913302 outer boundary,PASS
+B C2 lambda=-0.913302 negative eigenvalue count,PASS
+B C2 lambda=-0.913302 upper bound,PASS
+B C2 lambda=-0.913302 interlacing,PASS
+B C2 lambda=-0.8806841 finite energies,PASS
+B C2 lambda=-0.8806841 spectral ordering,PASS
+B C2 lambda=-0.8806841 node sequence,PASS
+B C2 lambda=-0.8806841 matrix residual,PASS
+B C2 lambda=-0.8806841 orthogonality,PASS
+B C2 lambda=-0.8806841 outer boundary,PASS
+B C2 lambda=-0.8806841 negative eigenvalue count,PASS
+B C2 lambda=-0.8806841 upper bound,PASS
+B C2 lambda=-0.8806841 interlacing,PASS
+B C2 lambda=-0.8480661 finite energies,PASS
+B C2 lambda=-0.8480661 spectral ordering,PASS
+B C2 lambda=-0.8480661 node sequence,PASS
+B C2 lambda=-0.8480661 matrix residual,PASS
+B C2 lambda=-0.8480661 orthogonality,PASS
+B C2 lambda=-0.8480661 outer boundary,PASS
+B C2 lambda=-0.8480661 negative eigenvalue count,PASS
+B C2 lambda=-0.8480661 upper bound,PASS
+B C2 lambda=-0.8480661 interlacing,PASS
+B C2 lambda=-0.8154482 finite energies,PASS
+B C2 lambda=-0.8154482 spectral ordering,PASS
+B C2 lambda=-0.8154482 node sequence,PASS
+B C2 lambda=-0.8154482 matrix residual,PASS
+B C2 lambda=-0.8154482 orthogonality,PASS
+B C2 lambda=-0.8154482 outer boundary,PASS
+B C2 lambda=-0.8154482 negative eigenvalue count,PASS
+B C2 lambda=-0.8154482 upper bound,PASS
+B C2 lambda=-0.8154482 interlacing,PASS
+B C2 lambda=-0.7828303 finite energies,PASS
+B C2 lambda=-0.7828303 spectral ordering,PASS
+B C2 lambda=-0.7828303 node sequence,PASS
+B C2 lambda=-0.7828303 matrix residual,PASS
+B C2 lambda=-0.7828303 orthogonality,PASS
+B C2 lambda=-0.7828303 outer boundary,PASS
+B C2 lambda=-0.7828303 negative eigenvalue count,PASS
+B C2 lambda=-0.7828303 upper bound,PASS
+B C2 lambda=-0.7828303 interlacing,PASS
+B C2 lambda=-0.7502124 finite energies,PASS
+B C2 lambda=-0.7502124 spectral ordering,PASS
+B C2 lambda=-0.7502124 node sequence,PASS
+B C2 lambda=-0.7502124 matrix residual,PASS
+B C2 lambda=-0.7502124 orthogonality,PASS
+B C2 lambda=-0.7502124 outer boundary,PASS
+B C2 lambda=-0.7502124 negative eigenvalue count,PASS
+B C2 lambda=-0.7502124 upper bound,PASS
+B C2 lambda=-0.7502124 interlacing,PASS
+B C2 lambda=-0.7175944 finite energies,PASS
+B C2 lambda=-0.7175944 spectral ordering,PASS
+B C2 lambda=-0.7175944 node sequence,PASS
+B C2 lambda=-0.7175944 matrix residual,PASS
+B C2 lambda=-0.7175944 orthogonality,PASS
+B C2 lambda=-0.7175944 outer boundary,PASS
+B C2 lambda=-0.7175944 negative eigenvalue count,PASS
+B C2 lambda=-0.7175944 upper bound,PASS
+B C2 lambda=-0.7175944 interlacing,PASS
+B C2 lambda=-0.6849765 finite energies,PASS
+B C2 lambda=-0.6849765 spectral ordering,PASS
+B C2 lambda=-0.6849765 node sequence,PASS
+B C2 lambda=-0.6849765 matrix residual,PASS
+B C2 lambda=-0.6849765 orthogonality,PASS
+B C2 lambda=-0.6849765 outer boundary,PASS
+B C2 lambda=-0.6849765 negative eigenvalue count,PASS
+B C2 lambda=-0.6849765 upper bound,PASS
+B C2 lambda=-0.6849765 interlacing,PASS
+B C2 lambda=-0.6523586 finite energies,PASS
+B C2 lambda=-0.6523586 spectral ordering,PASS
+B C2 lambda=-0.6523586 node sequence,PASS
+B C2 lambda=-0.6523586 matrix residual,PASS
+B C2 lambda=-0.6523586 orthogonality,PASS
+B C2 lambda=-0.6523586 outer boundary,PASS
+B C2 lambda=-0.6523586 negative eigenvalue count,PASS
+B C2 lambda=-0.6523586 upper bound,PASS
+B C2 lambda=-0.6523586 interlacing,PASS
+B C2 lambda=-0.6197406 finite energies,PASS
+B C2 lambda=-0.6197406 spectral ordering,PASS
+B C2 lambda=-0.6197406 node sequence,PASS
+B C2 lambda=-0.6197406 matrix residual,PASS
+B C2 lambda=-0.6197406 orthogonality,PASS
+B C2 lambda=-0.6197406 outer boundary,PASS
+B C2 lambda=-0.6197406 negative eigenvalue count,PASS
+B C2 lambda=-0.6197406 upper bound,PASS
+B C2 lambda=-0.6197406 interlacing,PASS
+B C2 lambda=-0.5871227 finite energies,PASS
+B C2 lambda=-0.5871227 spectral ordering,PASS
+B C2 lambda=-0.5871227 node sequence,PASS
+B C2 lambda=-0.5871227 matrix residual,PASS
+B C2 lambda=-0.5871227 orthogonality,PASS
+B C2 lambda=-0.5871227 outer boundary,PASS
+B C2 lambda=-0.5871227 negative eigenvalue count,PASS
+B C2 lambda=-0.5871227 upper bound,PASS
+B C2 lambda=-0.5871227 interlacing,PASS
+B C2 lambda=-0.5545048 finite energies,PASS
+B C2 lambda=-0.5545048 spectral ordering,PASS
+B C2 lambda=-0.5545048 node sequence,PASS
+B C2 lambda=-0.5545048 matrix residual,PASS
+B C2 lambda=-0.5545048 orthogonality,PASS
+B C2 lambda=-0.5545048 outer boundary,PASS
+B C2 lambda=-0.5545048 negative eigenvalue count,PASS
+B C2 lambda=-0.5545048 upper bound,PASS
+B C2 lambda=-0.5545048 interlacing,PASS
+B C2 lambda=-0.5218869 finite energies,PASS
+B C2 lambda=-0.5218869 spectral ordering,PASS
+B C2 lambda=-0.5218869 node sequence,PASS
+B C2 lambda=-0.5218869 matrix residual,PASS
+B C2 lambda=-0.5218869 orthogonality,PASS
+B C2 lambda=-0.5218869 outer boundary,PASS
+B C2 lambda=-0.5218869 negative eigenvalue count,PASS
+B C2 lambda=-0.5218869 upper bound,PASS
+B C2 lambda=-0.5218869 interlacing,PASS
+B C2 lambda=-0.4892689 finite energies,PASS
+B C2 lambda=-0.4892689 spectral ordering,PASS
+B C2 lambda=-0.4892689 node sequence,PASS
+B C2 lambda=-0.4892689 matrix residual,PASS
+B C2 lambda=-0.4892689 orthogonality,PASS
+B C2 lambda=-0.4892689 outer boundary,PASS
+B C2 lambda=-0.4892689 negative eigenvalue count,PASS
+B C2 lambda=-0.4892689 upper bound,PASS
+B C2 lambda=-0.4892689 interlacing,PASS
+B C2 lambda=-0.456651 finite energies,PASS
+B C2 lambda=-0.456651 spectral ordering,PASS
+B C2 lambda=-0.456651 node sequence,PASS
+B C2 lambda=-0.456651 matrix residual,PASS
+B C2 lambda=-0.456651 orthogonality,PASS
+B C2 lambda=-0.456651 outer boundary,PASS
+B C2 lambda=-0.456651 negative eigenvalue count,PASS
+B C2 lambda=-0.456651 upper bound,PASS
+B C2 lambda=-0.456651 interlacing,PASS
+B C2 lambda=-0.4240331 finite energies,PASS
+B C2 lambda=-0.4240331 spectral ordering,PASS
+B C2 lambda=-0.4240331 node sequence,PASS
+B C2 lambda=-0.4240331 matrix residual,PASS
+B C2 lambda=-0.4240331 orthogonality,PASS
+B C2 lambda=-0.4240331 outer boundary,PASS
+B C2 lambda=-0.4240331 negative eigenvalue count,PASS
+B C2 lambda=-0.4240331 upper bound,PASS
+B C2 lambda=-0.4240331 interlacing,PASS
+B C2 lambda=-0.3914151 finite energies,PASS
+B C2 lambda=-0.3914151 spectral ordering,PASS
+B C2 lambda=-0.3914151 node sequence,PASS
+B C2 lambda=-0.3914151 matrix residual,PASS
+B C2 lambda=-0.3914151 orthogonality,PASS
+B C2 lambda=-0.3914151 outer boundary,PASS
+B C2 lambda=-0.3914151 negative eigenvalue count,PASS
+B C2 lambda=-0.3914151 upper bound,PASS
+B C2 lambda=-0.3914151 interlacing,PASS
+B C2 lambda=-0.3587972 finite energies,PASS
+B C2 lambda=-0.3587972 spectral ordering,PASS
+B C2 lambda=-0.3587972 node sequence,PASS
+B C2 lambda=-0.3587972 matrix residual,PASS
+B C2 lambda=-0.3587972 orthogonality,PASS
+B C2 lambda=-0.3587972 outer boundary,PASS
+B C2 lambda=-0.3587972 negative eigenvalue count,PASS
+B C2 lambda=-0.3587972 upper bound,PASS
+B C2 lambda=-0.3587972 interlacing,PASS
+B C2 lambda=-0.3261793 finite energies,PASS
+B C2 lambda=-0.3261793 spectral ordering,PASS
+B C2 lambda=-0.3261793 node sequence,PASS
+B C2 lambda=-0.3261793 matrix residual,PASS
+B C2 lambda=-0.3261793 orthogonality,PASS
+B C2 lambda=-0.3261793 outer boundary,PASS
+B C2 lambda=-0.3261793 negative eigenvalue count,PASS
+B C2 lambda=-0.3261793 upper bound,PASS
+B C2 lambda=-0.3261793 interlacing,PASS
+B C2 lambda=-0.2935614 finite energies,PASS
+B C2 lambda=-0.2935614 spectral ordering,PASS
+B C2 lambda=-0.2935614 node sequence,PASS
+B C2 lambda=-0.2935614 matrix residual,PASS
+B C2 lambda=-0.2935614 orthogonality,PASS
+B C2 lambda=-0.2935614 outer boundary,PASS
+B C2 lambda=-0.2935614 negative eigenvalue count,PASS
+B C2 lambda=-0.2935614 upper bound,PASS
+B C2 lambda=-0.2935614 interlacing,PASS
+B C2 lambda=-0.2609434 finite energies,PASS
+B C2 lambda=-0.2609434 spectral ordering,PASS
+B C2 lambda=-0.2609434 node sequence,PASS
+B C2 lambda=-0.2609434 matrix residual,PASS
+B C2 lambda=-0.2609434 orthogonality,PASS
+B C2 lambda=-0.2609434 outer boundary,PASS
+B C2 lambda=-0.2609434 negative eigenvalue count,PASS
+B C2 lambda=-0.2609434 upper bound,PASS
+B C2 lambda=-0.2609434 interlacing,PASS
+B C2 lambda=-0.2283255 finite energies,PASS
+B C2 lambda=-0.2283255 spectral ordering,PASS
+B C2 lambda=-0.2283255 node sequence,PASS
+B C2 lambda=-0.2283255 matrix residual,PASS
+B C2 lambda=-0.2283255 orthogonality,PASS
+B C2 lambda=-0.2283255 outer boundary,PASS
+B C2 lambda=-0.2283255 negative eigenvalue count,PASS
+B C2 lambda=-0.2283255 upper bound,PASS
+B C2 lambda=-0.2283255 interlacing,PASS
+B C2 lambda=-0.1957076 finite energies,PASS
+B C2 lambda=-0.1957076 spectral ordering,PASS
+B C2 lambda=-0.1957076 node sequence,PASS
+B C2 lambda=-0.1957076 matrix residual,PASS
+B C2 lambda=-0.1957076 orthogonality,PASS
+B C2 lambda=-0.1957076 outer boundary,PASS
+B C2 lambda=-0.1957076 negative eigenvalue count,PASS
+B C2 lambda=-0.1957076 upper bound,PASS
+B C2 lambda=-0.1957076 interlacing,PASS
+B C2 lambda=-0.1630896 finite energies,PASS
+B C2 lambda=-0.1630896 spectral ordering,PASS
+B C2 lambda=-0.1630896 node sequence,PASS
+B C2 lambda=-0.1630896 matrix residual,PASS
+B C2 lambda=-0.1630896 orthogonality,PASS
+B C2 lambda=-0.1630896 outer boundary,PASS
+B C2 lambda=-0.1630896 negative eigenvalue count,PASS
+B C2 lambda=-0.1630896 upper bound,PASS
+B C2 lambda=-0.1630896 interlacing,PASS
+B C2 lambda=-0.1304717 finite energies,PASS
+B C2 lambda=-0.1304717 spectral ordering,PASS
+B C2 lambda=-0.1304717 node sequence,PASS
+B C2 lambda=-0.1304717 matrix residual,PASS
+B C2 lambda=-0.1304717 orthogonality,PASS
+B C2 lambda=-0.1304717 outer boundary,PASS
+B C2 lambda=-0.1304717 negative eigenvalue count,PASS
+B C2 lambda=-0.1304717 upper bound,PASS
+B C2 lambda=-0.1304717 interlacing,PASS
+B C2 lambda=-0.09785379 finite energies,PASS
+B C2 lambda=-0.09785379 spectral ordering,PASS
+B C2 lambda=-0.09785379 node sequence,PASS
+B C2 lambda=-0.09785379 matrix residual,PASS
+B C2 lambda=-0.09785379 orthogonality,PASS
+B C2 lambda=-0.09785379 outer boundary,PASS
+B C2 lambda=-0.09785379 negative eigenvalue count,PASS
+B C2 lambda=-0.09785379 upper bound,PASS
+B C2 lambda=-0.09785379 interlacing,PASS
+B C2 lambda=-0.06523586 finite energies,PASS
+B C2 lambda=-0.06523586 spectral ordering,PASS
+B C2 lambda=-0.06523586 node sequence,PASS
+B C2 lambda=-0.06523586 matrix residual,PASS
+B C2 lambda=-0.06523586 orthogonality,PASS
+B C2 lambda=-0.06523586 outer boundary,PASS
+B C2 lambda=-0.06523586 negative eigenvalue count,PASS
+B C2 lambda=-0.06523586 upper bound,PASS
+B C2 lambda=-0.06523586 interlacing,PASS
+B C2 lambda=-0.03261793 finite energies,PASS
+B C2 lambda=-0.03261793 spectral ordering,PASS
+B C2 lambda=-0.03261793 node sequence,PASS
+B C2 lambda=-0.03261793 matrix residual,PASS
+B C2 lambda=-0.03261793 orthogonality,PASS
+B C2 lambda=-0.03261793 outer boundary,PASS
+B C2 lambda=-0.03261793 negative eigenvalue count,PASS
+B C2 lambda=-0.03261793 upper bound,PASS
+B C2 lambda=-0.03261793 interlacing,PASS
+B C2 lambda=0 finite energies,PASS
+B C2 lambda=0 spectral ordering,PASS
+B C2 lambda=0 node sequence,PASS
+B C2 lambda=0 matrix residual,PASS
+B C2 lambda=0 orthogonality,PASS
+B C2 lambda=0 outer boundary,PASS
+B C2 lambda=0 negative eigenvalue count,PASS
+B C2 lambda=0 upper bound,PASS
+B C2 lambda=0 interlacing,PASS
+B C2 lambda=0.1666667 finite energies,PASS
+B C2 lambda=0.1666667 spectral ordering,PASS
+B C2 lambda=0.1666667 node sequence,PASS
+B C2 lambda=0.1666667 matrix residual,PASS
+B C2 lambda=0.1666667 orthogonality,PASS
+B C2 lambda=0.1666667 outer boundary,PASS
+B C2 lambda=0.1666667 negative eigenvalue count,PASS
+B C2 lambda=0.1666667 upper bound,PASS
+B C2 lambda=0.1666667 interlacing,PASS
+B C2 lambda=0.3333333 finite energies,PASS
+B C2 lambda=0.3333333 spectral ordering,PASS
+B C2 lambda=0.3333333 node sequence,PASS
+B C2 lambda=0.3333333 matrix residual,PASS
+B C2 lambda=0.3333333 orthogonality,PASS
+B C2 lambda=0.3333333 outer boundary,PASS
+B C2 lambda=0.3333333 negative eigenvalue count,PASS
+B C2 lambda=0.3333333 upper bound,PASS
+B C2 lambda=0.3333333 interlacing,PASS
+B C2 lambda=0.5 finite energies,PASS
+B C2 lambda=0.5 spectral ordering,PASS
+B C2 lambda=0.5 node sequence,PASS
+B C2 lambda=0.5 matrix residual,PASS
+B C2 lambda=0.5 orthogonality,PASS
+B C2 lambda=0.5 outer boundary,PASS
+B C2 lambda=0.5 negative eigenvalue count,PASS
+B C2 lambda=0.5 upper bound,PASS
+B C2 lambda=0.5 interlacing,PASS
+B C2 lambda=0.6666667 finite energies,PASS
+B C2 lambda=0.6666667 spectral ordering,PASS
+B C2 lambda=0.6666667 node sequence,PASS
+B C2 lambda=0.6666667 matrix residual,PASS
+B C2 lambda=0.6666667 orthogonality,PASS
+B C2 lambda=0.6666667 outer boundary,PASS
+B C2 lambda=0.6666667 negative eigenvalue count,PASS
+B C2 lambda=0.6666667 upper bound,PASS
+B C2 lambda=0.6666667 interlacing,PASS
+B C2 lambda=0.8333333 finite energies,PASS
+B C2 lambda=0.8333333 spectral ordering,PASS
+B C2 lambda=0.8333333 node sequence,PASS
+B C2 lambda=0.8333333 matrix residual,PASS
+B C2 lambda=0.8333333 orthogonality,PASS
+B C2 lambda=0.8333333 outer boundary,PASS
+B C2 lambda=0.8333333 negative eigenvalue count,PASS
+B C2 lambda=0.8333333 upper bound,PASS
+B C2 lambda=0.8333333 interlacing,PASS
+B C2 lambda=1 finite energies,PASS
+B C2 lambda=1 spectral ordering,PASS
+B C2 lambda=1 node sequence,PASS
+B C2 lambda=1 matrix residual,PASS
+B C2 lambda=1 orthogonality,PASS
+B C2 lambda=1 outer boundary,PASS
+B C2 lambda=1 negative eigenvalue count,PASS
+B C2 lambda=1 upper bound,PASS
+B C2 lambda=1 interlacing,PASS
+B C2 lambda=1.166667 finite energies,PASS
+B C2 lambda=1.166667 spectral ordering,PASS
+B C2 lambda=1.166667 node sequence,PASS
+B C2 lambda=1.166667 matrix residual,PASS
+B C2 lambda=1.166667 orthogonality,PASS
+B C2 lambda=1.166667 outer boundary,PASS
+B C2 lambda=1.166667 negative eigenvalue count,PASS
+B C2 lambda=1.166667 upper bound,PASS
+B C2 lambda=1.166667 interlacing,PASS
+B C2 lambda=1.333333 finite energies,PASS
+B C2 lambda=1.333333 spectral ordering,PASS
+B C2 lambda=1.333333 node sequence,PASS
+B C2 lambda=1.333333 matrix residual,PASS
+B C2 lambda=1.333333 orthogonality,PASS
+B C2 lambda=1.333333 outer boundary,PASS
+B C2 lambda=1.333333 negative eigenvalue count,PASS
+B C2 lambda=1.333333 upper bound,PASS
+B C2 lambda=1.333333 interlacing,PASS
+B C2 lambda=1.5 finite energies,PASS
+B C2 lambda=1.5 spectral ordering,PASS
+B C2 lambda=1.5 node sequence,PASS
+B C2 lambda=1.5 matrix residual,PASS
+B C2 lambda=1.5 orthogonality,PASS
+B C2 lambda=1.5 outer boundary,PASS
+B C2 lambda=1.5 negative eigenvalue count,PASS
+B C2 lambda=1.5 upper bound,PASS
+B C2 lambda=1.5 interlacing,PASS
+B C2 lambda=1.666667 finite energies,PASS
+B C2 lambda=1.666667 spectral ordering,PASS
+B C2 lambda=1.666667 node sequence,PASS
+B C2 lambda=1.666667 matrix residual,PASS
+B C2 lambda=1.666667 orthogonality,PASS
+B C2 lambda=1.666667 outer boundary,PASS
+B C2 lambda=1.666667 negative eigenvalue count,PASS
+B C2 lambda=1.666667 upper bound,PASS
+B C2 lambda=1.666667 interlacing,PASS
+B C2 lambda=1.833333 finite energies,PASS
+B C2 lambda=1.833333 spectral ordering,PASS
+B C2 lambda=1.833333 node sequence,PASS
+B C2 lambda=1.833333 matrix residual,PASS
+B C2 lambda=1.833333 orthogonality,PASS
+B C2 lambda=1.833333 outer boundary,PASS
+B C2 lambda=1.833333 negative eigenvalue count,PASS
+B C2 lambda=1.833333 upper bound,PASS
+B C2 lambda=1.833333 interlacing,PASS
+B C2 lambda=2 finite energies,PASS
+B C2 lambda=2 spectral ordering,PASS
+B C2 lambda=2 node sequence,PASS
+B C2 lambda=2 matrix residual,PASS
+B C2 lambda=2 orthogonality,PASS
+B C2 lambda=2 outer boundary,PASS
+B C2 lambda=2 negative eigenvalue count,PASS
+B C2 lambda=2 upper bound,PASS
+B C2 lambda=2 interlacing,PASS
+B C2 lambda=2.166667 finite energies,PASS
+B C2 lambda=2.166667 spectral ordering,PASS
+B C2 lambda=2.166667 node sequence,PASS
+B C2 lambda=2.166667 matrix residual,PASS
+B C2 lambda=2.166667 orthogonality,PASS
+B C2 lambda=2.166667 outer boundary,PASS
+B C2 lambda=2.166667 negative eigenvalue count,PASS
+B C2 lambda=2.166667 upper bound,PASS
+B C2 lambda=2.166667 interlacing,PASS
+B C2 lambda=2.333333 finite energies,PASS
+B C2 lambda=2.333333 spectral ordering,PASS
+B C2 lambda=2.333333 node sequence,PASS
+B C2 lambda=2.333333 matrix residual,PASS
+B C2 lambda=2.333333 orthogonality,PASS
+B C2 lambda=2.333333 outer boundary,PASS
+B C2 lambda=2.333333 negative eigenvalue count,PASS
+B C2 lambda=2.333333 upper bound,PASS
+B C2 lambda=2.333333 interlacing,PASS
+B C2 lambda=2.5 finite energies,PASS
+B C2 lambda=2.5 spectral ordering,PASS
+B C2 lambda=2.5 node sequence,PASS
+B C2 lambda=2.5 matrix residual,PASS
+B C2 lambda=2.5 orthogonality,PASS
+B C2 lambda=2.5 outer boundary,PASS
+B C2 lambda=2.5 negative eigenvalue count,PASS
+B C2 lambda=2.5 upper bound,PASS
+B C2 lambda=2.5 interlacing,PASS
+B C2 lambda=2.666667 finite energies,PASS
+B C2 lambda=2.666667 spectral ordering,PASS
+B C2 lambda=2.666667 node sequence,PASS
+B C2 lambda=2.666667 matrix residual,PASS
+B C2 lambda=2.666667 orthogonality,PASS
+B C2 lambda=2.666667 outer boundary,PASS
+B C2 lambda=2.666667 negative eigenvalue count,PASS
+B C2 lambda=2.666667 upper bound,PASS
+B C2 lambda=2.666667 interlacing,PASS
+B C2 lambda=2.833333 finite energies,PASS
+B C2 lambda=2.833333 spectral ordering,PASS
+B C2 lambda=2.833333 node sequence,PASS
+B C2 lambda=2.833333 matrix residual,PASS
+B C2 lambda=2.833333 orthogonality,PASS
+B C2 lambda=2.833333 outer boundary,PASS
+B C2 lambda=2.833333 negative eigenvalue count,PASS
+B C2 lambda=2.833333 upper bound,PASS
+B C2 lambda=2.833333 interlacing,PASS
+B C2 lambda=3 finite energies,PASS
+B C2 lambda=3 spectral ordering,PASS
+B C2 lambda=3 node sequence,PASS
+B C2 lambda=3 matrix residual,PASS
+B C2 lambda=3 orthogonality,PASS
+B C2 lambda=3 outer boundary,PASS
+B C2 lambda=3 negative eigenvalue count,PASS
+B C2 lambda=3 upper bound,PASS
+B C2 lambda=3 interlacing,PASS
+B C2 lambda=3.166667 finite energies,PASS
+B C2 lambda=3.166667 spectral ordering,PASS
+B C2 lambda=3.166667 node sequence,PASS
+B C2 lambda=3.166667 matrix residual,PASS
+B C2 lambda=3.166667 orthogonality,PASS
+B C2 lambda=3.166667 outer boundary,PASS
+B C2 lambda=3.166667 negative eigenvalue count,PASS
+B C2 lambda=3.166667 upper bound,PASS
+B C2 lambda=3.166667 interlacing,PASS
+B C2 lambda=3.333333 finite energies,PASS
+B C2 lambda=3.333333 spectral ordering,PASS
+B C2 lambda=3.333333 node sequence,PASS
+B C2 lambda=3.333333 matrix residual,PASS
+B C2 lambda=3.333333 orthogonality,PASS
+B C2 lambda=3.333333 outer boundary,PASS
+B C2 lambda=3.333333 negative eigenvalue count,PASS
+B C2 lambda=3.333333 upper bound,PASS
+B C2 lambda=3.333333 interlacing,PASS
+B C2 lambda=3.5 finite energies,PASS
+B C2 lambda=3.5 spectral ordering,PASS
+B C2 lambda=3.5 node sequence,PASS
+B C2 lambda=3.5 matrix residual,PASS
+B C2 lambda=3.5 orthogonality,PASS
+B C2 lambda=3.5 outer boundary,PASS
+B C2 lambda=3.5 negative eigenvalue count,PASS
+B C2 lambda=3.5 upper bound,PASS
+B C2 lambda=3.5 interlacing,PASS
+B C2 lambda=3.666667 finite energies,PASS
+B C2 lambda=3.666667 spectral ordering,PASS
+B C2 lambda=3.666667 node sequence,PASS
+B C2 lambda=3.666667 matrix residual,PASS
+B C2 lambda=3.666667 orthogonality,PASS
+B C2 lambda=3.666667 outer boundary,PASS
+B C2 lambda=3.666667 negative eigenvalue count,PASS
+B C2 lambda=3.666667 upper bound,PASS
+B C2 lambda=3.666667 interlacing,PASS
+B C2 lambda=3.833333 finite energies,PASS
+B C2 lambda=3.833333 spectral ordering,PASS
+B C2 lambda=3.833333 node sequence,PASS
+B C2 lambda=3.833333 matrix residual,PASS
+B C2 lambda=3.833333 orthogonality,PASS
+B C2 lambda=3.833333 outer boundary,PASS
+B C2 lambda=3.833333 negative eigenvalue count,PASS
+B C2 lambda=3.833333 upper bound,PASS
+B C2 lambda=3.833333 interlacing,PASS
+B C2 lambda=4 finite energies,PASS
+B C2 lambda=4 spectral ordering,PASS
+B C2 lambda=4 node sequence,PASS
+B C2 lambda=4 matrix residual,PASS
+B C2 lambda=4 orthogonality,PASS
+B C2 lambda=4 outer boundary,PASS
+B C2 lambda=4 negative eigenvalue count,PASS
+B C2 lambda=4 upper bound,PASS
+B C2 lambda=4 interlacing,PASS
+B C2 lambda=4.166667 finite energies,PASS
+B C2 lambda=4.166667 spectral ordering,PASS
+B C2 lambda=4.166667 node sequence,PASS
+B C2 lambda=4.166667 matrix residual,PASS
+B C2 lambda=4.166667 orthogonality,PASS
+B C2 lambda=4.166667 outer boundary,PASS
+B C2 lambda=4.166667 negative eigenvalue count,PASS
+B C2 lambda=4.166667 upper bound,PASS
+B C2 lambda=4.166667 interlacing,PASS
+B C2 lambda=4.333333 finite energies,PASS
+B C2 lambda=4.333333 spectral ordering,PASS
+B C2 lambda=4.333333 node sequence,PASS
+B C2 lambda=4.333333 matrix residual,PASS
+B C2 lambda=4.333333 orthogonality,PASS
+B C2 lambda=4.333333 outer boundary,PASS
+B C2 lambda=4.333333 negative eigenvalue count,PASS
+B C2 lambda=4.333333 upper bound,PASS
+B C2 lambda=4.333333 interlacing,PASS
+B C2 lambda=4.5 finite energies,PASS
+B C2 lambda=4.5 spectral ordering,PASS
+B C2 lambda=4.5 node sequence,PASS
+B C2 lambda=4.5 matrix residual,PASS
+B C2 lambda=4.5 orthogonality,PASS
+B C2 lambda=4.5 outer boundary,PASS
+B C2 lambda=4.5 negative eigenvalue count,PASS
+B C2 lambda=4.5 upper bound,PASS
+B C2 lambda=4.5 interlacing,PASS
+B C2 lambda=4.666667 finite energies,PASS
+B C2 lambda=4.666667 spectral ordering,PASS
+B C2 lambda=4.666667 node sequence,PASS
+B C2 lambda=4.666667 matrix residual,PASS
+B C2 lambda=4.666667 orthogonality,PASS
+B C2 lambda=4.666667 outer boundary,PASS
+B C2 lambda=4.666667 negative eigenvalue count,PASS
+B C2 lambda=4.666667 upper bound,PASS
+B C2 lambda=4.666667 interlacing,PASS
+B C2 lambda=4.833333 finite energies,PASS
+B C2 lambda=4.833333 spectral ordering,PASS
+B C2 lambda=4.833333 node sequence,PASS
+B C2 lambda=4.833333 matrix residual,PASS
+B C2 lambda=4.833333 orthogonality,PASS
+B C2 lambda=4.833333 outer boundary,PASS
+B C2 lambda=4.833333 negative eigenvalue count,PASS
+B C2 lambda=4.833333 upper bound,PASS
+B C2 lambda=4.833333 interlacing,PASS
+B C2 lambda=5 finite energies,PASS
+B C2 lambda=5 spectral ordering,PASS
+B C2 lambda=5 node sequence,PASS
+B C2 lambda=5 matrix residual,PASS
+B C2 lambda=5 orthogonality,PASS
+B C2 lambda=5 outer boundary,PASS
+B C2 lambda=5 negative eigenvalue count,PASS
+B C2 lambda=5 upper bound,PASS
+B C2 lambda=5 interlacing,PASS
+B C2 lambda=10 finite energies,PASS
+B C2 lambda=10 spectral ordering,PASS
+B C2 lambda=10 node sequence,PASS
+B C2 lambda=10 matrix residual,PASS
+B C2 lambda=10 orthogonality,PASS
+B C2 lambda=10 outer boundary,PASS
+B C2 lambda=10 negative eigenvalue count,PASS
+B C2 lambda=10 upper bound,PASS
+B C2 lambda=10 interlacing,PASS
+B C2 lambda=20 finite energies,PASS
+B C2 lambda=20 spectral ordering,PASS
+B C2 lambda=20 node sequence,PASS
+B C2 lambda=20 matrix residual,PASS
+B C2 lambda=20 orthogonality,PASS
+B C2 lambda=20 outer boundary,PASS
+B C2 lambda=20 negative eigenvalue count,PASS
+B C2 lambda=20 upper bound,PASS
+B C2 lambda=20 interlacing,PASS
+B C2 lambda=50 finite energies,PASS
+B C2 lambda=50 spectral ordering,PASS
+B C2 lambda=50 node sequence,PASS
+B C2 lambda=50 matrix residual,PASS
+B C2 lambda=50 orthogonality,PASS
+B C2 lambda=50 outer boundary,PASS
+B C2 lambda=50 negative eigenvalue count,PASS
+B C2 lambda=50 upper bound,PASS
+B C2 lambda=50 interlacing,PASS
+B C2 lambda=100 finite energies,PASS
+B C2 lambda=100 spectral ordering,PASS
+B C2 lambda=100 node sequence,PASS
+B C2 lambda=100 matrix residual,PASS
+B C2 lambda=100 orthogonality,PASS
+B C2 lambda=100 outer boundary,PASS
+B C2 lambda=100 negative eigenvalue count,PASS
+B C2 lambda=100 upper bound,PASS
+B C2 lambda=100 interlacing,PASS
+B C2 lambda=1000 finite energies,PASS
+B C2 lambda=1000 spectral ordering,PASS
+B C2 lambda=1000 node sequence,PASS
+B C2 lambda=1000 matrix residual,PASS
+B C2 lambda=1000 orthogonality,PASS
+B C2 lambda=1000 outer boundary,PASS
+B C2 lambda=1000 negative eigenvalue count,PASS
+B C2 lambda=1000 upper bound,PASS
+B C2 lambda=1000 interlacing,PASS
+C2 Robin monotonicity,PASS
+C2 Dirichlet limit approach,PASS
+B C3 lambda=-1.126767 finite energies,PASS
+B C3 lambda=-1.126767 spectral ordering,PASS
+B C3 lambda=-1.126767 node sequence,PASS
+B C3 lambda=-1.126767 matrix residual,PASS
+B C3 lambda=-1.126767 orthogonality,PASS
+B C3 lambda=-1.126767 outer boundary,PASS
+B C3 lambda=-1.126767 negative eigenvalue count,PASS
+B C3 lambda=-1.126767 upper bound,PASS
+B C3 lambda=-1.126767 interlacing,PASS
+B C3 lambda=-1.089208 finite energies,PASS
+B C3 lambda=-1.089208 spectral ordering,PASS
+B C3 lambda=-1.089208 node sequence,PASS
+B C3 lambda=-1.089208 matrix residual,PASS
+B C3 lambda=-1.089208 orthogonality,PASS
+B C3 lambda=-1.089208 outer boundary,PASS
+B C3 lambda=-1.089208 negative eigenvalue count,PASS
+B C3 lambda=-1.089208 upper bound,PASS
+B C3 lambda=-1.089208 interlacing,PASS
+B C3 lambda=-1.05165 finite energies,PASS
+B C3 lambda=-1.05165 spectral ordering,PASS
+B C3 lambda=-1.05165 node sequence,PASS
+B C3 lambda=-1.05165 matrix residual,PASS
+B C3 lambda=-1.05165 orthogonality,PASS
+B C3 lambda=-1.05165 outer boundary,PASS
+B C3 lambda=-1.05165 negative eigenvalue count,PASS
+B C3 lambda=-1.05165 upper bound,PASS
+B C3 lambda=-1.05165 interlacing,PASS
+B C3 lambda=-1.014091 finite energies,PASS
+B C3 lambda=-1.014091 spectral ordering,PASS
+B C3 lambda=-1.014091 node sequence,PASS
+B C3 lambda=-1.014091 matrix residual,PASS
+B C3 lambda=-1.014091 orthogonality,PASS
+B C3 lambda=-1.014091 outer boundary,PASS
+B C3 lambda=-1.014091 negative eigenvalue count,PASS
+B C3 lambda=-1.014091 upper bound,PASS
+B C3 lambda=-1.014091 interlacing,PASS
+B C3 lambda=-0.9765317 finite energies,PASS
+B C3 lambda=-0.9765317 spectral ordering,PASS
+B C3 lambda=-0.9765317 node sequence,PASS
+B C3 lambda=-0.9765317 matrix residual,PASS
+B C3 lambda=-0.9765317 orthogonality,PASS
+B C3 lambda=-0.9765317 outer boundary,PASS
+B C3 lambda=-0.9765317 negative eigenvalue count,PASS
+B C3 lambda=-0.9765317 upper bound,PASS
+B C3 lambda=-0.9765317 interlacing,PASS
+B C3 lambda=-0.9389728 finite energies,PASS
+B C3 lambda=-0.9389728 spectral ordering,PASS
+B C3 lambda=-0.9389728 node sequence,PASS
+B C3 lambda=-0.9389728 matrix residual,PASS
+B C3 lambda=-0.9389728 orthogonality,PASS
+B C3 lambda=-0.9389728 outer boundary,PASS
+B C3 lambda=-0.9389728 negative eigenvalue count,PASS
+B C3 lambda=-0.9389728 upper bound,PASS
+B C3 lambda=-0.9389728 interlacing,PASS
+B C3 lambda=-0.9014139 finite energies,PASS
+B C3 lambda=-0.9014139 spectral ordering,PASS
+B C3 lambda=-0.9014139 node sequence,PASS
+B C3 lambda=-0.9014139 matrix residual,PASS
+B C3 lambda=-0.9014139 orthogonality,PASS
+B C3 lambda=-0.9014139 outer boundary,PASS
+B C3 lambda=-0.9014139 negative eigenvalue count,PASS
+B C3 lambda=-0.9014139 upper bound,PASS
+B C3 lambda=-0.9014139 interlacing,PASS
+B C3 lambda=-0.863855 finite energies,PASS
+B C3 lambda=-0.863855 spectral ordering,PASS
+B C3 lambda=-0.863855 node sequence,PASS
+B C3 lambda=-0.863855 matrix residual,PASS
+B C3 lambda=-0.863855 orthogonality,PASS
+B C3 lambda=-0.863855 outer boundary,PASS
+B C3 lambda=-0.863855 negative eigenvalue count,PASS
+B C3 lambda=-0.863855 upper bound,PASS
+B C3 lambda=-0.863855 interlacing,PASS
+B C3 lambda=-0.8262961 finite energies,PASS
+B C3 lambda=-0.8262961 spectral ordering,PASS
+B C3 lambda=-0.8262961 node sequence,PASS
+B C3 lambda=-0.8262961 matrix residual,PASS
+B C3 lambda=-0.8262961 orthogonality,PASS
+B C3 lambda=-0.8262961 outer boundary,PASS
+B C3 lambda=-0.8262961 negative eigenvalue count,PASS
+B C3 lambda=-0.8262961 upper bound,PASS
+B C3 lambda=-0.8262961 interlacing,PASS
+B C3 lambda=-0.7887372 finite energies,PASS
+B C3 lambda=-0.7887372 spectral ordering,PASS
+B C3 lambda=-0.7887372 node sequence,PASS
+B C3 lambda=-0.7887372 matrix residual,PASS
+B C3 lambda=-0.7887372 orthogonality,PASS
+B C3 lambda=-0.7887372 outer boundary,PASS
+B C3 lambda=-0.7887372 negative eigenvalue count,PASS
+B C3 lambda=-0.7887372 upper bound,PASS
+B C3 lambda=-0.7887372 interlacing,PASS
+B C3 lambda=-0.7511783 finite energies,PASS
+B C3 lambda=-0.7511783 spectral ordering,PASS
+B C3 lambda=-0.7511783 node sequence,PASS
+B C3 lambda=-0.7511783 matrix residual,PASS
+B C3 lambda=-0.7511783 orthogonality,PASS
+B C3 lambda=-0.7511783 outer boundary,PASS
+B C3 lambda=-0.7511783 negative eigenvalue count,PASS
+B C3 lambda=-0.7511783 upper bound,PASS
+B C3 lambda=-0.7511783 interlacing,PASS
+B C3 lambda=-0.7136194 finite energies,PASS
+B C3 lambda=-0.7136194 spectral ordering,PASS
+B C3 lambda=-0.7136194 node sequence,PASS
+B C3 lambda=-0.7136194 matrix residual,PASS
+B C3 lambda=-0.7136194 orthogonality,PASS
+B C3 lambda=-0.7136194 outer boundary,PASS
+B C3 lambda=-0.7136194 negative eigenvalue count,PASS
+B C3 lambda=-0.7136194 upper bound,PASS
+B C3 lambda=-0.7136194 interlacing,PASS
+B C3 lambda=-0.6760604 finite energies,PASS
+B C3 lambda=-0.6760604 spectral ordering,PASS
+B C3 lambda=-0.6760604 node sequence,PASS
+B C3 lambda=-0.6760604 matrix residual,PASS
+B C3 lambda=-0.6760604 orthogonality,PASS
+B C3 lambda=-0.6760604 outer boundary,PASS
+B C3 lambda=-0.6760604 negative eigenvalue count,PASS
+B C3 lambda=-0.6760604 upper bound,PASS
+B C3 lambda=-0.6760604 interlacing,PASS
+B C3 lambda=-0.6385015 finite energies,PASS
+B C3 lambda=-0.6385015 spectral ordering,PASS
+B C3 lambda=-0.6385015 node sequence,PASS
+B C3 lambda=-0.6385015 matrix residual,PASS
+B C3 lambda=-0.6385015 orthogonality,PASS
+B C3 lambda=-0.6385015 outer boundary,PASS
+B C3 lambda=-0.6385015 negative eigenvalue count,PASS
+B C3 lambda=-0.6385015 upper bound,PASS
+B C3 lambda=-0.6385015 interlacing,PASS
+B C3 lambda=-0.6009426 finite energies,PASS
+B C3 lambda=-0.6009426 spectral ordering,PASS
+B C3 lambda=-0.6009426 node sequence,PASS
+B C3 lambda=-0.6009426 matrix residual,PASS
+B C3 lambda=-0.6009426 orthogonality,PASS
+B C3 lambda=-0.6009426 outer boundary,PASS
+B C3 lambda=-0.6009426 negative eigenvalue count,PASS
+B C3 lambda=-0.6009426 upper bound,PASS
+B C3 lambda=-0.6009426 interlacing,PASS
+B C3 lambda=-0.5633837 finite energies,PASS
+B C3 lambda=-0.5633837 spectral ordering,PASS
+B C3 lambda=-0.5633837 node sequence,PASS
+B C3 lambda=-0.5633837 matrix residual,PASS
+B C3 lambda=-0.5633837 orthogonality,PASS
+B C3 lambda=-0.5633837 outer boundary,PASS
+B C3 lambda=-0.5633837 negative eigenvalue count,PASS
+B C3 lambda=-0.5633837 upper bound,PASS
+B C3 lambda=-0.5633837 interlacing,PASS
+B C3 lambda=-0.5258248 finite energies,PASS
+B C3 lambda=-0.5258248 spectral ordering,PASS
+B C3 lambda=-0.5258248 node sequence,PASS
+B C3 lambda=-0.5258248 matrix residual,PASS
+B C3 lambda=-0.5258248 orthogonality,PASS
+B C3 lambda=-0.5258248 outer boundary,PASS
+B C3 lambda=-0.5258248 negative eigenvalue count,PASS
+B C3 lambda=-0.5258248 upper bound,PASS
+B C3 lambda=-0.5258248 interlacing,PASS
+B C3 lambda=-0.4882659 finite energies,PASS
+B C3 lambda=-0.4882659 spectral ordering,PASS
+B C3 lambda=-0.4882659 node sequence,PASS
+B C3 lambda=-0.4882659 matrix residual,PASS
+B C3 lambda=-0.4882659 orthogonality,PASS
+B C3 lambda=-0.4882659 outer boundary,PASS
+B C3 lambda=-0.4882659 negative eigenvalue count,PASS
+B C3 lambda=-0.4882659 upper bound,PASS
+B C3 lambda=-0.4882659 interlacing,PASS
+B C3 lambda=-0.450707 finite energies,PASS
+B C3 lambda=-0.450707 spectral ordering,PASS
+B C3 lambda=-0.450707 node sequence,PASS
+B C3 lambda=-0.450707 matrix residual,PASS
+B C3 lambda=-0.450707 orthogonality,PASS
+B C3 lambda=-0.450707 outer boundary,PASS
+B C3 lambda=-0.450707 negative eigenvalue count,PASS
+B C3 lambda=-0.450707 upper bound,PASS
+B C3 lambda=-0.450707 interlacing,PASS
+B C3 lambda=-0.413148 finite energies,PASS
+B C3 lambda=-0.413148 spectral ordering,PASS
+B C3 lambda=-0.413148 node sequence,PASS
+B C3 lambda=-0.413148 matrix residual,PASS
+B C3 lambda=-0.413148 orthogonality,PASS
+B C3 lambda=-0.413148 outer boundary,PASS
+B C3 lambda=-0.413148 negative eigenvalue count,PASS
+B C3 lambda=-0.413148 upper bound,PASS
+B C3 lambda=-0.413148 interlacing,PASS
+B C3 lambda=-0.3755891 finite energies,PASS
+B C3 lambda=-0.3755891 spectral ordering,PASS
+B C3 lambda=-0.3755891 node sequence,PASS
+B C3 lambda=-0.3755891 matrix residual,PASS
+B C3 lambda=-0.3755891 orthogonality,PASS
+B C3 lambda=-0.3755891 outer boundary,PASS
+B C3 lambda=-0.3755891 negative eigenvalue count,PASS
+B C3 lambda=-0.3755891 upper bound,PASS
+B C3 lambda=-0.3755891 interlacing,PASS
+B C3 lambda=-0.3380302 finite energies,PASS
+B C3 lambda=-0.3380302 spectral ordering,PASS
+B C3 lambda=-0.3380302 node sequence,PASS
+B C3 lambda=-0.3380302 matrix residual,PASS
+B C3 lambda=-0.3380302 orthogonality,PASS
+B C3 lambda=-0.3380302 outer boundary,PASS
+B C3 lambda=-0.3380302 negative eigenvalue count,PASS
+B C3 lambda=-0.3380302 upper bound,PASS
+B C3 lambda=-0.3380302 interlacing,PASS
+B C3 lambda=-0.3004713 finite energies,PASS
+B C3 lambda=-0.3004713 spectral ordering,PASS
+B C3 lambda=-0.3004713 node sequence,PASS
+B C3 lambda=-0.3004713 matrix residual,PASS
+B C3 lambda=-0.3004713 orthogonality,PASS
+B C3 lambda=-0.3004713 outer boundary,PASS
+B C3 lambda=-0.3004713 negative eigenvalue count,PASS
+B C3 lambda=-0.3004713 upper bound,PASS
+B C3 lambda=-0.3004713 interlacing,PASS
+B C3 lambda=-0.2629124 finite energies,PASS
+B C3 lambda=-0.2629124 spectral ordering,PASS
+B C3 lambda=-0.2629124 node sequence,PASS
+B C3 lambda=-0.2629124 matrix residual,PASS
+B C3 lambda=-0.2629124 orthogonality,PASS
+B C3 lambda=-0.2629124 outer boundary,PASS
+B C3 lambda=-0.2629124 negative eigenvalue count,PASS
+B C3 lambda=-0.2629124 upper bound,PASS
+B C3 lambda=-0.2629124 interlacing,PASS
+B C3 lambda=-0.2253535 finite energies,PASS
+B C3 lambda=-0.2253535 spectral ordering,PASS
+B C3 lambda=-0.2253535 node sequence,PASS
+B C3 lambda=-0.2253535 matrix residual,PASS
+B C3 lambda=-0.2253535 orthogonality,PASS
+B C3 lambda=-0.2253535 outer boundary,PASS
+B C3 lambda=-0.2253535 negative eigenvalue count,PASS
+B C3 lambda=-0.2253535 upper bound,PASS
+B C3 lambda=-0.2253535 interlacing,PASS
+B C3 lambda=-0.1877946 finite energies,PASS
+B C3 lambda=-0.1877946 spectral ordering,PASS
+B C3 lambda=-0.1877946 node sequence,PASS
+B C3 lambda=-0.1877946 matrix residual,PASS
+B C3 lambda=-0.1877946 orthogonality,PASS
+B C3 lambda=-0.1877946 outer boundary,PASS
+B C3 lambda=-0.1877946 negative eigenvalue count,PASS
+B C3 lambda=-0.1877946 upper bound,PASS
+B C3 lambda=-0.1877946 interlacing,PASS
+B C3 lambda=-0.1502357 finite energies,PASS
+B C3 lambda=-0.1502357 spectral ordering,PASS
+B C3 lambda=-0.1502357 node sequence,PASS
+B C3 lambda=-0.1502357 matrix residual,PASS
+B C3 lambda=-0.1502357 orthogonality,PASS
+B C3 lambda=-0.1502357 outer boundary,PASS
+B C3 lambda=-0.1502357 negative eigenvalue count,PASS
+B C3 lambda=-0.1502357 upper bound,PASS
+B C3 lambda=-0.1502357 interlacing,PASS
+B C3 lambda=-0.1126767 finite energies,PASS
+B C3 lambda=-0.1126767 spectral ordering,PASS
+B C3 lambda=-0.1126767 node sequence,PASS
+B C3 lambda=-0.1126767 matrix residual,PASS
+B C3 lambda=-0.1126767 orthogonality,PASS
+B C3 lambda=-0.1126767 outer boundary,PASS
+B C3 lambda=-0.1126767 negative eigenvalue count,PASS
+B C3 lambda=-0.1126767 upper bound,PASS
+B C3 lambda=-0.1126767 interlacing,PASS
+B C3 lambda=-0.07511783 finite energies,PASS
+B C3 lambda=-0.07511783 spectral ordering,PASS
+B C3 lambda=-0.07511783 node sequence,PASS
+B C3 lambda=-0.07511783 matrix residual,PASS
+B C3 lambda=-0.07511783 orthogonality,PASS
+B C3 lambda=-0.07511783 outer boundary,PASS
+B C3 lambda=-0.07511783 negative eigenvalue count,PASS
+B C3 lambda=-0.07511783 upper bound,PASS
+B C3 lambda=-0.07511783 interlacing,PASS
+B C3 lambda=-0.03755891 finite energies,PASS
+B C3 lambda=-0.03755891 spectral ordering,PASS
+B C3 lambda=-0.03755891 node sequence,PASS
+B C3 lambda=-0.03755891 matrix residual,PASS
+B C3 lambda=-0.03755891 orthogonality,PASS
+B C3 lambda=-0.03755891 outer boundary,PASS
+B C3 lambda=-0.03755891 negative eigenvalue count,PASS
+B C3 lambda=-0.03755891 upper bound,PASS
+B C3 lambda=-0.03755891 interlacing,PASS
+B C3 lambda=0 finite energies,PASS
+B C3 lambda=0 spectral ordering,PASS
+B C3 lambda=0 node sequence,PASS
+B C3 lambda=0 matrix residual,PASS
+B C3 lambda=0 orthogonality,PASS
+B C3 lambda=0 outer boundary,PASS
+B C3 lambda=0 negative eigenvalue count,PASS
+B C3 lambda=0 upper bound,PASS
+B C3 lambda=0 interlacing,PASS
+B C3 lambda=0.1666667 finite energies,PASS
+B C3 lambda=0.1666667 spectral ordering,PASS
+B C3 lambda=0.1666667 node sequence,PASS
+B C3 lambda=0.1666667 matrix residual,PASS
+B C3 lambda=0.1666667 orthogonality,PASS
+B C3 lambda=0.1666667 outer boundary,PASS
+B C3 lambda=0.1666667 negative eigenvalue count,PASS
+B C3 lambda=0.1666667 upper bound,PASS
+B C3 lambda=0.1666667 interlacing,PASS
+B C3 lambda=0.3333333 finite energies,PASS
+B C3 lambda=0.3333333 spectral ordering,PASS
+B C3 lambda=0.3333333 node sequence,PASS
+B C3 lambda=0.3333333 matrix residual,PASS
+B C3 lambda=0.3333333 orthogonality,PASS
+B C3 lambda=0.3333333 outer boundary,PASS
+B C3 lambda=0.3333333 negative eigenvalue count,PASS
+B C3 lambda=0.3333333 upper bound,PASS
+B C3 lambda=0.3333333 interlacing,PASS
+B C3 lambda=0.5 finite energies,PASS
+B C3 lambda=0.5 spectral ordering,PASS
+B C3 lambda=0.5 node sequence,PASS
+B C3 lambda=0.5 matrix residual,PASS
+B C3 lambda=0.5 orthogonality,PASS
+B C3 lambda=0.5 outer boundary,PASS
+B C3 lambda=0.5 negative eigenvalue count,PASS
+B C3 lambda=0.5 upper bound,PASS
+B C3 lambda=0.5 interlacing,PASS
+B C3 lambda=0.6666667 finite energies,PASS
+B C3 lambda=0.6666667 spectral ordering,PASS
+B C3 lambda=0.6666667 node sequence,PASS
+B C3 lambda=0.6666667 matrix residual,PASS
+B C3 lambda=0.6666667 orthogonality,PASS
+B C3 lambda=0.6666667 outer boundary,PASS
+B C3 lambda=0.6666667 negative eigenvalue count,PASS
+B C3 lambda=0.6666667 upper bound,PASS
+B C3 lambda=0.6666667 interlacing,PASS
+B C3 lambda=0.8333333 finite energies,PASS
+B C3 lambda=0.8333333 spectral ordering,PASS
+B C3 lambda=0.8333333 node sequence,PASS
+B C3 lambda=0.8333333 matrix residual,PASS
+B C3 lambda=0.8333333 orthogonality,PASS
+B C3 lambda=0.8333333 outer boundary,PASS
+B C3 lambda=0.8333333 negative eigenvalue count,PASS
+B C3 lambda=0.8333333 upper bound,PASS
+B C3 lambda=0.8333333 interlacing,PASS
+B C3 lambda=1 finite energies,PASS
+B C3 lambda=1 spectral ordering,PASS
+B C3 lambda=1 node sequence,PASS
+B C3 lambda=1 matrix residual,PASS
+B C3 lambda=1 orthogonality,PASS
+B C3 lambda=1 outer boundary,PASS
+B C3 lambda=1 negative eigenvalue count,PASS
+B C3 lambda=1 upper bound,PASS
+B C3 lambda=1 interlacing,PASS
+B C3 lambda=1.166667 finite energies,PASS
+B C3 lambda=1.166667 spectral ordering,PASS
+B C3 lambda=1.166667 node sequence,PASS
+B C3 lambda=1.166667 matrix residual,PASS
+B C3 lambda=1.166667 orthogonality,PASS
+B C3 lambda=1.166667 outer boundary,PASS
+B C3 lambda=1.166667 negative eigenvalue count,PASS
+B C3 lambda=1.166667 upper bound,PASS
+B C3 lambda=1.166667 interlacing,PASS
+B C3 lambda=1.333333 finite energies,PASS
+B C3 lambda=1.333333 spectral ordering,PASS
+B C3 lambda=1.333333 node sequence,PASS
+B C3 lambda=1.333333 matrix residual,PASS
+B C3 lambda=1.333333 orthogonality,PASS
+B C3 lambda=1.333333 outer boundary,PASS
+B C3 lambda=1.333333 negative eigenvalue count,PASS
+B C3 lambda=1.333333 upper bound,PASS
+B C3 lambda=1.333333 interlacing,PASS
+B C3 lambda=1.5 finite energies,PASS
+B C3 lambda=1.5 spectral ordering,PASS
+B C3 lambda=1.5 node sequence,PASS
+B C3 lambda=1.5 matrix residual,PASS
+B C3 lambda=1.5 orthogonality,PASS
+B C3 lambda=1.5 outer boundary,PASS
+B C3 lambda=1.5 negative eigenvalue count,PASS
+B C3 lambda=1.5 upper bound,PASS
+B C3 lambda=1.5 interlacing,PASS
+B C3 lambda=1.666667 finite energies,PASS
+B C3 lambda=1.666667 spectral ordering,PASS
+B C3 lambda=1.666667 node sequence,PASS
+B C3 lambda=1.666667 matrix residual,PASS
+B C3 lambda=1.666667 orthogonality,PASS
+B C3 lambda=1.666667 outer boundary,PASS
+B C3 lambda=1.666667 negative eigenvalue count,PASS
+B C3 lambda=1.666667 upper bound,PASS
+B C3 lambda=1.666667 interlacing,PASS
+B C3 lambda=1.833333 finite energies,PASS
+B C3 lambda=1.833333 spectral ordering,PASS
+B C3 lambda=1.833333 node sequence,PASS
+B C3 lambda=1.833333 matrix residual,PASS
+B C3 lambda=1.833333 orthogonality,PASS
+B C3 lambda=1.833333 outer boundary,PASS
+B C3 lambda=1.833333 negative eigenvalue count,PASS
+B C3 lambda=1.833333 upper bound,PASS
+B C3 lambda=1.833333 interlacing,PASS
+B C3 lambda=2 finite energies,PASS
+B C3 lambda=2 spectral ordering,PASS
+B C3 lambda=2 node sequence,PASS
+B C3 lambda=2 matrix residual,PASS
+B C3 lambda=2 orthogonality,PASS
+B C3 lambda=2 outer boundary,PASS
+B C3 lambda=2 negative eigenvalue count,PASS
+B C3 lambda=2 upper bound,PASS
+B C3 lambda=2 interlacing,PASS
+B C3 lambda=2.166667 finite energies,PASS
+B C3 lambda=2.166667 spectral ordering,PASS
+B C3 lambda=2.166667 node sequence,PASS
+B C3 lambda=2.166667 matrix residual,PASS
+B C3 lambda=2.166667 orthogonality,PASS
+B C3 lambda=2.166667 outer boundary,PASS
+B C3 lambda=2.166667 negative eigenvalue count,PASS
+B C3 lambda=2.166667 upper bound,PASS
+B C3 lambda=2.166667 interlacing,PASS
+B C3 lambda=2.333333 finite energies,PASS
+B C3 lambda=2.333333 spectral ordering,PASS
+B C3 lambda=2.333333 node sequence,PASS
+B C3 lambda=2.333333 matrix residual,PASS
+B C3 lambda=2.333333 orthogonality,PASS
+B C3 lambda=2.333333 outer boundary,PASS
+B C3 lambda=2.333333 negative eigenvalue count,PASS
+B C3 lambda=2.333333 upper bound,PASS
+B C3 lambda=2.333333 interlacing,PASS
+B C3 lambda=2.5 finite energies,PASS
+B C3 lambda=2.5 spectral ordering,PASS
+B C3 lambda=2.5 node sequence,PASS
+B C3 lambda=2.5 matrix residual,PASS
+B C3 lambda=2.5 orthogonality,PASS
+B C3 lambda=2.5 outer boundary,PASS
+B C3 lambda=2.5 negative eigenvalue count,PASS
+B C3 lambda=2.5 upper bound,PASS
+B C3 lambda=2.5 interlacing,PASS
+B C3 lambda=2.666667 finite energies,PASS
+B C3 lambda=2.666667 spectral ordering,PASS
+B C3 lambda=2.666667 node sequence,PASS
+B C3 lambda=2.666667 matrix residual,PASS
+B C3 lambda=2.666667 orthogonality,PASS
+B C3 lambda=2.666667 outer boundary,PASS
+B C3 lambda=2.666667 negative eigenvalue count,PASS
+B C3 lambda=2.666667 upper bound,PASS
+B C3 lambda=2.666667 interlacing,PASS
+B C3 lambda=2.833333 finite energies,PASS
+B C3 lambda=2.833333 spectral ordering,PASS
+B C3 lambda=2.833333 node sequence,PASS
+B C3 lambda=2.833333 matrix residual,PASS
+B C3 lambda=2.833333 orthogonality,PASS
+B C3 lambda=2.833333 outer boundary,PASS
+B C3 lambda=2.833333 negative eigenvalue count,PASS
+B C3 lambda=2.833333 upper bound,PASS
+B C3 lambda=2.833333 interlacing,PASS
+B C3 lambda=3 finite energies,PASS
+B C3 lambda=3 spectral ordering,PASS
+B C3 lambda=3 node sequence,PASS
+B C3 lambda=3 matrix residual,PASS
+B C3 lambda=3 orthogonality,PASS
+B C3 lambda=3 outer boundary,PASS
+B C3 lambda=3 negative eigenvalue count,PASS
+B C3 lambda=3 upper bound,PASS
+B C3 lambda=3 interlacing,PASS
+B C3 lambda=3.166667 finite energies,PASS
+B C3 lambda=3.166667 spectral ordering,PASS
+B C3 lambda=3.166667 node sequence,PASS
+B C3 lambda=3.166667 matrix residual,PASS
+B C3 lambda=3.166667 orthogonality,PASS
+B C3 lambda=3.166667 outer boundary,PASS
+B C3 lambda=3.166667 negative eigenvalue count,PASS
+B C3 lambda=3.166667 upper bound,PASS
+B C3 lambda=3.166667 interlacing,PASS
+B C3 lambda=3.333333 finite energies,PASS
+B C3 lambda=3.333333 spectral ordering,PASS
+B C3 lambda=3.333333 node sequence,PASS
+B C3 lambda=3.333333 matrix residual,PASS
+B C3 lambda=3.333333 orthogonality,PASS
+B C3 lambda=3.333333 outer boundary,PASS
+B C3 lambda=3.333333 negative eigenvalue count,PASS
+B C3 lambda=3.333333 upper bound,PASS
+B C3 lambda=3.333333 interlacing,PASS
+B C3 lambda=3.5 finite energies,PASS
+B C3 lambda=3.5 spectral ordering,PASS
+B C3 lambda=3.5 node sequence,PASS
+B C3 lambda=3.5 matrix residual,PASS
+B C3 lambda=3.5 orthogonality,PASS
+B C3 lambda=3.5 outer boundary,PASS
+B C3 lambda=3.5 negative eigenvalue count,PASS
+B C3 lambda=3.5 upper bound,PASS
+B C3 lambda=3.5 interlacing,PASS
+B C3 lambda=3.666667 finite energies,PASS
+B C3 lambda=3.666667 spectral ordering,PASS
+B C3 lambda=3.666667 node sequence,PASS
+B C3 lambda=3.666667 matrix residual,PASS
+B C3 lambda=3.666667 orthogonality,PASS
+B C3 lambda=3.666667 outer boundary,PASS
+B C3 lambda=3.666667 negative eigenvalue count,PASS
+B C3 lambda=3.666667 upper bound,PASS
+B C3 lambda=3.666667 interlacing,PASS
+B C3 lambda=3.833333 finite energies,PASS
+B C3 lambda=3.833333 spectral ordering,PASS
+B C3 lambda=3.833333 node sequence,PASS
+B C3 lambda=3.833333 matrix residual,PASS
+B C3 lambda=3.833333 orthogonality,PASS
+B C3 lambda=3.833333 outer boundary,PASS
+B C3 lambda=3.833333 negative eigenvalue count,PASS
+B C3 lambda=3.833333 upper bound,PASS
+B C3 lambda=3.833333 interlacing,PASS
+B C3 lambda=4 finite energies,PASS
+B C3 lambda=4 spectral ordering,PASS
+B C3 lambda=4 node sequence,PASS
+B C3 lambda=4 matrix residual,PASS
+B C3 lambda=4 orthogonality,PASS
+B C3 lambda=4 outer boundary,PASS
+B C3 lambda=4 negative eigenvalue count,PASS
+B C3 lambda=4 upper bound,PASS
+B C3 lambda=4 interlacing,PASS
+B C3 lambda=4.166667 finite energies,PASS
+B C3 lambda=4.166667 spectral ordering,PASS
+B C3 lambda=4.166667 node sequence,PASS
+B C3 lambda=4.166667 matrix residual,PASS
+B C3 lambda=4.166667 orthogonality,PASS
+B C3 lambda=4.166667 outer boundary,PASS
+B C3 lambda=4.166667 negative eigenvalue count,PASS
+B C3 lambda=4.166667 upper bound,PASS
+B C3 lambda=4.166667 interlacing,PASS
+B C3 lambda=4.333333 finite energies,PASS
+B C3 lambda=4.333333 spectral ordering,PASS
+B C3 lambda=4.333333 node sequence,PASS
+B C3 lambda=4.333333 matrix residual,PASS
+B C3 lambda=4.333333 orthogonality,PASS
+B C3 lambda=4.333333 outer boundary,PASS
+B C3 lambda=4.333333 negative eigenvalue count,PASS
+B C3 lambda=4.333333 upper bound,PASS
+B C3 lambda=4.333333 interlacing,PASS
+B C3 lambda=4.5 finite energies,PASS
+B C3 lambda=4.5 spectral ordering,PASS
+B C3 lambda=4.5 node sequence,PASS
+B C3 lambda=4.5 matrix residual,PASS
+B C3 lambda=4.5 orthogonality,PASS
+B C3 lambda=4.5 outer boundary,PASS
+B C3 lambda=4.5 negative eigenvalue count,PASS
+B C3 lambda=4.5 upper bound,PASS
+B C3 lambda=4.5 interlacing,PASS
+B C3 lambda=4.666667 finite energies,PASS
+B C3 lambda=4.666667 spectral ordering,PASS
+B C3 lambda=4.666667 node sequence,PASS
+B C3 lambda=4.666667 matrix residual,PASS
+B C3 lambda=4.666667 orthogonality,PASS
+B C3 lambda=4.666667 outer boundary,PASS
+B C3 lambda=4.666667 negative eigenvalue count,PASS
+B C3 lambda=4.666667 upper bound,PASS
+B C3 lambda=4.666667 interlacing,PASS
+B C3 lambda=4.833333 finite energies,PASS
+B C3 lambda=4.833333 spectral ordering,PASS
+B C3 lambda=4.833333 node sequence,PASS
+B C3 lambda=4.833333 matrix residual,PASS
+B C3 lambda=4.833333 orthogonality,PASS
+B C3 lambda=4.833333 outer boundary,PASS
+B C3 lambda=4.833333 negative eigenvalue count,PASS
+B C3 lambda=4.833333 upper bound,PASS
+B C3 lambda=4.833333 interlacing,PASS
+B C3 lambda=5 finite energies,PASS
+B C3 lambda=5 spectral ordering,PASS
+B C3 lambda=5 node sequence,PASS
+B C3 lambda=5 matrix residual,PASS
+B C3 lambda=5 orthogonality,PASS
+B C3 lambda=5 outer boundary,PASS
+B C3 lambda=5 negative eigenvalue count,PASS
+B C3 lambda=5 upper bound,PASS
+B C3 lambda=5 interlacing,PASS
+B C3 lambda=10 finite energies,PASS
+B C3 lambda=10 spectral ordering,PASS
+B C3 lambda=10 node sequence,PASS
+B C3 lambda=10 matrix residual,PASS
+B C3 lambda=10 orthogonality,PASS
+B C3 lambda=10 outer boundary,PASS
+B C3 lambda=10 negative eigenvalue count,PASS
+B C3 lambda=10 upper bound,PASS
+B C3 lambda=10 interlacing,PASS
+B C3 lambda=20 finite energies,PASS
+B C3 lambda=20 spectral ordering,PASS
+B C3 lambda=20 node sequence,PASS
+B C3 lambda=20 matrix residual,PASS
+B C3 lambda=20 orthogonality,PASS
+B C3 lambda=20 outer boundary,PASS
+B C3 lambda=20 negative eigenvalue count,PASS
+B C3 lambda=20 upper bound,PASS
+B C3 lambda=20 interlacing,PASS
+B C3 lambda=50 finite energies,PASS
+B C3 lambda=50 spectral ordering,PASS
+B C3 lambda=50 node sequence,PASS
+B C3 lambda=50 matrix residual,PASS
+B C3 lambda=50 orthogonality,PASS
+B C3 lambda=50 outer boundary,PASS
+B C3 lambda=50 negative eigenvalue count,PASS
+B C3 lambda=50 upper bound,PASS
+B C3 lambda=50 interlacing,PASS
+B C3 lambda=100 finite energies,PASS
+B C3 lambda=100 spectral ordering,PASS
+B C3 lambda=100 node sequence,PASS
+B C3 lambda=100 matrix residual,PASS
+B C3 lambda=100 orthogonality,PASS
+B C3 lambda=100 outer boundary,PASS
+B C3 lambda=100 negative eigenvalue count,PASS
+B C3 lambda=100 upper bound,PASS
+B C3 lambda=100 interlacing,PASS
+B C3 lambda=1000 finite energies,PASS
+B C3 lambda=1000 spectral ordering,PASS
+B C3 lambda=1000 node sequence,PASS
+B C3 lambda=1000 matrix residual,PASS
+B C3 lambda=1000 orthogonality,PASS
+B C3 lambda=1000 outer boundary,PASS
+B C3 lambda=1000 negative eigenvalue count,PASS
+B C3 lambda=1000 upper bound,PASS
+B C3 lambda=1000 interlacing,PASS
+C3 Robin monotonicity,PASS
+C3 Dirichlet limit approach,PASS
+B C4 lambda=-3.024617 finite energies,PASS
+B C4 lambda=-3.024617 spectral ordering,PASS
+B C4 lambda=-3.024617 node sequence,PASS
+B C4 lambda=-3.024617 matrix residual,PASS
+B C4 lambda=-3.024617 orthogonality,PASS
+B C4 lambda=-3.024617 outer boundary,PASS
+B C4 lambda=-3.024617 negative eigenvalue count,PASS
+B C4 lambda=-3.024617 upper bound,PASS
+B C4 lambda=-3.024617 interlacing,PASS
+B C4 lambda=-2.923797 finite energies,PASS
+B C4 lambda=-2.923797 spectral ordering,PASS
+B C4 lambda=-2.923797 node sequence,PASS
+B C4 lambda=-2.923797 matrix residual,PASS
+B C4 lambda=-2.923797 orthogonality,PASS
+B C4 lambda=-2.923797 outer boundary,PASS
+B C4 lambda=-2.923797 negative eigenvalue count,PASS
+B C4 lambda=-2.923797 upper bound,PASS
+B C4 lambda=-2.923797 interlacing,PASS
+B C4 lambda=-2.822976 finite energies,PASS
+B C4 lambda=-2.822976 spectral ordering,PASS
+B C4 lambda=-2.822976 node sequence,PASS
+B C4 lambda=-2.822976 matrix residual,PASS
+B C4 lambda=-2.822976 orthogonality,PASS
+B C4 lambda=-2.822976 outer boundary,PASS
+B C4 lambda=-2.822976 negative eigenvalue count,PASS
+B C4 lambda=-2.822976 upper bound,PASS
+B C4 lambda=-2.822976 interlacing,PASS
+B C4 lambda=-2.722156 finite energies,PASS
+B C4 lambda=-2.722156 spectral ordering,PASS
+B C4 lambda=-2.722156 node sequence,PASS
+B C4 lambda=-2.722156 matrix residual,PASS
+B C4 lambda=-2.722156 orthogonality,PASS
+B C4 lambda=-2.722156 outer boundary,PASS
+B C4 lambda=-2.722156 negative eigenvalue count,PASS
+B C4 lambda=-2.722156 upper bound,PASS
+B C4 lambda=-2.722156 interlacing,PASS
+B C4 lambda=-2.621335 finite energies,PASS
+B C4 lambda=-2.621335 spectral ordering,PASS
+B C4 lambda=-2.621335 node sequence,PASS
+B C4 lambda=-2.621335 matrix residual,PASS
+B C4 lambda=-2.621335 orthogonality,PASS
+B C4 lambda=-2.621335 outer boundary,PASS
+B C4 lambda=-2.621335 negative eigenvalue count,PASS
+B C4 lambda=-2.621335 upper bound,PASS
+B C4 lambda=-2.621335 interlacing,PASS
+B C4 lambda=-2.520514 finite energies,PASS
+B C4 lambda=-2.520514 spectral ordering,PASS
+B C4 lambda=-2.520514 node sequence,PASS
+B C4 lambda=-2.520514 matrix residual,PASS
+B C4 lambda=-2.520514 orthogonality,PASS
+B C4 lambda=-2.520514 outer boundary,PASS
+B C4 lambda=-2.520514 negative eigenvalue count,PASS
+B C4 lambda=-2.520514 upper bound,PASS
+B C4 lambda=-2.520514 interlacing,PASS
+B C4 lambda=-2.419694 finite energies,PASS
+B C4 lambda=-2.419694 spectral ordering,PASS
+B C4 lambda=-2.419694 node sequence,PASS
+B C4 lambda=-2.419694 matrix residual,PASS
+B C4 lambda=-2.419694 orthogonality,PASS
+B C4 lambda=-2.419694 outer boundary,PASS
+B C4 lambda=-2.419694 negative eigenvalue count,PASS
+B C4 lambda=-2.419694 upper bound,PASS
+B C4 lambda=-2.419694 interlacing,PASS
+B C4 lambda=-2.318873 finite energies,PASS
+B C4 lambda=-2.318873 spectral ordering,PASS
+B C4 lambda=-2.318873 node sequence,PASS
+B C4 lambda=-2.318873 matrix residual,PASS
+B C4 lambda=-2.318873 orthogonality,PASS
+B C4 lambda=-2.318873 outer boundary,PASS
+B C4 lambda=-2.318873 negative eigenvalue count,PASS
+B C4 lambda=-2.318873 upper bound,PASS
+B C4 lambda=-2.318873 interlacing,PASS
+B C4 lambda=-2.218053 finite energies,PASS
+B C4 lambda=-2.218053 spectral ordering,PASS
+B C4 lambda=-2.218053 node sequence,PASS
+B C4 lambda=-2.218053 matrix residual,PASS
+B C4 lambda=-2.218053 orthogonality,PASS
+B C4 lambda=-2.218053 outer boundary,PASS
+B C4 lambda=-2.218053 negative eigenvalue count,PASS
+B C4 lambda=-2.218053 upper bound,PASS
+B C4 lambda=-2.218053 interlacing,PASS
+B C4 lambda=-2.117232 finite energies,PASS
+B C4 lambda=-2.117232 spectral ordering,PASS
+B C4 lambda=-2.117232 node sequence,PASS
+B C4 lambda=-2.117232 matrix residual,PASS
+B C4 lambda=-2.117232 orthogonality,PASS
+B C4 lambda=-2.117232 outer boundary,PASS
+B C4 lambda=-2.117232 negative eigenvalue count,PASS
+B C4 lambda=-2.117232 upper bound,PASS
+B C4 lambda=-2.117232 interlacing,PASS
+B C4 lambda=-2.016411 finite energies,PASS
+B C4 lambda=-2.016411 spectral ordering,PASS
+B C4 lambda=-2.016411 node sequence,PASS
+B C4 lambda=-2.016411 matrix residual,PASS
+B C4 lambda=-2.016411 orthogonality,PASS
+B C4 lambda=-2.016411 outer boundary,PASS
+B C4 lambda=-2.016411 negative eigenvalue count,PASS
+B C4 lambda=-2.016411 upper bound,PASS
+B C4 lambda=-2.016411 interlacing,PASS
+B C4 lambda=-1.915591 finite energies,PASS
+B C4 lambda=-1.915591 spectral ordering,PASS
+B C4 lambda=-1.915591 node sequence,PASS
+B C4 lambda=-1.915591 matrix residual,PASS
+B C4 lambda=-1.915591 orthogonality,PASS
+B C4 lambda=-1.915591 outer boundary,PASS
+B C4 lambda=-1.915591 negative eigenvalue count,PASS
+B C4 lambda=-1.915591 upper bound,PASS
+B C4 lambda=-1.915591 interlacing,PASS
+B C4 lambda=-1.81477 finite energies,PASS
+B C4 lambda=-1.81477 spectral ordering,PASS
+B C4 lambda=-1.81477 node sequence,PASS
+B C4 lambda=-1.81477 matrix residual,PASS
+B C4 lambda=-1.81477 orthogonality,PASS
+B C4 lambda=-1.81477 outer boundary,PASS
+B C4 lambda=-1.81477 negative eigenvalue count,PASS
+B C4 lambda=-1.81477 upper bound,PASS
+B C4 lambda=-1.81477 interlacing,PASS
+B C4 lambda=-1.71395 finite energies,PASS
+B C4 lambda=-1.71395 spectral ordering,PASS
+B C4 lambda=-1.71395 node sequence,PASS
+B C4 lambda=-1.71395 matrix residual,PASS
+B C4 lambda=-1.71395 orthogonality,PASS
+B C4 lambda=-1.71395 outer boundary,PASS
+B C4 lambda=-1.71395 negative eigenvalue count,PASS
+B C4 lambda=-1.71395 upper bound,PASS
+B C4 lambda=-1.71395 interlacing,PASS
+B C4 lambda=-1.613129 finite energies,PASS
+B C4 lambda=-1.613129 spectral ordering,PASS
+B C4 lambda=-1.613129 node sequence,PASS
+B C4 lambda=-1.613129 matrix residual,PASS
+B C4 lambda=-1.613129 orthogonality,PASS
+B C4 lambda=-1.613129 outer boundary,PASS
+B C4 lambda=-1.613129 negative eigenvalue count,PASS
+B C4 lambda=-1.613129 upper bound,PASS
+B C4 lambda=-1.613129 interlacing,PASS
+B C4 lambda=-1.512309 finite energies,PASS
+B C4 lambda=-1.512309 spectral ordering,PASS
+B C4 lambda=-1.512309 node sequence,PASS
+B C4 lambda=-1.512309 matrix residual,PASS
+B C4 lambda=-1.512309 orthogonality,PASS
+B C4 lambda=-1.512309 outer boundary,PASS
+B C4 lambda=-1.512309 negative eigenvalue count,PASS
+B C4 lambda=-1.512309 upper bound,PASS
+B C4 lambda=-1.512309 interlacing,PASS
+B C4 lambda=-1.411488 finite energies,PASS
+B C4 lambda=-1.411488 spectral ordering,PASS
+B C4 lambda=-1.411488 node sequence,PASS
+B C4 lambda=-1.411488 matrix residual,PASS
+B C4 lambda=-1.411488 orthogonality,PASS
+B C4 lambda=-1.411488 outer boundary,PASS
+B C4 lambda=-1.411488 negative eigenvalue count,PASS
+B C4 lambda=-1.411488 upper bound,PASS
+B C4 lambda=-1.411488 interlacing,PASS
+B C4 lambda=-1.310667 finite energies,PASS
+B C4 lambda=-1.310667 spectral ordering,PASS
+B C4 lambda=-1.310667 node sequence,PASS
+B C4 lambda=-1.310667 matrix residual,PASS
+B C4 lambda=-1.310667 orthogonality,PASS
+B C4 lambda=-1.310667 outer boundary,PASS
+B C4 lambda=-1.310667 negative eigenvalue count,PASS
+B C4 lambda=-1.310667 upper bound,PASS
+B C4 lambda=-1.310667 interlacing,PASS
+B C4 lambda=-1.209847 finite energies,PASS
+B C4 lambda=-1.209847 spectral ordering,PASS
+B C4 lambda=-1.209847 node sequence,PASS
+B C4 lambda=-1.209847 matrix residual,PASS
+B C4 lambda=-1.209847 orthogonality,PASS
+B C4 lambda=-1.209847 outer boundary,PASS
+B C4 lambda=-1.209847 negative eigenvalue count,PASS
+B C4 lambda=-1.209847 upper bound,PASS
+B C4 lambda=-1.209847 interlacing,PASS
+B C4 lambda=-1.109026 finite energies,PASS
+B C4 lambda=-1.109026 spectral ordering,PASS
+B C4 lambda=-1.109026 node sequence,PASS
+B C4 lambda=-1.109026 matrix residual,PASS
+B C4 lambda=-1.109026 orthogonality,PASS
+B C4 lambda=-1.109026 outer boundary,PASS
+B C4 lambda=-1.109026 negative eigenvalue count,PASS
+B C4 lambda=-1.109026 upper bound,PASS
+B C4 lambda=-1.109026 interlacing,PASS
+B C4 lambda=-1.008206 finite energies,PASS
+B C4 lambda=-1.008206 spectral ordering,PASS
+B C4 lambda=-1.008206 node sequence,PASS
+B C4 lambda=-1.008206 matrix residual,PASS
+B C4 lambda=-1.008206 orthogonality,PASS
+B C4 lambda=-1.008206 outer boundary,PASS
+B C4 lambda=-1.008206 negative eigenvalue count,PASS
+B C4 lambda=-1.008206 upper bound,PASS
+B C4 lambda=-1.008206 interlacing,PASS
+B C4 lambda=-0.9073852 finite energies,PASS
+B C4 lambda=-0.9073852 spectral ordering,PASS
+B C4 lambda=-0.9073852 node sequence,PASS
+B C4 lambda=-0.9073852 matrix residual,PASS
+B C4 lambda=-0.9073852 orthogonality,PASS
+B C4 lambda=-0.9073852 outer boundary,PASS
+B C4 lambda=-0.9073852 negative eigenvalue count,PASS
+B C4 lambda=-0.9073852 upper bound,PASS
+B C4 lambda=-0.9073852 interlacing,PASS
+B C4 lambda=-0.8065646 finite energies,PASS
+B C4 lambda=-0.8065646 spectral ordering,PASS
+B C4 lambda=-0.8065646 node sequence,PASS
+B C4 lambda=-0.8065646 matrix residual,PASS
+B C4 lambda=-0.8065646 orthogonality,PASS
+B C4 lambda=-0.8065646 outer boundary,PASS
+B C4 lambda=-0.8065646 negative eigenvalue count,PASS
+B C4 lambda=-0.8065646 upper bound,PASS
+B C4 lambda=-0.8065646 interlacing,PASS
+B C4 lambda=-0.705744 finite energies,PASS
+B C4 lambda=-0.705744 spectral ordering,PASS
+B C4 lambda=-0.705744 node sequence,PASS
+B C4 lambda=-0.705744 matrix residual,PASS
+B C4 lambda=-0.705744 orthogonality,PASS
+B C4 lambda=-0.705744 outer boundary,PASS
+B C4 lambda=-0.705744 negative eigenvalue count,PASS
+B C4 lambda=-0.705744 upper bound,PASS
+B C4 lambda=-0.705744 interlacing,PASS
+B C4 lambda=-0.6049234 finite energies,PASS
+B C4 lambda=-0.6049234 spectral ordering,PASS
+B C4 lambda=-0.6049234 node sequence,PASS
+B C4 lambda=-0.6049234 matrix residual,PASS
+B C4 lambda=-0.6049234 orthogonality,PASS
+B C4 lambda=-0.6049234 outer boundary,PASS
+B C4 lambda=-0.6049234 negative eigenvalue count,PASS
+B C4 lambda=-0.6049234 upper bound,PASS
+B C4 lambda=-0.6049234 interlacing,PASS
+B C4 lambda=-0.5041029 finite energies,PASS
+B C4 lambda=-0.5041029 spectral ordering,PASS
+B C4 lambda=-0.5041029 node sequence,PASS
+B C4 lambda=-0.5041029 matrix residual,PASS
+B C4 lambda=-0.5041029 orthogonality,PASS
+B C4 lambda=-0.5041029 outer boundary,PASS
+B C4 lambda=-0.5041029 negative eigenvalue count,PASS
+B C4 lambda=-0.5041029 upper bound,PASS
+B C4 lambda=-0.5041029 interlacing,PASS
+B C4 lambda=-0.4032823 finite energies,PASS
+B C4 lambda=-0.4032823 spectral ordering,PASS
+B C4 lambda=-0.4032823 node sequence,PASS
+B C4 lambda=-0.4032823 matrix residual,PASS
+B C4 lambda=-0.4032823 orthogonality,PASS
+B C4 lambda=-0.4032823 outer boundary,PASS
+B C4 lambda=-0.4032823 negative eigenvalue count,PASS
+B C4 lambda=-0.4032823 upper bound,PASS
+B C4 lambda=-0.4032823 interlacing,PASS
+B C4 lambda=-0.3024617 finite energies,PASS
+B C4 lambda=-0.3024617 spectral ordering,PASS
+B C4 lambda=-0.3024617 node sequence,PASS
+B C4 lambda=-0.3024617 matrix residual,PASS
+B C4 lambda=-0.3024617 orthogonality,PASS
+B C4 lambda=-0.3024617 outer boundary,PASS
+B C4 lambda=-0.3024617 negative eigenvalue count,PASS
+B C4 lambda=-0.3024617 upper bound,PASS
+B C4 lambda=-0.3024617 interlacing,PASS
+B C4 lambda=-0.2016411 finite energies,PASS
+B C4 lambda=-0.2016411 spectral ordering,PASS
+B C4 lambda=-0.2016411 node sequence,PASS
+B C4 lambda=-0.2016411 matrix residual,PASS
+B C4 lambda=-0.2016411 orthogonality,PASS
+B C4 lambda=-0.2016411 outer boundary,PASS
+B C4 lambda=-0.2016411 negative eigenvalue count,PASS
+B C4 lambda=-0.2016411 upper bound,PASS
+B C4 lambda=-0.2016411 interlacing,PASS
+B C4 lambda=-0.1008206 finite energies,PASS
+B C4 lambda=-0.1008206 spectral ordering,PASS
+B C4 lambda=-0.1008206 node sequence,PASS
+B C4 lambda=-0.1008206 matrix residual,PASS
+B C4 lambda=-0.1008206 orthogonality,PASS
+B C4 lambda=-0.1008206 outer boundary,PASS
+B C4 lambda=-0.1008206 negative eigenvalue count,PASS
+B C4 lambda=-0.1008206 upper bound,PASS
+B C4 lambda=-0.1008206 interlacing,PASS
+B C4 lambda=0 finite energies,PASS
+B C4 lambda=0 spectral ordering,PASS
+B C4 lambda=0 node sequence,PASS
+B C4 lambda=0 matrix residual,PASS
+B C4 lambda=0 orthogonality,PASS
+B C4 lambda=0 outer boundary,PASS
+B C4 lambda=0 negative eigenvalue count,PASS
+B C4 lambda=0 upper bound,PASS
+B C4 lambda=0 interlacing,PASS
+B C4 lambda=0.1666667 finite energies,PASS
+B C4 lambda=0.1666667 spectral ordering,PASS
+B C4 lambda=0.1666667 node sequence,PASS
+B C4 lambda=0.1666667 matrix residual,PASS
+B C4 lambda=0.1666667 orthogonality,PASS
+B C4 lambda=0.1666667 outer boundary,PASS
+B C4 lambda=0.1666667 negative eigenvalue count,PASS
+B C4 lambda=0.1666667 upper bound,PASS
+B C4 lambda=0.1666667 interlacing,PASS
+B C4 lambda=0.3333333 finite energies,PASS
+B C4 lambda=0.3333333 spectral ordering,PASS
+B C4 lambda=0.3333333 node sequence,PASS
+B C4 lambda=0.3333333 matrix residual,PASS
+B C4 lambda=0.3333333 orthogonality,PASS
+B C4 lambda=0.3333333 outer boundary,PASS
+B C4 lambda=0.3333333 negative eigenvalue count,PASS
+B C4 lambda=0.3333333 upper bound,PASS
+B C4 lambda=0.3333333 interlacing,PASS
+B C4 lambda=0.5 finite energies,PASS
+B C4 lambda=0.5 spectral ordering,PASS
+B C4 lambda=0.5 node sequence,PASS
+B C4 lambda=0.5 matrix residual,PASS
+B C4 lambda=0.5 orthogonality,PASS
+B C4 lambda=0.5 outer boundary,PASS
+B C4 lambda=0.5 negative eigenvalue count,PASS
+B C4 lambda=0.5 upper bound,PASS
+B C4 lambda=0.5 interlacing,PASS
+B C4 lambda=0.6666667 finite energies,PASS
+B C4 lambda=0.6666667 spectral ordering,PASS
+B C4 lambda=0.6666667 node sequence,PASS
+B C4 lambda=0.6666667 matrix residual,PASS
+B C4 lambda=0.6666667 orthogonality,PASS
+B C4 lambda=0.6666667 outer boundary,PASS
+B C4 lambda=0.6666667 negative eigenvalue count,PASS
+B C4 lambda=0.6666667 upper bound,PASS
+B C4 lambda=0.6666667 interlacing,PASS
+B C4 lambda=0.8333333 finite energies,PASS
+B C4 lambda=0.8333333 spectral ordering,PASS
+B C4 lambda=0.8333333 node sequence,PASS
+B C4 lambda=0.8333333 matrix residual,PASS
+B C4 lambda=0.8333333 orthogonality,PASS
+B C4 lambda=0.8333333 outer boundary,PASS
+B C4 lambda=0.8333333 negative eigenvalue count,PASS
+B C4 lambda=0.8333333 upper bound,PASS
+B C4 lambda=0.8333333 interlacing,PASS
+B C4 lambda=1 finite energies,PASS
+B C4 lambda=1 spectral ordering,PASS
+B C4 lambda=1 node sequence,PASS
+B C4 lambda=1 matrix residual,PASS
+B C4 lambda=1 orthogonality,PASS
+B C4 lambda=1 outer boundary,PASS
+B C4 lambda=1 negative eigenvalue count,PASS
+B C4 lambda=1 upper bound,PASS
+B C4 lambda=1 interlacing,PASS
+B C4 lambda=1.166667 finite energies,PASS
+B C4 lambda=1.166667 spectral ordering,PASS
+B C4 lambda=1.166667 node sequence,PASS
+B C4 lambda=1.166667 matrix residual,PASS
+B C4 lambda=1.166667 orthogonality,PASS
+B C4 lambda=1.166667 outer boundary,PASS
+B C4 lambda=1.166667 negative eigenvalue count,PASS
+B C4 lambda=1.166667 upper bound,PASS
+B C4 lambda=1.166667 interlacing,PASS
+B C4 lambda=1.333333 finite energies,PASS
+B C4 lambda=1.333333 spectral ordering,PASS
+B C4 lambda=1.333333 node sequence,PASS
+B C4 lambda=1.333333 matrix residual,PASS
+B C4 lambda=1.333333 orthogonality,PASS
+B C4 lambda=1.333333 outer boundary,PASS
+B C4 lambda=1.333333 negative eigenvalue count,PASS
+B C4 lambda=1.333333 upper bound,PASS
+B C4 lambda=1.333333 interlacing,PASS
+B C4 lambda=1.5 finite energies,PASS
+B C4 lambda=1.5 spectral ordering,PASS
+B C4 lambda=1.5 node sequence,PASS
+B C4 lambda=1.5 matrix residual,PASS
+B C4 lambda=1.5 orthogonality,PASS
+B C4 lambda=1.5 outer boundary,PASS
+B C4 lambda=1.5 negative eigenvalue count,PASS
+B C4 lambda=1.5 upper bound,PASS
+B C4 lambda=1.5 interlacing,PASS
+B C4 lambda=1.666667 finite energies,PASS
+B C4 lambda=1.666667 spectral ordering,PASS
+B C4 lambda=1.666667 node sequence,PASS
+B C4 lambda=1.666667 matrix residual,PASS
+B C4 lambda=1.666667 orthogonality,PASS
+B C4 lambda=1.666667 outer boundary,PASS
+B C4 lambda=1.666667 negative eigenvalue count,PASS
+B C4 lambda=1.666667 upper bound,PASS
+B C4 lambda=1.666667 interlacing,PASS
+B C4 lambda=1.833333 finite energies,PASS
+B C4 lambda=1.833333 spectral ordering,PASS
+B C4 lambda=1.833333 node sequence,PASS
+B C4 lambda=1.833333 matrix residual,PASS
+B C4 lambda=1.833333 orthogonality,PASS
+B C4 lambda=1.833333 outer boundary,PASS
+B C4 lambda=1.833333 negative eigenvalue count,PASS
+B C4 lambda=1.833333 upper bound,PASS
+B C4 lambda=1.833333 interlacing,PASS
+B C4 lambda=2 finite energies,PASS
+B C4 lambda=2 spectral ordering,PASS
+B C4 lambda=2 node sequence,PASS
+B C4 lambda=2 matrix residual,PASS
+B C4 lambda=2 orthogonality,PASS
+B C4 lambda=2 outer boundary,PASS
+B C4 lambda=2 negative eigenvalue count,PASS
+B C4 lambda=2 upper bound,PASS
+B C4 lambda=2 interlacing,PASS
+B C4 lambda=2.166667 finite energies,PASS
+B C4 lambda=2.166667 spectral ordering,PASS
+B C4 lambda=2.166667 node sequence,PASS
+B C4 lambda=2.166667 matrix residual,PASS
+B C4 lambda=2.166667 orthogonality,PASS
+B C4 lambda=2.166667 outer boundary,PASS
+B C4 lambda=2.166667 negative eigenvalue count,PASS
+B C4 lambda=2.166667 upper bound,PASS
+B C4 lambda=2.166667 interlacing,PASS
+B C4 lambda=2.333333 finite energies,PASS
+B C4 lambda=2.333333 spectral ordering,PASS
+B C4 lambda=2.333333 node sequence,PASS
+B C4 lambda=2.333333 matrix residual,PASS
+B C4 lambda=2.333333 orthogonality,PASS
+B C4 lambda=2.333333 outer boundary,PASS
+B C4 lambda=2.333333 negative eigenvalue count,PASS
+B C4 lambda=2.333333 upper bound,PASS
+B C4 lambda=2.333333 interlacing,PASS
+B C4 lambda=2.5 finite energies,PASS
+B C4 lambda=2.5 spectral ordering,PASS
+B C4 lambda=2.5 node sequence,PASS
+B C4 lambda=2.5 matrix residual,PASS
+B C4 lambda=2.5 orthogonality,PASS
+B C4 lambda=2.5 outer boundary,PASS
+B C4 lambda=2.5 negative eigenvalue count,PASS
+B C4 lambda=2.5 upper bound,PASS
+B C4 lambda=2.5 interlacing,PASS
+B C4 lambda=2.666667 finite energies,PASS
+B C4 lambda=2.666667 spectral ordering,PASS
+B C4 lambda=2.666667 node sequence,PASS
+B C4 lambda=2.666667 matrix residual,PASS
+B C4 lambda=2.666667 orthogonality,PASS
+B C4 lambda=2.666667 outer boundary,PASS
+B C4 lambda=2.666667 negative eigenvalue count,PASS
+B C4 lambda=2.666667 upper bound,PASS
+B C4 lambda=2.666667 interlacing,PASS
+B C4 lambda=2.833333 finite energies,PASS
+B C4 lambda=2.833333 spectral ordering,PASS
+B C4 lambda=2.833333 node sequence,PASS
+B C4 lambda=2.833333 matrix residual,PASS
+B C4 lambda=2.833333 orthogonality,PASS
+B C4 lambda=2.833333 outer boundary,PASS
+B C4 lambda=2.833333 negative eigenvalue count,PASS
+B C4 lambda=2.833333 upper bound,PASS
+B C4 lambda=2.833333 interlacing,PASS
+B C4 lambda=3 finite energies,PASS
+B C4 lambda=3 spectral ordering,PASS
+B C4 lambda=3 node sequence,PASS
+B C4 lambda=3 matrix residual,PASS
+B C4 lambda=3 orthogonality,PASS
+B C4 lambda=3 outer boundary,PASS
+B C4 lambda=3 negative eigenvalue count,PASS
+B C4 lambda=3 upper bound,PASS
+B C4 lambda=3 interlacing,PASS
+B C4 lambda=3.166667 finite energies,PASS
+B C4 lambda=3.166667 spectral ordering,PASS
+B C4 lambda=3.166667 node sequence,PASS
+B C4 lambda=3.166667 matrix residual,PASS
+B C4 lambda=3.166667 orthogonality,PASS
+B C4 lambda=3.166667 outer boundary,PASS
+B C4 lambda=3.166667 negative eigenvalue count,PASS
+B C4 lambda=3.166667 upper bound,PASS
+B C4 lambda=3.166667 interlacing,PASS
+B C4 lambda=3.333333 finite energies,PASS
+B C4 lambda=3.333333 spectral ordering,PASS
+B C4 lambda=3.333333 node sequence,PASS
+B C4 lambda=3.333333 matrix residual,PASS
+B C4 lambda=3.333333 orthogonality,PASS
+B C4 lambda=3.333333 outer boundary,PASS
+B C4 lambda=3.333333 negative eigenvalue count,PASS
+B C4 lambda=3.333333 upper bound,PASS
+B C4 lambda=3.333333 interlacing,PASS
+B C4 lambda=3.5 finite energies,PASS
+B C4 lambda=3.5 spectral ordering,PASS
+B C4 lambda=3.5 node sequence,PASS
+B C4 lambda=3.5 matrix residual,PASS
+B C4 lambda=3.5 orthogonality,PASS
+B C4 lambda=3.5 outer boundary,PASS
+B C4 lambda=3.5 negative eigenvalue count,PASS
+B C4 lambda=3.5 upper bound,PASS
+B C4 lambda=3.5 interlacing,PASS
+B C4 lambda=3.666667 finite energies,PASS
+B C4 lambda=3.666667 spectral ordering,PASS
+B C4 lambda=3.666667 node sequence,PASS
+B C4 lambda=3.666667 matrix residual,PASS
+B C4 lambda=3.666667 orthogonality,PASS
+B C4 lambda=3.666667 outer boundary,PASS
+B C4 lambda=3.666667 negative eigenvalue count,PASS
+B C4 lambda=3.666667 upper bound,PASS
+B C4 lambda=3.666667 interlacing,PASS
+B C4 lambda=3.833333 finite energies,PASS
+B C4 lambda=3.833333 spectral ordering,PASS
+B C4 lambda=3.833333 node sequence,PASS
+B C4 lambda=3.833333 matrix residual,PASS
+B C4 lambda=3.833333 orthogonality,PASS
+B C4 lambda=3.833333 outer boundary,PASS
+B C4 lambda=3.833333 negative eigenvalue count,PASS
+B C4 lambda=3.833333 upper bound,PASS
+B C4 lambda=3.833333 interlacing,PASS
+B C4 lambda=4 finite energies,PASS
+B C4 lambda=4 spectral ordering,PASS
+B C4 lambda=4 node sequence,PASS
+B C4 lambda=4 matrix residual,PASS
+B C4 lambda=4 orthogonality,PASS
+B C4 lambda=4 outer boundary,PASS
+B C4 lambda=4 negative eigenvalue count,PASS
+B C4 lambda=4 upper bound,PASS
+B C4 lambda=4 interlacing,PASS
+B C4 lambda=4.166667 finite energies,PASS
+B C4 lambda=4.166667 spectral ordering,PASS
+B C4 lambda=4.166667 node sequence,PASS
+B C4 lambda=4.166667 matrix residual,PASS
+B C4 lambda=4.166667 orthogonality,PASS
+B C4 lambda=4.166667 outer boundary,PASS
+B C4 lambda=4.166667 negative eigenvalue count,PASS
+B C4 lambda=4.166667 upper bound,PASS
+B C4 lambda=4.166667 interlacing,PASS
+B C4 lambda=4.333333 finite energies,PASS
+B C4 lambda=4.333333 spectral ordering,PASS
+B C4 lambda=4.333333 node sequence,PASS
+B C4 lambda=4.333333 matrix residual,PASS
+B C4 lambda=4.333333 orthogonality,PASS
+B C4 lambda=4.333333 outer boundary,PASS
+B C4 lambda=4.333333 negative eigenvalue count,PASS
+B C4 lambda=4.333333 upper bound,PASS
+B C4 lambda=4.333333 interlacing,PASS
+B C4 lambda=4.5 finite energies,PASS
+B C4 lambda=4.5 spectral ordering,PASS
+B C4 lambda=4.5 node sequence,PASS
+B C4 lambda=4.5 matrix residual,PASS
+B C4 lambda=4.5 orthogonality,PASS
+B C4 lambda=4.5 outer boundary,PASS
+B C4 lambda=4.5 negative eigenvalue count,PASS
+B C4 lambda=4.5 upper bound,PASS
+B C4 lambda=4.5 interlacing,PASS
+B C4 lambda=4.666667 finite energies,PASS
+B C4 lambda=4.666667 spectral ordering,PASS
+B C4 lambda=4.666667 node sequence,PASS
+B C4 lambda=4.666667 matrix residual,PASS
+B C4 lambda=4.666667 orthogonality,PASS
+B C4 lambda=4.666667 outer boundary,PASS
+B C4 lambda=4.666667 negative eigenvalue count,PASS
+B C4 lambda=4.666667 upper bound,PASS
+B C4 lambda=4.666667 interlacing,PASS
+B C4 lambda=4.833333 finite energies,PASS
+B C4 lambda=4.833333 spectral ordering,PASS
+B C4 lambda=4.833333 node sequence,PASS
+B C4 lambda=4.833333 matrix residual,PASS
+B C4 lambda=4.833333 orthogonality,PASS
+B C4 lambda=4.833333 outer boundary,PASS
+B C4 lambda=4.833333 negative eigenvalue count,PASS
+B C4 lambda=4.833333 upper bound,PASS
+B C4 lambda=4.833333 interlacing,PASS
+B C4 lambda=5 finite energies,PASS
+B C4 lambda=5 spectral ordering,PASS
+B C4 lambda=5 node sequence,PASS
+B C4 lambda=5 matrix residual,PASS
+B C4 lambda=5 orthogonality,PASS
+B C4 lambda=5 outer boundary,PASS
+B C4 lambda=5 negative eigenvalue count,PASS
+B C4 lambda=5 upper bound,PASS
+B C4 lambda=5 interlacing,PASS
+B C4 lambda=10 finite energies,PASS
+B C4 lambda=10 spectral ordering,PASS
+B C4 lambda=10 node sequence,PASS
+B C4 lambda=10 matrix residual,PASS
+B C4 lambda=10 orthogonality,PASS
+B C4 lambda=10 outer boundary,PASS
+B C4 lambda=10 negative eigenvalue count,PASS
+B C4 lambda=10 upper bound,PASS
+B C4 lambda=10 interlacing,PASS
+B C4 lambda=20 finite energies,PASS
+B C4 lambda=20 spectral ordering,PASS
+B C4 lambda=20 node sequence,PASS
+B C4 lambda=20 matrix residual,PASS
+B C4 lambda=20 orthogonality,PASS
+B C4 lambda=20 outer boundary,PASS
+B C4 lambda=20 negative eigenvalue count,PASS
+B C4 lambda=20 upper bound,PASS
+B C4 lambda=20 interlacing,PASS
+B C4 lambda=50 finite energies,PASS
+B C4 lambda=50 spectral ordering,PASS
+B C4 lambda=50 node sequence,PASS
+B C4 lambda=50 matrix residual,PASS
+B C4 lambda=50 orthogonality,PASS
+B C4 lambda=50 outer boundary,PASS
+B C4 lambda=50 negative eigenvalue count,PASS
+B C4 lambda=50 upper bound,PASS
+B C4 lambda=50 interlacing,PASS
+B C4 lambda=100 finite energies,PASS
+B C4 lambda=100 spectral ordering,PASS
+B C4 lambda=100 node sequence,PASS
+B C4 lambda=100 matrix residual,PASS
+B C4 lambda=100 orthogonality,PASS
+B C4 lambda=100 outer boundary,PASS
+B C4 lambda=100 negative eigenvalue count,PASS
+B C4 lambda=100 upper bound,PASS
+B C4 lambda=100 interlacing,PASS
+B C4 lambda=1000 finite energies,PASS
+B C4 lambda=1000 spectral ordering,PASS
+B C4 lambda=1000 node sequence,PASS
+B C4 lambda=1000 matrix residual,PASS
+B C4 lambda=1000 orthogonality,PASS
+B C4 lambda=1000 outer boundary,PASS
+B C4 lambda=1000 negative eigenvalue count,PASS
+B C4 lambda=1000 upper bound,PASS
+B C4 lambda=1000 interlacing,PASS
+C4 Robin monotonicity,PASS
+C4 Dirichlet limit approach,PASS
+C1 critical parameter convergence,PASS
+C C1 factor=0.9 finite energies,PASS
+C C1 factor=0.9 spectral ordering,PASS
+C C1 factor=0.9 node sequence,PASS
+C C1 factor=0.9 matrix residual,PASS
+C C1 factor=0.9 orthogonality,PASS
+C C1 factor=0.9 outer boundary,PASS
+C C1 factor=0.9 negative eigenvalue count,PASS
+C1 factor=0.9 sign transition,PASS
+C1 factor=0.9 excited positivity,PASS
+C C1 factor=0.99 finite energies,PASS
+C C1 factor=0.99 spectral ordering,PASS
+C C1 factor=0.99 node sequence,PASS
+C C1 factor=0.99 matrix residual,PASS
+C C1 factor=0.99 orthogonality,PASS
+C C1 factor=0.99 outer boundary,PASS
+C C1 factor=0.99 negative eigenvalue count,PASS
+C1 factor=0.99 sign transition,PASS
+C1 factor=0.99 excited positivity,PASS
+C C1 factor=1.0 finite energies,PASS
+C C1 factor=1.0 spectral ordering,PASS
+C C1 factor=1.0 node sequence,PASS
+C C1 factor=1.0 matrix residual,PASS
+C C1 factor=1.0 orthogonality,PASS
+C C1 factor=1.0 outer boundary,PASS
+C C1 factor=1.0 negative eigenvalue count,PASS
+C1 factor=1.0 sign transition,PASS
+C1 factor=1.0 excited positivity,PASS
+C C1 factor=1.01 finite energies,PASS
+C C1 factor=1.01 spectral ordering,PASS
+C C1 factor=1.01 node sequence,PASS
+C C1 factor=1.01 matrix residual,PASS
+C C1 factor=1.01 orthogonality,PASS
+C C1 factor=1.01 outer boundary,PASS
+C C1 factor=1.01 negative eigenvalue count,PASS
+C1 factor=1.01 sign transition,PASS
+C1 factor=1.01 excited positivity,PASS
+C C1 factor=1.1 finite energies,PASS
+C C1 factor=1.1 spectral ordering,PASS
+C C1 factor=1.1 node sequence,PASS
+C C1 factor=1.1 matrix residual,PASS
+C C1 factor=1.1 orthogonality,PASS
+C C1 factor=1.1 outer boundary,PASS
+C C1 factor=1.1 negative eigenvalue count,PASS
+C1 factor=1.1 sign transition,PASS
+C1 factor=1.1 excited positivity,PASS
+C C1 factor=1.5 finite energies,PASS
+C C1 factor=1.5 spectral ordering,PASS
+C C1 factor=1.5 node sequence,PASS
+C C1 factor=1.5 matrix residual,PASS
+C C1 factor=1.5 orthogonality,PASS
+C C1 factor=1.5 outer boundary,PASS
+C C1 factor=1.5 negative eigenvalue count,PASS
+C1 factor=1.5 sign transition,PASS
+C1 factor=1.5 excited positivity,PASS
+C2 critical parameter convergence,PASS
+C C2 factor=0.9 finite energies,PASS
+C C2 factor=0.9 spectral ordering,PASS
+C C2 factor=0.9 node sequence,PASS
+C C2 factor=0.9 matrix residual,PASS
+C C2 factor=0.9 orthogonality,PASS
+C C2 factor=0.9 outer boundary,PASS
+C C2 factor=0.9 negative eigenvalue count,PASS
+C2 factor=0.9 sign transition,PASS
+C2 factor=0.9 excited positivity,PASS
+C C2 factor=0.99 finite energies,PASS
+C C2 factor=0.99 spectral ordering,PASS
+C C2 factor=0.99 node sequence,PASS
+C C2 factor=0.99 matrix residual,PASS
+C C2 factor=0.99 orthogonality,PASS
+C C2 factor=0.99 outer boundary,PASS
+C C2 factor=0.99 negative eigenvalue count,PASS
+C2 factor=0.99 sign transition,PASS
+C2 factor=0.99 excited positivity,PASS
+C C2 factor=1.0 finite energies,PASS
+C C2 factor=1.0 spectral ordering,PASS
+C C2 factor=1.0 node sequence,PASS
+C C2 factor=1.0 matrix residual,PASS
+C C2 factor=1.0 orthogonality,PASS
+C C2 factor=1.0 outer boundary,PASS
+C C2 factor=1.0 negative eigenvalue count,PASS
+C2 factor=1.0 sign transition,PASS
+C2 factor=1.0 excited positivity,PASS
+C C2 factor=1.01 finite energies,PASS
+C C2 factor=1.01 spectral ordering,PASS
+C C2 factor=1.01 node sequence,PASS
+C C2 factor=1.01 matrix residual,PASS
+C C2 factor=1.01 orthogonality,PASS
+C C2 factor=1.01 outer boundary,PASS
+C C2 factor=1.01 negative eigenvalue count,PASS
+C2 factor=1.01 sign transition,PASS
+C2 factor=1.01 excited positivity,PASS
+C C2 factor=1.1 finite energies,PASS
+C C2 factor=1.1 spectral ordering,PASS
+C C2 factor=1.1 node sequence,PASS
+C C2 factor=1.1 matrix residual,PASS
+C C2 factor=1.1 orthogonality,PASS
+C C2 factor=1.1 outer boundary,PASS
+C C2 factor=1.1 negative eigenvalue count,PASS
+C2 factor=1.1 sign transition,PASS
+C2 factor=1.1 excited positivity,PASS
+C C2 factor=1.5 finite energies,PASS
+C C2 factor=1.5 spectral ordering,PASS
+C C2 factor=1.5 node sequence,PASS
+C C2 factor=1.5 matrix residual,PASS
+C C2 factor=1.5 orthogonality,PASS
+C C2 factor=1.5 outer boundary,PASS
+C C2 factor=1.5 negative eigenvalue count,PASS
+C2 factor=1.5 sign transition,PASS
+C2 factor=1.5 excited positivity,PASS
+C3 critical parameter convergence,PASS
+C C3 factor=0.9 finite energies,PASS
+C C3 factor=0.9 spectral ordering,PASS
+C C3 factor=0.9 node sequence,PASS
+C C3 factor=0.9 matrix residual,PASS
+C C3 factor=0.9 orthogonality,PASS
+C C3 factor=0.9 outer boundary,PASS
+C C3 factor=0.9 negative eigenvalue count,PASS
+C3 factor=0.9 sign transition,PASS
+C3 factor=0.9 excited positivity,PASS
+C C3 factor=0.99 finite energies,PASS
+C C3 factor=0.99 spectral ordering,PASS
+C C3 factor=0.99 node sequence,PASS
+C C3 factor=0.99 matrix residual,PASS
+C C3 factor=0.99 orthogonality,PASS
+C C3 factor=0.99 outer boundary,PASS
+C C3 factor=0.99 negative eigenvalue count,PASS
+C3 factor=0.99 sign transition,PASS
+C3 factor=0.99 excited positivity,PASS
+C C3 factor=1.0 finite energies,PASS
+C C3 factor=1.0 spectral ordering,PASS
+C C3 factor=1.0 node sequence,PASS
+C C3 factor=1.0 matrix residual,PASS
+C C3 factor=1.0 orthogonality,PASS
+C C3 factor=1.0 outer boundary,PASS
+C C3 factor=1.0 negative eigenvalue count,PASS
+C3 factor=1.0 sign transition,PASS
+C3 factor=1.0 excited positivity,PASS
+C C3 factor=1.01 finite energies,PASS
+C C3 factor=1.01 spectral ordering,PASS
+C C3 factor=1.01 node sequence,PASS
+C C3 factor=1.01 matrix residual,PASS
+C C3 factor=1.01 orthogonality,PASS
+C C3 factor=1.01 outer boundary,PASS
+C C3 factor=1.01 negative eigenvalue count,PASS
+C3 factor=1.01 sign transition,PASS
+C3 factor=1.01 excited positivity,PASS
+C C3 factor=1.1 finite energies,PASS
+C C3 factor=1.1 spectral ordering,PASS
+C C3 factor=1.1 node sequence,PASS
+C C3 factor=1.1 matrix residual,PASS
+C C3 factor=1.1 orthogonality,PASS
+C C3 factor=1.1 outer boundary,PASS
+C C3 factor=1.1 negative eigenvalue count,PASS
+C3 factor=1.1 sign transition,PASS
+C3 factor=1.1 excited positivity,PASS
+C C3 factor=1.5 finite energies,PASS
+C C3 factor=1.5 spectral ordering,PASS
+C C3 factor=1.5 node sequence,PASS
+C C3 factor=1.5 matrix residual,PASS
+C C3 factor=1.5 orthogonality,PASS
+C C3 factor=1.5 outer boundary,PASS
+C C3 factor=1.5 negative eigenvalue count,PASS
+C3 factor=1.5 sign transition,PASS
+C3 factor=1.5 excited positivity,PASS
+C4 critical parameter convergence,PASS
+C C4 factor=0.9 finite energies,PASS
+C C4 factor=0.9 spectral ordering,PASS
+C C4 factor=0.9 node sequence,PASS
+C C4 factor=0.9 matrix residual,PASS
+C C4 factor=0.9 orthogonality,PASS
+C C4 factor=0.9 outer boundary,PASS
+C C4 factor=0.9 negative eigenvalue count,PASS
+C4 factor=0.9 sign transition,PASS
+C4 factor=0.9 excited positivity,PASS
+C C4 factor=0.99 finite energies,PASS
+C C4 factor=0.99 spectral ordering,PASS
+C C4 factor=0.99 node sequence,PASS
+C C4 factor=0.99 matrix residual,PASS
+C C4 factor=0.99 orthogonality,PASS
+C C4 factor=0.99 outer boundary,PASS
+C C4 factor=0.99 negative eigenvalue count,PASS
+C4 factor=0.99 sign transition,PASS
+C4 factor=0.99 excited positivity,PASS
+C C4 factor=1.0 finite energies,PASS
+C C4 factor=1.0 spectral ordering,PASS
+C C4 factor=1.0 node sequence,PASS
+C C4 factor=1.0 matrix residual,PASS
+C C4 factor=1.0 orthogonality,PASS
+C C4 factor=1.0 outer boundary,PASS
+C C4 factor=1.0 negative eigenvalue count,PASS
+C4 factor=1.0 sign transition,PASS
+C4 factor=1.0 excited positivity,PASS
+C C4 factor=1.01 finite energies,PASS
+C C4 factor=1.01 spectral ordering,PASS
+C C4 factor=1.01 node sequence,PASS
+C C4 factor=1.01 matrix residual,PASS
+C C4 factor=1.01 orthogonality,PASS
+C C4 factor=1.01 outer boundary,PASS
+C C4 factor=1.01 negative eigenvalue count,PASS
+C4 factor=1.01 sign transition,PASS
+C4 factor=1.01 excited positivity,PASS
+C C4 factor=1.1 finite energies,PASS
+C C4 factor=1.1 spectral ordering,PASS
+C C4 factor=1.1 node sequence,PASS
+C C4 factor=1.1 matrix residual,PASS
+C C4 factor=1.1 orthogonality,PASS
+C C4 factor=1.1 outer boundary,PASS
+C C4 factor=1.1 negative eigenvalue count,PASS
+C4 factor=1.1 sign transition,PASS
+C4 factor=1.1 excited positivity,PASS
+C C4 factor=1.5 finite energies,PASS
+C C4 factor=1.5 spectral ordering,PASS
+C C4 factor=1.5 node sequence,PASS
+C C4 factor=1.5 matrix residual,PASS
+C C4 factor=1.5 orthogonality,PASS
+C C4 factor=1.5 outer boundary,PASS
+C C4 factor=1.5 negative eigenvalue count,PASS
+C4 factor=1.5 sign transition,PASS
+C4 factor=1.5 excited positivity,PASS
+HF C1 lam=-0.922717 nr=0,PASS
+HF stability C1 lam=-0.922717 nr=0,PASS
+HF positivity C1 lam=-0.922717 nr=0,PASS
+HF C1 lam=-0.922717 nr=1,PASS
+HF stability C1 lam=-0.922717 nr=1,PASS
+HF positivity C1 lam=-0.922717 nr=1,PASS
+HF C1 lam=-0.922717 nr=2,PASS
+HF stability C1 lam=-0.922717 nr=2,PASS
+HF positivity C1 lam=-0.922717 nr=2,PASS
+HF C1 lam=-0.922717 nr=3,PASS
+HF stability C1 lam=-0.922717 nr=3,PASS
+HF positivity C1 lam=-0.922717 nr=3,PASS
+HF C1 lam=-0.922717 nr=4,PASS
+HF stability C1 lam=-0.922717 nr=4,PASS
+HF positivity C1 lam=-0.922717 nr=4,PASS
+HF C1 lam=-0.384465 nr=0,PASS
+HF stability C1 lam=-0.384465 nr=0,PASS
+HF positivity C1 lam=-0.384465 nr=0,PASS
+HF C1 lam=-0.384465 nr=1,PASS
+HF stability C1 lam=-0.384465 nr=1,PASS
+HF positivity C1 lam=-0.384465 nr=1,PASS
+HF C1 lam=-0.384465 nr=2,PASS
+HF stability C1 lam=-0.384465 nr=2,PASS
+HF positivity C1 lam=-0.384465 nr=2,PASS
+HF C1 lam=-0.384465 nr=3,PASS
+HF stability C1 lam=-0.384465 nr=3,PASS
+HF positivity C1 lam=-0.384465 nr=3,PASS
+HF C1 lam=-0.384465 nr=4,PASS
+HF stability C1 lam=-0.384465 nr=4,PASS
+HF positivity C1 lam=-0.384465 nr=4,PASS
+HF C1 lam=0 nr=0,PASS
+HF stability C1 lam=0 nr=0,PASS
+HF positivity C1 lam=0 nr=0,PASS
+HF C1 lam=0 nr=1,PASS
+HF stability C1 lam=0 nr=1,PASS
+HF positivity C1 lam=0 nr=1,PASS
+HF C1 lam=0 nr=2,PASS
+HF stability C1 lam=0 nr=2,PASS
+HF positivity C1 lam=0 nr=2,PASS
+HF C1 lam=0 nr=3,PASS
+HF stability C1 lam=0 nr=3,PASS
+HF positivity C1 lam=0 nr=3,PASS
+HF C1 lam=0 nr=4,PASS
+HF stability C1 lam=0 nr=4,PASS
+HF positivity C1 lam=0 nr=4,PASS
+HF C1 lam=1 nr=0,PASS
+HF stability C1 lam=1 nr=0,PASS
+HF positivity C1 lam=1 nr=0,PASS
+HF C1 lam=1 nr=1,PASS
+HF stability C1 lam=1 nr=1,PASS
+HF positivity C1 lam=1 nr=1,PASS
+HF C1 lam=1 nr=2,PASS
+HF stability C1 lam=1 nr=2,PASS
+HF positivity C1 lam=1 nr=2,PASS
+HF C1 lam=1 nr=3,PASS
+HF stability C1 lam=1 nr=3,PASS
+HF positivity C1 lam=1 nr=3,PASS
+HF C1 lam=1 nr=4,PASS
+HF stability C1 lam=1 nr=4,PASS
+HF positivity C1 lam=1 nr=4,PASS
+HF C1 lam=5 nr=0,PASS
+HF stability C1 lam=5 nr=0,PASS
+HF positivity C1 lam=5 nr=0,PASS
+HF C1 lam=5 nr=1,PASS
+HF stability C1 lam=5 nr=1,PASS
+HF positivity C1 lam=5 nr=1,PASS
+HF C1 lam=5 nr=2,PASS
+HF stability C1 lam=5 nr=2,PASS
+HF positivity C1 lam=5 nr=2,PASS
+HF C1 lam=5 nr=3,PASS
+HF stability C1 lam=5 nr=3,PASS
+HF positivity C1 lam=5 nr=3,PASS
+HF C1 lam=5 nr=4,PASS
+HF stability C1 lam=5 nr=4,PASS
+HF positivity C1 lam=5 nr=4,PASS
+HF C2 lam=-0.78283 nr=0,PASS
+HF stability C2 lam=-0.78283 nr=0,PASS
+HF positivity C2 lam=-0.78283 nr=0,PASS
+HF C2 lam=-0.78283 nr=1,PASS
+HF stability C2 lam=-0.78283 nr=1,PASS
+HF positivity C2 lam=-0.78283 nr=1,PASS
+HF C2 lam=-0.78283 nr=2,PASS
+HF stability C2 lam=-0.78283 nr=2,PASS
+HF positivity C2 lam=-0.78283 nr=2,PASS
+HF C2 lam=-0.78283 nr=3,PASS
+HF stability C2 lam=-0.78283 nr=3,PASS
+HF positivity C2 lam=-0.78283 nr=3,PASS
+HF C2 lam=-0.78283 nr=4,PASS
+HF stability C2 lam=-0.78283 nr=4,PASS
+HF positivity C2 lam=-0.78283 nr=4,PASS
+HF C2 lam=-0.326179 nr=0,PASS
+HF stability C2 lam=-0.326179 nr=0,PASS
+HF positivity C2 lam=-0.326179 nr=0,PASS
+HF C2 lam=-0.326179 nr=1,PASS
+HF stability C2 lam=-0.326179 nr=1,PASS
+HF positivity C2 lam=-0.326179 nr=1,PASS
+HF C2 lam=-0.326179 nr=2,PASS
+HF stability C2 lam=-0.326179 nr=2,PASS
+HF positivity C2 lam=-0.326179 nr=2,PASS
+HF C2 lam=-0.326179 nr=3,PASS
+HF stability C2 lam=-0.326179 nr=3,PASS
+HF positivity C2 lam=-0.326179 nr=3,PASS
+HF C2 lam=-0.326179 nr=4,PASS
+HF stability C2 lam=-0.326179 nr=4,PASS
+HF positivity C2 lam=-0.326179 nr=4,PASS
+HF C2 lam=0 nr=0,PASS
+HF stability C2 lam=0 nr=0,PASS
+HF positivity C2 lam=0 nr=0,PASS
+HF C2 lam=0 nr=1,PASS
+HF stability C2 lam=0 nr=1,PASS
+HF positivity C2 lam=0 nr=1,PASS
+HF C2 lam=0 nr=2,PASS
+HF stability C2 lam=0 nr=2,PASS
+HF positivity C2 lam=0 nr=2,PASS
+HF C2 lam=0 nr=3,PASS
+HF stability C2 lam=0 nr=3,PASS
+HF positivity C2 lam=0 nr=3,PASS
+HF C2 lam=0 nr=4,PASS
+HF stability C2 lam=0 nr=4,PASS
+HF positivity C2 lam=0 nr=4,PASS
+HF C2 lam=1 nr=0,PASS
+HF stability C2 lam=1 nr=0,PASS
+HF positivity C2 lam=1 nr=0,PASS
+HF C2 lam=1 nr=1,PASS
+HF stability C2 lam=1 nr=1,PASS
+HF positivity C2 lam=1 nr=1,PASS
+HF C2 lam=1 nr=2,PASS
+HF stability C2 lam=1 nr=2,PASS
+HF positivity C2 lam=1 nr=2,PASS
+HF C2 lam=1 nr=3,PASS
+HF stability C2 lam=1 nr=3,PASS
+HF positivity C2 lam=1 nr=3,PASS
+HF C2 lam=1 nr=4,PASS
+HF stability C2 lam=1 nr=4,PASS
+HF positivity C2 lam=1 nr=4,PASS
+HF C2 lam=5 nr=0,PASS
+HF stability C2 lam=5 nr=0,PASS
+HF positivity C2 lam=5 nr=0,PASS
+HF C2 lam=5 nr=1,PASS
+HF stability C2 lam=5 nr=1,PASS
+HF positivity C2 lam=5 nr=1,PASS
+HF C2 lam=5 nr=2,PASS
+HF stability C2 lam=5 nr=2,PASS
+HF positivity C2 lam=5 nr=2,PASS
+HF C2 lam=5 nr=3,PASS
+HF stability C2 lam=5 nr=3,PASS
+HF positivity C2 lam=5 nr=3,PASS
+HF C2 lam=5 nr=4,PASS
+HF stability C2 lam=5 nr=4,PASS
+HF positivity C2 lam=5 nr=4,PASS
+HF C3 lam=-0.901414 nr=0,PASS
+HF stability C3 lam=-0.901414 nr=0,PASS
+HF positivity C3 lam=-0.901414 nr=0,PASS
+HF C3 lam=-0.901414 nr=1,PASS
+HF stability C3 lam=-0.901414 nr=1,PASS
+HF positivity C3 lam=-0.901414 nr=1,PASS
+HF C3 lam=-0.901414 nr=2,PASS
+HF stability C3 lam=-0.901414 nr=2,PASS
+HF positivity C3 lam=-0.901414 nr=2,PASS
+HF C3 lam=-0.901414 nr=3,PASS
+HF stability C3 lam=-0.901414 nr=3,PASS
+HF positivity C3 lam=-0.901414 nr=3,PASS
+HF C3 lam=-0.901414 nr=4,PASS
+HF stability C3 lam=-0.901414 nr=4,PASS
+HF positivity C3 lam=-0.901414 nr=4,PASS
+HF C3 lam=-0.375589 nr=0,PASS
+HF stability C3 lam=-0.375589 nr=0,PASS
+HF positivity C3 lam=-0.375589 nr=0,PASS
+HF C3 lam=-0.375589 nr=1,PASS
+HF stability C3 lam=-0.375589 nr=1,PASS
+HF positivity C3 lam=-0.375589 nr=1,PASS
+HF C3 lam=-0.375589 nr=2,PASS
+HF stability C3 lam=-0.375589 nr=2,PASS
+HF positivity C3 lam=-0.375589 nr=2,PASS
+HF C3 lam=-0.375589 nr=3,PASS
+HF stability C3 lam=-0.375589 nr=3,PASS
+HF positivity C3 lam=-0.375589 nr=3,PASS
+HF C3 lam=-0.375589 nr=4,PASS
+HF stability C3 lam=-0.375589 nr=4,PASS
+HF positivity C3 lam=-0.375589 nr=4,PASS
+HF C3 lam=0 nr=0,PASS
+HF stability C3 lam=0 nr=0,PASS
+HF positivity C3 lam=0 nr=0,PASS
+HF C3 lam=0 nr=1,PASS
+HF stability C3 lam=0 nr=1,PASS
+HF positivity C3 lam=0 nr=1,PASS
+HF C3 lam=0 nr=2,PASS
+HF stability C3 lam=0 nr=2,PASS
+HF positivity C3 lam=0 nr=2,PASS
+HF C3 lam=0 nr=3,PASS
+HF stability C3 lam=0 nr=3,PASS
+HF positivity C3 lam=0 nr=3,PASS
+HF C3 lam=0 nr=4,PASS
+HF stability C3 lam=0 nr=4,PASS
+HF positivity C3 lam=0 nr=4,PASS
+HF C3 lam=1 nr=0,PASS
+HF stability C3 lam=1 nr=0,PASS
+HF positivity C3 lam=1 nr=0,PASS
+HF C3 lam=1 nr=1,PASS
+HF stability C3 lam=1 nr=1,PASS
+HF positivity C3 lam=1 nr=1,PASS
+HF C3 lam=1 nr=2,PASS
+HF stability C3 lam=1 nr=2,PASS
+HF positivity C3 lam=1 nr=2,PASS
+HF C3 lam=1 nr=3,PASS
+HF stability C3 lam=1 nr=3,PASS
+HF positivity C3 lam=1 nr=3,PASS
+HF C3 lam=1 nr=4,PASS
+HF stability C3 lam=1 nr=4,PASS
+HF positivity C3 lam=1 nr=4,PASS
+HF C3 lam=5 nr=0,PASS
+HF stability C3 lam=5 nr=0,PASS
+HF positivity C3 lam=5 nr=0,PASS
+HF C3 lam=5 nr=1,PASS
+HF stability C3 lam=5 nr=1,PASS
+HF positivity C3 lam=5 nr=1,PASS
+HF C3 lam=5 nr=2,PASS
+HF stability C3 lam=5 nr=2,PASS
+HF positivity C3 lam=5 nr=2,PASS
+HF C3 lam=5 nr=3,PASS
+HF stability C3 lam=5 nr=3,PASS
+HF positivity C3 lam=5 nr=3,PASS
+HF C3 lam=5 nr=4,PASS
+HF stability C3 lam=5 nr=4,PASS
+HF positivity C3 lam=5 nr=4,PASS
+HF C4 lam=-2.41969 nr=0,PASS
+HF stability C4 lam=-2.41969 nr=0,PASS
+HF positivity C4 lam=-2.41969 nr=0,PASS
+HF C4 lam=-2.41969 nr=1,PASS
+HF stability C4 lam=-2.41969 nr=1,PASS
+HF positivity C4 lam=-2.41969 nr=1,PASS
+HF C4 lam=-2.41969 nr=2,PASS
+HF stability C4 lam=-2.41969 nr=2,PASS
+HF positivity C4 lam=-2.41969 nr=2,PASS
+HF C4 lam=-2.41969 nr=3,PASS
+HF stability C4 lam=-2.41969 nr=3,PASS
+HF positivity C4 lam=-2.41969 nr=3,PASS
+HF C4 lam=-2.41969 nr=4,PASS
+HF stability C4 lam=-2.41969 nr=4,PASS
+HF positivity C4 lam=-2.41969 nr=4,PASS
+HF C4 lam=-1.00821 nr=0,PASS
+HF stability C4 lam=-1.00821 nr=0,PASS
+HF positivity C4 lam=-1.00821 nr=0,PASS
+HF C4 lam=-1.00821 nr=1,PASS
+HF stability C4 lam=-1.00821 nr=1,PASS
+HF positivity C4 lam=-1.00821 nr=1,PASS
+HF C4 lam=-1.00821 nr=2,PASS
+HF stability C4 lam=-1.00821 nr=2,PASS
+HF positivity C4 lam=-1.00821 nr=2,PASS
+HF C4 lam=-1.00821 nr=3,PASS
+HF stability C4 lam=-1.00821 nr=3,PASS
+HF positivity C4 lam=-1.00821 nr=3,PASS
+HF C4 lam=-1.00821 nr=4,PASS
+HF stability C4 lam=-1.00821 nr=4,PASS
+HF positivity C4 lam=-1.00821 nr=4,PASS
+HF C4 lam=0 nr=0,PASS
+HF stability C4 lam=0 nr=0,PASS
+HF positivity C4 lam=0 nr=0,PASS
+HF C4 lam=0 nr=1,PASS
+HF stability C4 lam=0 nr=1,PASS
+HF positivity C4 lam=0 nr=1,PASS
+HF C4 lam=0 nr=2,PASS
+HF stability C4 lam=0 nr=2,PASS
+HF positivity C4 lam=0 nr=2,PASS
+HF C4 lam=0 nr=3,PASS
+HF stability C4 lam=0 nr=3,PASS
+HF positivity C4 lam=0 nr=3,PASS
+HF C4 lam=0 nr=4,PASS
+HF stability C4 lam=0 nr=4,PASS
+HF positivity C4 lam=0 nr=4,PASS
+HF C4 lam=1 nr=0,PASS
+HF stability C4 lam=1 nr=0,PASS
+HF positivity C4 lam=1 nr=0,PASS
+HF C4 lam=1 nr=1,PASS
+HF stability C4 lam=1 nr=1,PASS
+HF positivity C4 lam=1 nr=1,PASS
+HF C4 lam=1 nr=2,PASS
+HF stability C4 lam=1 nr=2,PASS
+HF positivity C4 lam=1 nr=2,PASS
+HF C4 lam=1 nr=3,PASS
+HF stability C4 lam=1 nr=3,PASS
+HF positivity C4 lam=1 nr=3,PASS
+HF C4 lam=1 nr=4,PASS
+HF stability C4 lam=1 nr=4,PASS
+HF positivity C4 lam=1 nr=4,PASS
+HF C4 lam=5 nr=0,PASS
+HF stability C4 lam=5 nr=0,PASS
+HF positivity C4 lam=5 nr=0,PASS
+HF C4 lam=5 nr=1,PASS
+HF stability C4 lam=5 nr=1,PASS
+HF positivity C4 lam=5 nr=1,PASS
+HF C4 lam=5 nr=2,PASS
+HF stability C4 lam=5 nr=2,PASS
+HF positivity C4 lam=5 nr=2,PASS
+HF C4 lam=5 nr=3,PASS
+HF stability C4 lam=5 nr=3,PASS
+HF positivity C4 lam=5 nr=3,PASS
+HF C4 lam=5 nr=4,PASS
+HF stability C4 lam=5 nr=4,PASS
+HF positivity C4 lam=5 nr=4,PASS
+E C1 N=600 finite energies,PASS
+E C1 N=600 spectral ordering,PASS
+E C1 N=600 node sequence,PASS
+E C1 N=600 matrix residual,PASS
+E C1 N=600 orthogonality,PASS
+E C1 N=600 outer boundary,PASS
+E C1 N=600 negative eigenvalue count,PASS
+E C1 N=1200 finite energies,PASS
+E C1 N=1200 spectral ordering,PASS
+E C1 N=1200 node sequence,PASS
+E C1 N=1200 matrix residual,PASS
+E C1 N=1200 orthogonality,PASS
+E C1 N=1200 outer boundary,PASS
+E C1 N=1200 negative eigenvalue count,PASS
+E C1 N=2400 finite energies,PASS
+E C1 N=2400 spectral ordering,PASS
+E C1 N=2400 node sequence,PASS
+E C1 N=2400 matrix residual,PASS
+E C1 N=2400 orthogonality,PASS
+E C1 N=2400 outer boundary,PASS
+E C1 N=2400 negative eigenvalue count,PASS
+E C1 N=4800 finite energies,PASS
+E C1 N=4800 spectral ordering,PASS
+E C1 N=4800 node sequence,PASS
+E C1 N=4800 matrix residual,PASS
+E C1 N=4800 orthogonality,PASS
+E C1 N=4800 outer boundary,PASS
+E C1 N=4800 negative eigenvalue count,PASS
+E C1 N=9600 finite energies,PASS
+E C1 N=9600 spectral ordering,PASS
+E C1 N=9600 node sequence,PASS
+E C1 N=9600 matrix residual,PASS
+E C1 N=9600 orthogonality,PASS
+E C1 N=9600 outer boundary,PASS
+E C1 N=9600 negative eigenvalue count,PASS
+E C1 nr=0 mesh error,PASS
+E C1 nr=0 domain error,PASS
+E C1 nr=0 convergence order,PASS
+E C1 nr=0 variational ordering,PASS
+E C1 nr=1 mesh error,PASS
+E C1 nr=1 domain error,PASS
+E C1 nr=1 convergence order,PASS
+E C1 nr=1 variational ordering,PASS
+E C1 nr=2 mesh error,PASS
+E C1 nr=2 domain error,PASS
+E C1 nr=2 convergence order,PASS
+E C1 nr=2 variational ordering,PASS
+E C1 nr=3 mesh error,PASS
+E C1 nr=3 domain error,PASS
+E C1 nr=3 convergence order,PASS
+E C1 nr=3 variational ordering,PASS
+E C1 nr=4 mesh error,PASS
+E C1 nr=4 domain error,PASS
+E C1 nr=4 convergence order,PASS
+E C1 nr=4 variational ordering,PASS
+E C2 N=600 finite energies,PASS
+E C2 N=600 spectral ordering,PASS
+E C2 N=600 node sequence,PASS
+E C2 N=600 matrix residual,PASS
+E C2 N=600 orthogonality,PASS
+E C2 N=600 outer boundary,PASS
+E C2 N=600 negative eigenvalue count,PASS
+E C2 N=1200 finite energies,PASS
+E C2 N=1200 spectral ordering,PASS
+E C2 N=1200 node sequence,PASS
+E C2 N=1200 matrix residual,PASS
+E C2 N=1200 orthogonality,PASS
+E C2 N=1200 outer boundary,PASS
+E C2 N=1200 negative eigenvalue count,PASS
+E C2 N=2400 finite energies,PASS
+E C2 N=2400 spectral ordering,PASS
+E C2 N=2400 node sequence,PASS
+E C2 N=2400 matrix residual,PASS
+E C2 N=2400 orthogonality,PASS
+E C2 N=2400 outer boundary,PASS
+E C2 N=2400 negative eigenvalue count,PASS
+E C2 N=4800 finite energies,PASS
+E C2 N=4800 spectral ordering,PASS
+E C2 N=4800 node sequence,PASS
+E C2 N=4800 matrix residual,PASS
+E C2 N=4800 orthogonality,PASS
+E C2 N=4800 outer boundary,PASS
+E C2 N=4800 negative eigenvalue count,PASS
+E C2 N=9600 finite energies,PASS
+E C2 N=9600 spectral ordering,PASS
+E C2 N=9600 node sequence,PASS
+E C2 N=9600 matrix residual,PASS
+E C2 N=9600 orthogonality,PASS
+E C2 N=9600 outer boundary,PASS
+E C2 N=9600 negative eigenvalue count,PASS
+E C2 nr=0 mesh error,PASS
+E C2 nr=0 domain error,PASS
+E C2 nr=0 convergence order,PASS
+E C2 nr=0 variational ordering,PASS
+E C2 nr=1 mesh error,PASS
+E C2 nr=1 domain error,PASS
+E C2 nr=1 convergence order,PASS
+E C2 nr=1 variational ordering,PASS
+E C2 nr=2 mesh error,PASS
+E C2 nr=2 domain error,PASS
+E C2 nr=2 convergence order,PASS
+E C2 nr=2 variational ordering,PASS
+E C2 nr=3 mesh error,PASS
+E C2 nr=3 domain error,PASS
+E C2 nr=3 convergence order,PASS
+E C2 nr=3 variational ordering,PASS
+E C2 nr=4 mesh error,PASS
+E C2 nr=4 domain error,PASS
+E C2 nr=4 convergence order,PASS
+E C2 nr=4 variational ordering,PASS
+E C3 N=600 finite energies,PASS
+E C3 N=600 spectral ordering,PASS
+E C3 N=600 node sequence,PASS
+E C3 N=600 matrix residual,PASS
+E C3 N=600 orthogonality,PASS
+E C3 N=600 outer boundary,PASS
+E C3 N=600 negative eigenvalue count,PASS
+E C3 N=1200 finite energies,PASS
+E C3 N=1200 spectral ordering,PASS
+E C3 N=1200 node sequence,PASS
+E C3 N=1200 matrix residual,PASS
+E C3 N=1200 orthogonality,PASS
+E C3 N=1200 outer boundary,PASS
+E C3 N=1200 negative eigenvalue count,PASS
+E C3 N=2400 finite energies,PASS
+E C3 N=2400 spectral ordering,PASS
+E C3 N=2400 node sequence,PASS
+E C3 N=2400 matrix residual,PASS
+E C3 N=2400 orthogonality,PASS
+E C3 N=2400 outer boundary,PASS
+E C3 N=2400 negative eigenvalue count,PASS
+E C3 N=4800 finite energies,PASS
+E C3 N=4800 spectral ordering,PASS
+E C3 N=4800 node sequence,PASS
+E C3 N=4800 matrix residual,PASS
+E C3 N=4800 orthogonality,PASS
+E C3 N=4800 outer boundary,PASS
+E C3 N=4800 negative eigenvalue count,PASS
+E C3 N=9600 finite energies,PASS
+E C3 N=9600 spectral ordering,PASS
+E C3 N=9600 node sequence,PASS
+E C3 N=9600 matrix residual,PASS
+E C3 N=9600 orthogonality,PASS
+E C3 N=9600 outer boundary,PASS
+E C3 N=9600 negative eigenvalue count,PASS
+E C3 nr=0 mesh error,PASS
+E C3 nr=0 domain error,PASS
+E C3 nr=0 convergence order,PASS
+E C3 nr=0 variational ordering,PASS
+E C3 nr=1 mesh error,PASS
+E C3 nr=1 domain error,PASS
+E C3 nr=1 convergence order,PASS
+E C3 nr=1 variational ordering,PASS
+E C3 nr=2 mesh error,PASS
+E C3 nr=2 domain error,PASS
+E C3 nr=2 convergence order,PASS
+E C3 nr=2 variational ordering,PASS
+E C3 nr=3 mesh error,PASS
+E C3 nr=3 domain error,PASS
+E C3 nr=3 convergence order,PASS
+E C3 nr=3 variational ordering,PASS
+E C3 nr=4 mesh error,PASS
+E C3 nr=4 domain error,PASS
+E C3 nr=4 convergence order,PASS
+E C3 nr=4 variational ordering,PASS
+E C4 N=600 finite energies,PASS
+E C4 N=600 spectral ordering,PASS
+E C4 N=600 node sequence,PASS
+E C4 N=600 matrix residual,PASS
+E C4 N=600 orthogonality,PASS
+E C4 N=600 outer boundary,PASS
+E C4 N=600 negative eigenvalue count,PASS
+E C4 N=1200 finite energies,PASS
+E C4 N=1200 spectral ordering,PASS
+E C4 N=1200 node sequence,PASS
+E C4 N=1200 matrix residual,PASS
+E C4 N=1200 orthogonality,PASS
+E C4 N=1200 outer boundary,PASS
+E C4 N=1200 negative eigenvalue count,PASS
+E C4 N=2400 finite energies,PASS
+E C4 N=2400 spectral ordering,PASS
+E C4 N=2400 node sequence,PASS
+E C4 N=2400 matrix residual,PASS
+E C4 N=2400 orthogonality,PASS
+E C4 N=2400 outer boundary,PASS
+E C4 N=2400 negative eigenvalue count,PASS
+E C4 N=4800 finite energies,PASS
+E C4 N=4800 spectral ordering,PASS
+E C4 N=4800 node sequence,PASS
+E C4 N=4800 matrix residual,PASS
+E C4 N=4800 orthogonality,PASS
+E C4 N=4800 outer boundary,PASS
+E C4 N=4800 negative eigenvalue count,PASS
+E C4 N=9600 finite energies,PASS
+E C4 N=9600 spectral ordering,PASS
+E C4 N=9600 node sequence,PASS
+E C4 N=9600 matrix residual,PASS
+E C4 N=9600 orthogonality,PASS
+E C4 N=9600 outer boundary,PASS
+E C4 N=9600 negative eigenvalue count,PASS
+E C4 nr=0 mesh error,PASS
+E C4 nr=0 domain error,PASS
+E C4 nr=0 convergence order,PASS
+E C4 nr=0 variational ordering,PASS
+E C4 nr=1 mesh error,PASS
+E C4 nr=1 domain error,PASS
+E C4 nr=1 convergence order,PASS
+E C4 nr=1 variational ordering,PASS
+E C4 nr=2 mesh error,PASS
+E C4 nr=2 domain error,PASS
+E C4 nr=2 convergence order,PASS
+E C4 nr=2 variational ordering,PASS
+E C4 nr=3 mesh error,PASS
+E C4 nr=3 domain error,PASS
+E C4 nr=3 convergence order,PASS
+E C4 nr=3 variational ordering,PASS
+E C4 nr=4 mesh error,PASS
+E C4 nr=4 domain error,PASS
+E C4 nr=4 convergence order,PASS
+E C4 nr=4 variational ordering,PASS
+Attractive Robin nr=0 normalization,PASS
+Attractive Robin nr=0 core probability,PASS
+Attractive Robin nr=1 normalization,PASS
+Attractive Robin nr=1 core probability,PASS
+Attractive Robin nr=2 normalization,PASS
+Attractive Robin nr=2 core probability,PASS
+Weak Robin nr=0 normalization,PASS
+Weak Robin nr=0 core probability,PASS
+Weak Robin nr=1 normalization,PASS
+Weak Robin nr=1 core probability,PASS
+Weak Robin nr=2 normalization,PASS
+Weak Robin nr=2 core probability,PASS
+Neumann nr=0 normalization,PASS
+Neumann nr=0 core probability,PASS
+Neumann nr=1 normalization,PASS
+Neumann nr=1 core probability,PASS
+Neumann nr=2 normalization,PASS
+Neumann nr=2 core probability,PASS
+Repulsive Robin nr=0 normalization,PASS
+Repulsive Robin nr=0 core probability,PASS
+Repulsive Robin nr=1 normalization,PASS
+Repulsive Robin nr=1 core probability,PASS
+Repulsive Robin nr=2 normalization,PASS
+Repulsive Robin nr=2 core probability,PASS
+Dirichlet nr=0 normalization,PASS
+Dirichlet nr=0 core probability,PASS
+Dirichlet nr=1 normalization,PASS
+Dirichlet nr=1 core probability,PASS
+Dirichlet nr=2 normalization,PASS
+Dirichlet nr=2 core probability,PASS

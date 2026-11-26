@@ -1,0 +1,64 @@
+test,status,residual
+Inverse metric,PASS,"Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])"
+Metric times inverse,PASS,"Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])"
+Equivalent line element decomposition,PASS,0
+Metric determinant,PASS,0
+Degeneracy at rho=|beta|,PASS,0
+First leading principal minor,PASS,0
+Second leading principal minor,PASS,0
+Independent Laplace-Beltrami derivation,PASS,0
+Separated kinetic operator,PASS,0
+Angular-longitudinal coupling,PASS,0
+Radial Schrodinger equation (Eq. 6),PASS,0
+Transformed radial equation (Eq. 9),PASS,0
+First derivative transformation,PASS,0
+Second derivative transformation,PASS,0
+Heun first derivative coefficient,PASS,0
+Heun zeroth derivative coefficient,PASS,0
+Heun coefficient mu (Eq. 11),PASS,0
+Heun coefficient nu (Eq. 12),PASS,0
+Sum of Heun coefficients,PASS,0
+HeunC convention: mu,PASS,0
+HeunC convention: nu,PASS,0
+HeunC convention: first derivative,PASS,0
+Initial Frobenius coefficient (Eq. 16),PASS,0
+Frobenius recurrence j=0 (Eq. 15),PASS,0
+Frobenius recurrence j=1 (Eq. 15),PASS,0
+Frobenius recurrence j=2 (Eq. 15),PASS,0
+Frobenius recurrence j=3 (Eq. 15),PASS,0
+Frobenius recurrence j=4 (Eq. 15),PASS,0
+Frobenius recurrence j=5 (Eq. 15),PASS,0
+Frobenius recurrence j=6 (Eq. 15),PASS,0
+General recurrence: coefficient of g_j,PASS,0
+General recurrence: coefficient of g_(j+1),PASS,0
+General recurrence: coefficient of g_(j+2),PASS,0
+Highest-degree coefficient vanishes,PASS,0
+Spectral termination condition,PASS,0
+Termination condition in rho variables,PASS,0
+Constant-polynomial tuning q=s-gamma^2,PASS,0
+Constant-polynomial spectral parameter,PASS,0
+Constant-polynomial mu=0,PASS,0
+Constant-polynomial nu=0,PASS,0
+Exact radial eigenfunction residual,PASS,0
+Selected confinement strength (Eq. 21),PASS,0
+Exact solution weighted boundary derivative,PASS,0
+Boundary amplitude is finite,PASS,0
+Regular-branch logarithmic derivative,PASS,0
+Inner endpoint indicial polynomial,PASS,0
+Regular Frobenius exponent p=0,PASS,0
+Second Frobenius exponent p=1/2,PASS,0
+Regular branch first-order coefficient,PASS,0
+Second-branch weighted endpoint derivative,PASS,0
+General constant-polynomial energy (Eq. 22),PASS,0
+Confinement parameter k=l=0 (Eq. 23),PASS,0
+Equivalence of Eqs. (24) and (25),PASS,0
+Energy scaling derivative,PASS,0
+Confinement scaling derivative,PASS,0
+Parabolic energy (Eq. 26),PASS,0
+Parabolic confinement,PASS,0
+Parabolic radial profile,PASS,0
+Logarithmic probability derivative,PASS,0
+Stationary probability polynomial,PASS,0
+Second logarithmic derivative,PASS,0
+Exact probability maximum,PASS,0
+Large-s asymptotic coefficient,PASS,0
